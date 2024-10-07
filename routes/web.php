@@ -20,4 +20,8 @@ Route::get('/', function () {
 Route::get('/comites', function () {
     return view('comites');
 });
-Route::get('/language/{language}', [LanguageController::class, 'switchLanguage'])->name('language.switch');
+
+
+Route::get('/sponsor', function () {
+    return view('sponsor');
+});
