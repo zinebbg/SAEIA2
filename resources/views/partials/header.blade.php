@@ -1,24 +1,4 @@
-<?php
-// Check if the language is set in the URL, session, or cookie
-if (isset($_GET['lang'])) {
-    $language = $_GET['lang'];
-    $_SESSION['lang'] = $language;  // Update session
-    setcookie('lang', $language, time() + (86400 * 30), "/");  // Update cookie (30 days)
-} elseif (isset($_SESSION['lang'])) {
-    $language = $_SESSION['lang'];
-} elseif (isset($_COOKIE['lang'])) {
-    $language = $_COOKIE['lang'];
-} else {
-    $language = 'fr';  // Default language is French
-}
 
-// Include language files based on the selected language
-if ($language == 'en') {
-    include '../lang/en.php';
-} else {
-    include '../lang/fr.php';
-}
-?>
 <header id="header_one">
   <nav class="navbar navbar-expand-lg milk_bg_lux bg-text-white">
     <div class="container">
@@ -29,54 +9,54 @@ if ($language == 'en') {
       <div class="navbar header_head">
         <div class="festival_infos">
           <p>
-            <span><i style="color: #137dc7;" class="fa-solid fa-calendar-days"></i> <span class="text-white i_place_time"><?php echo $lang['november_dates']; ?></span></span><br>
-            <span><i style="color: #137dc7;" class="fa-solid fa-location-dot"></i> <span class="text-white i_place_time"><?php echo $lang['location']; ?></span></span>
+            <span><i style="color: #137dc7;" class="fa-solid fa-calendar-days"></i> <span class="text-white i_place_time">{{ __('messages.november_dates') }}</span></span><br>
+            <span><i style="color: #137dc7;" class="fa-solid fa-location-dot"></i> <span class="text-white i_place_time">{!! __('messages.location') !!}</span></span>
           </p>
         </div>
-        <div class="header_btn"><a class="btn btn-danger btn-override" href="sponsor.php"><?php echo $lang['become_exhibitor']; ?></a></div>
+        <div class="header_btn"><a class="btn btn-danger btn-override" href="sponsor.php">{{ __('messages.become_exhibitor') }}</a></div>
 
         <div class="collapse navbar-collapse" style="justify-content: center;" id="navbarNavDropdown">
           <ul class="navbar-nav">
             <li class="nav-item dropdown">
-              <a class="nav-link" href="accueil.php"><?php echo $lang['home']; ?></a>
+              <a class="nav-link" href="accueil.php">{{ __('messages.home') }}</a>
             </li>
             <li class="nav-item dropdown">
-              <a class="nav-link" href="inscription.php"><?php echo $lang['register']; ?></a>
+              <a class="nav-link" href="inscription.php">{{ __('messages.register') }}</a>
             </li>
             <li class="nav-item dropdown">
               <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                <?php echo $lang['program']; ?>
+                  {{ __('messages.program') }}
               </a>
               <ul class="dropdown-menu">
-                <li><a class="dropdown-item" href="sessions.php"><?php echo $lang['sessions_head']; ?></a></li>
-                <li><a class="dropdown-item" href="intervenants.php"><?php echo $lang['speakers_head']; ?></a></li>
+                <li><a class="dropdown-item" href="sessions.php">{{ __('messages.sessions_head') }}</a></li>
+                <li><a class="dropdown-item" href="intervenants.php">{{ __('messages.speakers_head') }}</a></li>
               </ul>
             </li>
             <li class="nav-item dropdown">
               <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                <?php echo $lang['saeia']; ?>
+                  {{ __('messages.saeia') }}
               </a>
               <ul class="dropdown-menu">
-                <li><a class="dropdown-item" href="organisateurs.php"><?php echo $lang['organizers_head']; ?></a></li>
-                <li><a class="dropdown-item" href="partenaires.php"><?php echo $lang['partners']; ?></a></li>
+                <li><a class="dropdown-item" href="organisateurs.php">{{ __('messages.organizers_head') }}</a></li>
+                <li><a class="dropdown-item" href="partenaires.php">{{ __('messages.partners') }}</a></li>
               </ul>
             </li>
             <li class="nav-item dropdown">
-              <a class="nav-link" href="comites.php"><?php echo $lang['committees']; ?></a>
+              <a class="nav-link" href="comites.php">{{ __('messages.committees') }}</a>
             </li>
             <li class="nav-item dropdown">
-              <a class="nav-link" href="concours.php"><?php echo $lang['awards']; ?></a>
+              <a class="nav-link" href="concours.php">{{ __('messages.awards') }}</a>
             </li>
             <li class="nav-item dropdown">
-              <a class="nav-link" href="manifeste.php"><?php echo $lang['manifesto']; ?></a>
+              <a class="nav-link" href="manifeste.php">{{ __('messages.manifesto') }}</a>
             </li>
           </ul>
           <!-- Language switcher -->
           <div class="language-switch ms-auto">
-            <a href="?lang=<?php echo $language == 'fr' ? 'en' : 'fr'; ?>"
-               style="background-color: #137dc7; border-radius: 15px; padding: 5px; color: white;">
-                <?php echo $language == 'fr' ? 'En' : 'Fr'; ?>
-            </a>
+              <a href="{{ url('?lang=' . (app()->getLocale() == 'fr' ? 'en' : 'fr')) }}"
+                 style="background-color: #137dc7; border-radius: 15px; padding: 5px; color: white;">
+                  {{ app()->getLocale() == 'fr' ? 'En' : 'Fr' }}
+              </a>
           </div>
         </div>
       </div>

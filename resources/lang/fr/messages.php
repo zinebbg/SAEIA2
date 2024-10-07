@@ -1,6 +1,5 @@
 <?php
-header('Content-Type: text/html; charset=utf-8');
-$lang = array(
+return [
     "title" => "Sommet Africo-Européen de la gouvernance responsable de l'IA",
     "description" => "Rejoignez-nous à Oujda pour un évènement inoubliable en novembre 2024!",
     "learn_more" => "En Savoir Plus",
@@ -59,23 +58,23 @@ $lang = array(
     "ai_world_section1_text2" => "Les métavers, les espaces connectés et l'intelligence ambiante deviendront bientôt notre réalité quotidienne.",
     "ai_world_section1_text3" => "L'IA est omniprésente et continue à façonner notre monde à travers des algorithmes ayant un impact profond.",
     "ai_world_section1_text4" => "Cette \"rupture inédite\" ne doit pas devenir une fracture technologique ou éthique pour certaines régions du monde.",
-    
+
     "ai_world_section2_text1" => "Nous devons être des acteurs engagés dans la réflexion, la production et la conception de l'IA.",
     "ai_world_section2_text2" => "Chaque territoire a le potentiel de se positionner en matière d'IA, et nous avons le devoir de contribuer à cette évolution.",
     "ai_world_section2_text3" => "Les avancées technologiques doivent être accompagnées d'une gouvernance éthique et responsable pour assurer un avenir numérique inclusif et équitable.",
     "ai_world_section2_text4" => "La collaboration entre les régions européennes et africaines est essentielle pour contribuer à cet objectif.",
     "hero_title_commit" => "Comités",
-    
+
     "organization_committee" => "Comité d'organisation",
     "scientific_committee" => "Comité scientifique",
     "coordination_committee" => "Comité de coordination",
     "hero_title_con" => "Young Inclusive AI/IT Startup Awards",
-    
+
     "objectives_title" => "Objectifs",
     "objectives_description" => "Ce concours, destiné aux startups les plus audacieuses et innovantes, récompense un seul gagnant.",
     "evaluation_criteria" => "Les critères d'évaluation se concentrent principalement sur l'innovation, l'impact inclusif de l'intelligence artificielle et l'éthique.",
     "evaluation_description" => "Les projets seront évalués sur leur originalité, leur capacité à intégrer l'IA de manière inclusive, ainsi que sur leur engagement envers des pratiques éthiques et responsables.",
-    
+
     "who_can_participate_title" => "Qui peut participer?",
     "who_can_participate_list" => array(
         "Startups IA",
@@ -95,7 +94,7 @@ $lang = array(
         "Spécialistes de l’inclusion",
         "Représentants d’organisations nationales et internationales",
     ),
-    
+
     "phases_title" => "Phases du Young Inclusive AI/IT Startup Awards",
     "phases_list" => array(
         "Garantir que les initiatives retenues correspondent aux objectifs du concours, notamment en matière d’innovation et d’inclusion.",
@@ -186,7 +185,7 @@ $lang = array(
     "marco_name" => "Marco Landi",
     "marco_title" => "Président EuropIA Ancien Numéro d’Apple monde",
     "marco_country" => "Italie",
-    
+
     "yahya_name" => "Yahya EL MIR",
     "yahya_title" => "Fondateur et PDG de Ziwig",
     "yahya_country" => "France et Maroc",
@@ -195,28 +194,28 @@ $lang = array(
     "belouali_title_1" => "Professeur Université Mohammed Ier",
     "belouali_title_2" => "AIEB-UNESCO",
 
-    
+
     "elie_name" => "Elie Metri",
     "elie_title_1" => "Fondateur et PDG de QSS AI et Robotic",
     "elie_title_2" => "Créateur de «SARA» & «MOHAMAD»",
     "elie_country" => "Arabie Saoudite",
 
-    
+
     "caroline_name" => "Caroline Sofie Axelsson",
     "caroline_title" => "PDG Life with Artificials",
     "caroline_country" => "Danemark",
     "claude_name" => "Claude Kirchner",
     "claude_title" => "Directeur Comité national pilote d'éthique du numérique",
     "claude_country" => "France",
-    
+
     "leonor_name" => "Leonor Ruiz Sicilia",
     "leonor_title" => "Présidente Comité bioéthique national",
     "leonor_country" => "Espagne",
-    
+
     "maria_name" => "Maria do CÉU PATRÃO NEVES",
     "maria_title" => "Présidente Conseil bioéthique national",
     "maria_country" => "Portugal",
-    
+
     "diana_name" => "Diana Landi",
     "diana_title" => "Écrivaine et artiste multimédia",
     "diana_country" => "Italie",
@@ -327,8 +326,6 @@ $lang = array(
   "text_confirm_sponsoring" =>" <p>Nous vous remercions pour l'envoi de votre formulaire de sponsoring pour le Sommet Africo-Européen de la Gouvernance Responsable de l'Intelligence Artificielle. Votre demande a bien été reçue et est actuellement en cours de traitement.</p> <p>Nous vous contacterons prochainement, soit par email, soit par téléphone, pour confirmer les détails de votre sponsoring et vous fournir les informations nécessaires. Si vous avez des questions ou souhaitez plus de précisions, n’hésitez pas à nous écrire à <i style='font-weight:bold;'>saeintelligenceartificielle@gmail.com</i>. Nous sommes à votre disposition et serons ravis de vous assister.</p>",
   "sara_img" => "../assets/Sara.png",
   "pass_date" =>"Vous pouvez acquérir votre pass dès le 15/10/2024",
-  "title_poster_session" => "Session Posters"
+  "title_poster_session" => "Session Posters",
 
-
-);
-?>
+];

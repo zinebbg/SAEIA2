@@ -1,5 +1,5 @@
 <?php
-$lang = array(
+return [
     "title" => "African-European Summit on Responsible AI Governance",
     "description" => "Join us in Oujda for an unforgettable event in November 2024!",
     "learn_more" => "Learn More",
@@ -15,7 +15,6 @@ $lang = array(
     "cultural_richness" => "Cultural richness: The Oriental is a crossroads of traditions, blending Berber, Arab, and Andalusian influences. This cultural richness is expressed through festivals, crafts, and gastronomy, attracting visitors and promoting cultural tourism.",
     "human_potential" => "Human potential: The population of the Oriental is young and dynamic, with significant potential in terms of education and innovation. Local initiatives supporting entrepreneurship and vocational training help develop skills and create jobs.",
     "organizers" => "Organizers",
-
     "november_dates" => "November 28-29, 2024",
     "location" => "<a style='color:inherit;' href ='https://www.google.com/maps/place/Campus+du+Savoir/@34.7354861,-1.9702465,12.48z/data=!4m6!3m5!1s0xd78668ecd1ac9fd:0xdc5ec8af174d47a7!8m2!3d34.7697796!4d-1.9425258!16s%2Fg%2F11g8wv6d_l?hl=fr&entry=ttu&g_ep=EgoyMDI0MTAwMi4xIKXMDSoASAFQAw%3D%3D'>Knowledge Campus,<br/>Mohammed Premier University, Oujda</a>",
     "become_exhibitor" => "Become an exhibitor",
@@ -32,7 +31,6 @@ $lang = array(
     "manifesto" => "Manifesto",
     "exhibitor_button" => "Become an exhibitor",
     "language_switch" => " Fr ",
-
     "ai_world_section_title" => "Sara guest at SAE'AI",
     "ai_world_section_p1" => "We are thrilled to announce that at our SAE'IA event, the renowned speaker Humanoid Sara will be joining us.",
     "ai_world_section_p2" => "Sara symbolizes a new technological era in which machines go beyond the execution of simple instructions to interact naturally with humans. Thanks to AI, emotional recognition and advanced technologies, these robots provide practical solutions to contemporary challenges, while raising ethical questions about their role in our lives.",
@@ -60,23 +58,22 @@ $lang = array(
     "ai_world_section1_text2" => "Metaverses, connected spaces, and ambient intelligence will soon become our daily reality.",
     "ai_world_section1_text3" => "AI is ubiquitous and continues to shape our world through algorithms having a profound impact.",
     "ai_world_section1_text4" => "This unprecedented 'break' must not become a technological or ethical fracture for certain regions of the world.",
-    
     "ai_world_section2_text1" => "We must be committed actors in the reflection, production, and design of AI.",
     "ai_world_section2_text2" => "Each territory has the potential to position itself in terms of AI, and we have a duty to contribute to this evolution.",
     "ai_world_section2_text3" => "Technological advances must be accompanied by ethical and responsible governance to ensure an inclusive and equitable digital future.",
     "ai_world_section2_text4" => "Collaboration between European and African regions is essential to contribute to this goal.",
     "hero_title_commit" => "Committees",
-    
+
     "organization_committee" => "Organizing Committee",
     "scientific_committee" => "Scientific Committee",
     "coordination_committee" => "Coordination Committee",
     "hero_title_con" => "Young Inclusive AI/IT Startup Awards",
-    
+
     "objectives_title" => "Objectives",
     "objectives_description" => "This competition, aimed at the most daring and innovative startups, rewards a single winner.",
     "evaluation_criteria" => "The evaluation criteria focus primarily on innovation, the inclusive impact of artificial intelligence, and ethics.",
     "evaluation_description" => "Projects will be assessed based on their originality, ability to integrate AI inclusively, and commitment to ethical and responsible practices.",
-    
+
     "who_can_participate_title" => "Who Can Participate?",
     "who_can_participate_list" => array(
         "AI startups",
@@ -96,7 +93,7 @@ $lang = array(
         "Inclusion specialists",
         "Representatives from national and international organizations",
     ),
-    
+
     "phases_title" => "Phases of the Young Inclusive AI/IT Startup Awards",
     "phases_list" => array(
         "Ensure that the selected initiatives align with the competition's goals, particularly in innovation and inclusion.",
@@ -117,8 +114,8 @@ $lang = array(
 
     "participate_button" => "Participate",
 
-"hero_title_sub" => "Join the Summit",
-"row1" => "All conferences over the two days",
+    "hero_title_sub" => "Join the Summit",
+    "row1" => "All conferences over the two days",
     "row2" => "All panels over the two days",
     "row3" => "All startup pitches",
     "row4" => "Full access to the Exhibition Space",
@@ -167,11 +164,11 @@ $lang = array(
     "upload_receipt" => "**Please upload a photo of your bank receipt",
 
     "hero_content" => "For a Manifesto of Responsible and Inclusive AI Ethics",
-"vision_objectives_title" => "Vision and Objectives",
-"vision_objectives_paragraph_1" => "It is essential to recognize that values and norms vary from one culture to another. This means listening to and integrating the voices of different communities in the development of recommendations. Recommendations must strike a balance between universal ethical principles and the specific needs of different cultures. This helps to avoid cultural biases and ensure that AI respects local traditions and values.",
-"vision_objectives_paragraph_2" => "Ethical standards must be sufficiently flexible to adapt to different contexts while maintaining common core values. This requires a dynamic approach that evolves with sociocultural changes.",
-"vision_objectives_paragraph_3" => "Together, we can build a future where AI serves humanity, respecting the diversity of cultures and values. Your participation can truly make a difference.",
-"bouarourou" => "Mohamed Bouarourou",
+    "vision_objectives_title" => "Vision and Objectives",
+    "vision_objectives_paragraph_1" => "It is essential to recognize that values and norms vary from one culture to another. This means listening to and integrating the voices of different communities in the development of recommendations. Recommendations must strike a balance between universal ethical principles and the specific needs of different cultures. This helps to avoid cultural biases and ensure that AI respects local traditions and values.",
+    "vision_objectives_paragraph_2" => "Ethical standards must be sufficiently flexible to adapt to different contexts while maintaining common core values. This requires a dynamic approach that evolves with sociocultural changes.",
+    "vision_objectives_paragraph_3" => "Together, we can build a future where AI serves humanity, respecting the diversity of cultures and values. Your participation can truly make a difference.",
+    "bouarourou" => "Mohamed Bouarourou",
     "bouarourou_title" => "President of the Oriental Regional Council",
     "bouarourou_country" => "Morocco",
 
@@ -189,7 +186,7 @@ $lang = array(
     "marco_name" => "Marco Landi",
     "marco_title" => "President of EuropIA, Former Apple Worldwide Executive",
     "marco_country" => "Italy",
-    
+
     "yahya_name" => "Yahya EL MIR",
     "yahya_title" => "Founder and CEO of Ziwig",
     "yahya_country" => "France and Morocco",
@@ -197,12 +194,12 @@ $lang = array(
     "belouali_name" => "Belouali Saida",
     "belouali_title_1" => "Professor Mohammed I University",
     "belouali_title_2" => "AIEB-UNESCO",
-    
+
     "elie_name" => "Elie Metri",
     "elie_title_1" => "Founder and CEO of QSS AI and Robotic",
     "elie_title_2" => "Creator of 'SARA' & 'MOHAMAD'",
     "elie_country" => "Saudi Arabia",
-    
+
     "caroline_name" => "Caroline Sofie Axelsson",
     "caroline_title" => "CEO Life with Artificials",
     "caroline_country" => "Denmark",
@@ -210,15 +207,15 @@ $lang = array(
         "claude_name" => "Claude Kirchner",
     "claude_title" => "Director of the National Pilot Committee for Digital Ethics",
     "claude_country" => "France",
-    
+
     "leonor_name" => "Leonor Ruiz Sicilia",
     "leonor_title" => "President of the National Bioethics Committee",
     "leonor_country" => "Spain",
-    
+
     "maria_name" => "Maria do CÉU PATRÃO NEVES",
     "maria_title" => "President of the National Bioethics Council",
     "maria_country" => "Portugal",
-    
+
     "diana_name" => "Diana Landi",
     "diana_title" => "Writer and Multimedia Artist",
     "diana_country" => "Italy",
@@ -227,7 +224,7 @@ $lang = array(
     "Alessandro_title" => "Manager, Public Policies Unit, ALF",
     "Alessandro_country" => "Italy",
 
-"ana_name" => "Ana Prica",
+    "ana_name" => "Ana Prica",
     "ana_title" => "STEAM4SDG| W4EA",
     "ana_country" => "Romania",
 
@@ -294,7 +291,7 @@ $lang = array(
     "pass_premium2" => "<span style='color: #0b5394;'>Premium Pass</span>",
     "pass_vip2" => "<span style='color: #0b5394;'>VIP Pass</span>",
     "learn_more2" => "learn more about the different Passes access",
-"hero_title2" => "Support Innovation for Tomorrow",
+    "hero_title2" => "Support Innovation for Tomorrow",
     "price_ht" => "Price Excluding Tax",
     "gold" => "Gold",
     "silver" => "Silver",
@@ -323,18 +320,11 @@ $lang = array(
     "error5" => "please enter a valid email",
     "error6" => "please enter a valid phone number",
     "error7" => "please upload a photo of bank transfer receipt",
-"title_confirm_inscription" =>"Registration Confirmation" ,
+    "title_confirm_inscription" =>"Registration Confirmation" ,
     "text_confirm_inscription" =>"<p>Thank you for registering for the African-European Summit on Responsible AI Governance. Your request has been successfully received and is currently being processed.</p> <p>Once your registration is confirmed, you will receive your access pass via email. If you have any questions or concerns, feel free to contact us at: <i style='font-weight:bold;'> saeintelligenceartificielle@gmail.com </i>. We will be happy to assist you.</p>",
     "title_confirm_sponsoring" =>"Confirmation of Sponsorship" ,
     "text_confirm_sponsoring" =>" <p>Thank you for submitting your sponsorship form for the African-European Summit on Responsible AI Governance. Your request has been successfully received and is currently being processed.</p> <p>We will contact you shortly, either by email or by phone, to confirm the details of your sponsorship and provide the necessary information. If you have any questions or need further clarification, please feel free to reach out to us at <i style='font-weight:bold;'>saeintelligenceartificielle@gmail.com</i>. We are at your disposal and will be happy to assist you.</p>",
     "sara_img" => "../assets/Sara_en.png",
     "pass_date" =>"You can purchase your pass from 15/10/2024",
-  "title_poster_session" => "Poster Session"
-  
-
-
-
-
-);
-
-?>
+    "title_poster_session" => "Poster Session"
+];

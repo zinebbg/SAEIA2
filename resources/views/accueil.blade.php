@@ -1,29 +1,6 @@
-<?php
-session_start();
-// Check if the language is set in the session or cookie
-if (isset($_GET['lang'])) {  // Check for ?lang= in the URL
-    $language = $_GET['lang'];
-    $_SESSION['lang'] = $language;  // Update session
-    setcookie('lang', $language, time() + (86400 * 30), "/");  // Update cookie
-} elseif (isset($_SESSION['lang'])) {
-    $language = $_SESSION['lang'];
-} elseif (isset($_COOKIE['lang'])) {
-    $language = $_COOKIE['lang'];
-} else {
-    $language = 'fr';  // Default language
-}
-
-// Include language files based on the selected language
-if ($language == 'en') {
-    include '../lang/en.php';
-} else {
-    include '../lang/fr.php';
-}
-include '../partials/header.php';
-?>
-
+@include('partials.header')
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ app()->getLocale() }}">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -38,7 +15,7 @@ include '../partials/header.php';
         <link rel="stylesheet" href="../css/accueil.css">
     </head>
 <body>
-   
+
 
     <!-- Video Background with Hero Content -->
     <div class="video-background">
@@ -50,9 +27,9 @@ include '../partials/header.php';
         <!-- Hero Content -->
         <div class="hero-overlay"></div>
         <div class="hero-content">
-            <h1><?php echo $lang['title']; ?></h1>
-            <p><?php echo $lang['description']; ?></p>
-            <button class="learn-more-btn" onclick="location.href='aPropos.php'"><?php echo $lang['learn_more']; ?></button>
+            <h1>{{ __('messages.title') }}</h1>
+            <p>{{ __('messages.description') }}</p>
+            <button class="learn-more-btn" onclick="location.href='aPropos.php'">{{ __('messages.learn_more') }}</button>
         </div>
     </div>
 
@@ -60,15 +37,15 @@ include '../partials/header.php';
     <section class="statistics">
         <div class="stat">
             <span>400+</span>
-            <?php echo $lang['experts']; ?>
+            {{ __('messages.experts') }}
         </div>
         <div class="stat">
             <span>20+</span>
-            <?php echo $lang['sessions']; ?>
+            {{ __('messages.sessions') }}
         </div>
         <div class="stat">
             <span>100+</span>
-            <?php echo $lang['speakers']; ?>
+            {{ __('messages.speakers') }}
         </div>
     </section>
 
@@ -78,11 +55,11 @@ include '../partials/header.php';
             <img src="../assets/bckgrd.jpg" alt="AI World Event">
         </div>
         <div class="right-content">
-            <h2><?php echo $lang['ai_without_borders']; ?></h2>
-            <p><?php echo $lang['ai_intro']; ?></p>
-            <p><?php echo $lang['ai_ethics']; ?></p>
-            <p><?php echo $lang['ai_future']; ?></p>
-            <a href="aPropos.php"><button class="cta-button"><?php echo $lang['learn_more']; ?></button></a>
+            <h2>{{ __('messages.ai_without_borders') }}</h2>
+            <p>{{ __('messages.ai_intro') }}</p>
+            <p>{{ __('messages.ai_ethics') }}</p>
+            <p>{{ __('messages.ai_future') }}</p>
+            <a href="aPropos.php"><button class="cta-button">{{ __('messages.learn_more') }}</button></a>
         </div>
     </section>
 
@@ -91,10 +68,10 @@ include '../partials/header.php';
     <!-- Why Oriental Section -->
     <section class="ai-world-section">
         <div class="left-content">
-            <h2><?php echo $lang['why_oriental']; ?></h2>
-            <p><?php echo $lang['strategic_position']; ?></p>
-            <p><?php echo $lang['cultural_richness']; ?></p>
-            <p><?php echo $lang['human_potential']; ?></p>
+            <h2>{{ __('messages.why_oriental') }}</h2>
+            <p>{{ __('messages.strategic_position') }}</p>
+            <p>{{ __('messages.cultural_richness') }}</p>
+            <p>{{ __('messages.human_potential') }}</p>
         </div>
         <div class="right-content">
             <img src="../assets/oriental.jpg" alt="l'Oriental Marocain">
@@ -104,7 +81,7 @@ include '../partials/header.php';
     <!-- Organizers Section -->
     <section class="ai-world-section">
         <div>
-            <h2 style="text-align: center;"><?php echo $lang['organizers']; ?></h2>
+            <h2 style="text-align: center;">{{ __('messages.organizers') }}</h2>
             <div class="row">
                 <div class="column">
                     <a href="https://www.ump.ma/" style="margin: 20px;">
@@ -137,16 +114,16 @@ include '../partials/header.php';
     <div class="line-separator"></div>
     <section class="ai-world-section">
     <div class="left-content">
-        <h2><?php echo $lang['ai_world_section_title']; ?></h2>
-        <p><?php echo $lang['ai_world_section_p1']; ?></p>
-        <p><?php echo $lang['ai_world_section_p2']; ?></p>
+        <h2>{{ __('messages.ai_world_section_title') }}</h2>
+        <p>{{ __('messages.ai_world_section_p1') }}</p>
+        <p>{{ __('messages.ai_world_section_p2') }}</p>
     </div>
     <div class="right-content">
-        <img src="<?php echo $lang['sara_img']; ?>" alt="Sara">
+        <img src="../assets/Sara.png" alt="Sara">
     </div>
 </section>
     <!-- Footer -->
-    <?php include "../partials/footer.php"; ?>
-    
+    @include('partials.footer')
+
 </body>
 </html>
