@@ -49,13 +49,13 @@
                 </tr>
                 <tr>
                     <th scope="row" style="text-align: left;">{{ __('messages.opening_speech') }}</th>
-                    <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
+                    <td><img src="{{ asset('assets/check.png') }}" alt="check" style="width: 18px;"></td>
                     <td>--</td>
                     <td>--</td>
                 </tr>
                 <tr>
                     <th scope="row" style="text-align: left;">{{ __('messages.priority_slot') }}</th>
-                    <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
+                    <td><img src="{{ asset('assets/check.png') }}" alt="check" style="width: 18px;"></td>
                     <td>--</td>
                     <td>--</td>
                 </tr>
@@ -203,7 +203,7 @@
     @include('partials.footer')
   <!-- end of footer-->
 
-    <script src="../js/script.js"></script>
+    <script src="{{ asset('js/script.js') }}"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.min.js" integrity="sha512-ykZ1QQr0Jy/4ZkvKuqWn4iF3lqPZyij9iRv6sGqLRdTPkY69YX6+7wvVGmsdBbiIfN/8OdsI7HABjvEok6ZopQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
 </body>
