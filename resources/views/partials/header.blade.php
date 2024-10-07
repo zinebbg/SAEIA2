@@ -42,7 +42,7 @@
               </ul>
             </li>
             <li class="nav-item dropdown">
-              <a class="nav-link" href="comites.php">{{ __('messages.committees') }}</a>
+              <a class="nav-link" href="/comites">{{ __('messages.committees') }}</a>
             </li>
             <li class="nav-item dropdown">
               <a class="nav-link" href="concours.php">{{ __('messages.awards') }}</a>
