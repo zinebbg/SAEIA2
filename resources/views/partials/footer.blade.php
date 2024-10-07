@@ -2,7 +2,7 @@
     <div class="footer-container">
         <div class="footer-top">
             <div class="footer-top-left">
-                <img src="../assets/seaia.png" alt="SAE'IA Logo" class="footer-logo">
+                <img src="{{ asset('assets/seaia.png') }}" alt="SAE'IA Logo" class="footer-logo">
                 <p class="footer-subtitle">{{ __('messages.footer_title') }}</p>
             </div>
             <div class="footer-top-right">
@@ -51,16 +51,16 @@
     <div class="social-container">
         <div class="social-icons">
             <a href="https://web.facebook.com/profile.php?id=61566540801437" target="_blank" aria-label="Facebook">
-                <img src="../assets/facebook.png" alt="Facebook">
+                <img src="{{ asset('assets/facebook.png') }}" alt="Facebook">
             </a>
             <a href="https://www.youtube.com/watch?v=CqodLL5EsS8" target="_blank" aria-label="YouTube">
-                <img src="../assets/youtube.png" alt="YouTube">
+                <img src="{{ asset('assets/youtube.png') }}" alt="YouTube">
             </a>
             <a href="https://www.linkedin.com/in/mia-ump-maroc/" target="_blank" aria-label="LinkedIn">
-                <img src="../assets/linkedin.png" alt="LinkedIn">
+                <img src="{{ asset('assets/linkedin.png') }}" alt="LinkedIn">
             </a>
             <a href="mailto:saeintelligenceartificielle@gmail.com">
-                <img style="width: 25px; height: 25px;" src="../assets/gmail.png" alt="saeintelligenceartificielle@gmail.com">
+                <img style="width: 25px; height: 25px;" src="{{ asset('assets/gmail.png') }}" alt="saeintelligenceartificielle@gmail.com">
             </a>
         </div>
     </div>

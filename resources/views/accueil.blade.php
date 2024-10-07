@@ -10,9 +10,9 @@
         <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
         <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.11.8/umd/popper.min.js" integrity="sha512-TPh2Oxlg1zp+kz3nFA0C5vVC6leG/6mm1z9+mA81MI5eaUVqasPLO8Cuk4gMF4gUfP5etR73rgU/8PNMsSesoQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-        <script src="../js/script.js"></script>
+        <link rel="stylesheet" href="{{ asset('js/script.js') }}">
         <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.min.js" integrity="sha512-ykZ1QQr0Jy/4ZkvKuqWn4iF3lqPZyij9iRv6sGqLRdTPkY69YX6+7wvVGmsdBbiIfN/8OdsI7HABjvEok6ZopQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-        <link rel="stylesheet" href="../css/accueil.css">
+        <link rel="stylesheet" href="{{ asset('css/accueil.css') }}">
     </head>
 <body>
 
@@ -21,7 +21,7 @@
     <div class="video-background">
         <!-- Video -->
         <video id="myVideo" width="100%" autoplay loop muted>
-            <source src="../videos/SeaIA2.mp4" type="video/mp4" />
+            <source src="{{ asset('videos/SeaIA2.mp4') }}" type="video/mp4" />
         </video>
 
         <!-- Hero Content -->
@@ -52,7 +52,7 @@
     <!-- AI World Section -->
     <section class="ai-world-section">
         <div class="left-content">
-            <img src="../assets/bckgrd.jpg" alt="AI World Event">
+            <img src="{{ asset('assets/bckgrd.jpg') }}" alt="AI World Event">
         </div>
         <div class="right-content">
             <h2>{{ __('messages.ai_without_borders') }}</h2>
@@ -74,7 +74,7 @@
             <p>{{ __('messages.human_potential') }}</p>
         </div>
         <div class="right-content">
-            <img src="../assets/oriental.jpg" alt="l'Oriental Marocain">
+            <img src="{{ asset('assets/oriental.jpg') }}" alt="l'Oriental Marocain">
         </div>
     </section>
 
@@ -85,27 +85,27 @@
             <div class="row">
                 <div class="column">
                     <a href="https://www.ump.ma/" style="margin: 20px;">
-                        <img src="../assets/umpLogo.png" alt="UMP" style="width: 120px;" />
+                        <img src="{{ asset('assets/umpLogo.png') }}" alt="UMP" style="width: 120px;" />
                     </a>
                 </div>
                 <div class="column">
                     <a href="https://conseilregionoriental.ma/" style="margin: 20px;">
-                        <img src="../assets/oriental1.png" alt="Région de l'oriental" style="width: 150px;" />
+                        <img src="{{ asset('assets/oriental1.png') }}" alt="Région de l'oriental" style="width: 150px;" />
                     </a>
                 </div>
                 <div class="column">
                     <a href="https://www.annalindhfoundation.org/fr" style="margin: 20px;">
-                        <img src="../assets/Anna-Lindh-Foundation1.png" alt="Anna Lindh Foundation" style="width: 180px;" />
+                        <img src="{{ asset('assets/Anna-Lindh-Foundation1.png') }}" alt="Anna Lindh Foundation" style="width: 180px;" />
                     </a>
                 </div>
                 <div class="column">
                     <a href="https://mia.ump.ma/" style="margin: 20px;">
-                        <img src="../assets/miaLogo.png" alt="Mia" style="width: 110px;" />
+                        <img src="{{ asset('assets/miaLogo.png') }}" alt="Mia" style="width: 110px;" />
                     </a>
                 </div>
                 <div class="column">
                     <a href="https://institut-europia.eu/" style="margin: 20px;">
-                        <img src="../assets/europIA1.png" alt="EuropIA" style="width: 170px;" />
+                        <img src="{{ asset('assets/europIA1.png') }}" alt="EuropIA" style="width: 170px;" />
                     </a>
                 </div>
             </div>
@@ -119,7 +119,7 @@
         <p>{{ __('messages.ai_world_section_p2') }}</p>
     </div>
     <div class="right-content">
-        <img src="../assets/Sara.png" alt="Sara">
+        <img src="{{ asset('assets/Sara.png') }}" alt="Sara">
     </div>
 </section>
     <!-- Footer -->
