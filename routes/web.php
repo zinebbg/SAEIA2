@@ -37,3 +37,7 @@ Route::get('/poster', function () {
 Route::get('/inscription', function () {
     return view('inscription');
 });
+
+Route::get('/intervenants', function () {
+    return view('intervenants');
+});

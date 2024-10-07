@@ -1,0 +1,150 @@
+<?php session_start(); ?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAE'IA 2024</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" integrity="sha512-jnSuA4Ss2PkkikSOLtYs8BlYIeeIK1h99ty4YfvRPAlzr377vr3CXDb7sb7eEEBYjDtcYj+AjBH3FLv5uSJuXg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.11.8/umd/popper.min.js" integrity="sha512-TPh2Oxlg1zp+kz3nFA0C5vVC6leG/6mm1z9+mA81MI5eaUVqasPLO8Cuk4gMF4gUfP5etR73rgU/8PNMsSesoQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="{{ asset('css/accueil.css') }}">
+</head>
+<body>
+    <!-- Header -->
+    @include('partials.header')
+    <!-- Video Background with Hero Content -->
+    <div class="img-background">
+        <!-- Hero Content -->
+        <div class="hero-content">
+            <h1>{{ __('messages.speakers_head') }}</h1>
+        </div>
+    </div>
+
+    <section class="intervenants-section">
+        <div class="container">
+            <div class="row">
+                <div class="column card">
+                    <img src="{{ asset('assets/bouarourou.png')}}" alt="{{ __('messages.bouarourou') }}">
+                    <p>{{ __('messages.bouarourou') }}</p>
+                    <p>{{ __('messages.bouarourou_title') }}</p>
+                    <p>{{ __('messages.bouarourou_country') }}</p>
+                </div>
+                <div class="column card">
+                    <img src="{{ asset('assets/zarhloule.png')}}" alt="{{ __('messages.zarhloule') }}">
+                    <p>{{ __('messages.zarhloule') }}</p>
+                    <p>{{ __('messages.zarhloule_title') }}</p>
+                    <p>{{ __('messages.zarhloule_country') }}</p>
+                </div>
+                <div class="column card">
+                    <img src="{{ asset('assets/josep_ferre.png')}}" alt="{{ __('messages.ferre') }}">
+                    <p>{{ __('messages.ferre') }}</p>
+                    <p>{{ __('messages.ferre_title') }}</p>
+                    <p>{{ __('messages.ferre_region') }}</p>
+                </div>
+                <div class="column card">
+                    <img src="{{ asset('assets/Mihalis.png')}}" alt="{{ __('messages.kritikos') }}">
+                    <p>{{ __('messages.kritikos') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.kritikos_title_1') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.kritikos_title_2') }}</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="column card">
+                    <img src="{{ asset('assets/marco.png')}}" alt="Marco Landi">
+                    <p>{{ __('messages.marco_name') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.marco_title') }}</p>
+                    <p>{{ __('messages.marco_country') }}</p>
+                </div>
+                <div class="column card">
+                    <img src="{{ asset('assets/yahya_el_mir.png')}}" alt="Yahya El Mir">
+                    <p>{{ __('messages.yahya_name') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.yahya_title') }}</p>
+                    <p>{{ __('messages.yahya_country') }}</p>
+                </div>
+                <div class="column card">
+                    <img src="{{ asset('assets/belouali.png')}}" alt="Belouali Saida">
+                    <p>{{ __('messages.belouali_name') }}</p>
+                    <p>{{ __('messages.belouali_title_1') }}</p>
+                    <p>{{ __('messages.belouali_title_2') }}</p>
+                </div>
+                <div class="column card">
+                    <img src="{{ asset('assets/elie.png')}}" alt="Elie Metri">
+                    <p>{{ __('messages.elie_name') }}</p>
+                    <p style="font-size: 11px;">{{ __('messages.elie_title_1') }}</p>
+                    <p style="font-size: 11px;">{{ __('messages.elie_title_2') }}</p>
+                    <p>{{ __('messages.elie_country') }}</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="column card">
+                    <img src="{{ asset('assets/caroline.png')}}" alt="Caroline Sofie Axelsson">
+                    <p>{{ __('messages.caroline_name') }}</p>
+                    <p>{{ __('messages.caroline_title') }}</p>
+                    <p>{{ __('messages.caroline_country') }}</p>
+                </div>
+                <div class="column card">
+                    <img src="{{ asset('assets/diana_landi.png')}}" alt="Diana Landi">
+                    <p>{{ __('messages.diana_name') }}</p>
+                    <p>{{ __('messages.diana_title') }}</p>
+                    <p>{{ __('messages.diana_country') }}</p>
+                </div>
+                <div class="column card">
+                    <img src="{{ asset('assets/alessandro.png')}}" alt="Alessandro Lamonica">
+                    <p>{{ __('messages.Alessandro_name') }}</p>
+                    <p>{{ __('messages.Alessandro_title') }}</p>
+                    <p>{{ __('messages.Alessandro_country') }}</p>
+                </div>
+                <div class="column card">
+                    <img src="{{ asset('assets/ana_prica.png')}}" alt="Ana Prica">
+                    <p>{{ __('messages.ana_name') }}</p>
+                    <p>{{ __('messages.ana_title') }}</p>
+                    <p>{{ __('messages.ana_country') }}</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="column card">
+                    <img src="{{ asset('assets/emmanuel.png')}}" alt="Emmanuel Goffi">
+                    <p>{{ __('messages.emmanuel_name') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.emmanuel_title') }}</p>
+                    <p>{{ __('messages.emmanuel_country') }}</p>
+                </div>
+                <div class="column card">
+                    <img src="{{ asset('assets/jérome.png')}}" alt="Jérôme Béranger">
+                    <p>{{ __('messages.jerome_name') }}</p>
+                    <p>{{ __('messages.jerome_title') }}</p>
+                    <p>{{ __('messages.jerome_country') }}</p>
+                </div>
+                <div class="column card">
+                    <img src="{{ asset('assets/vino.png')}}" alt="Vino Pillay">
+                    <p>{{ __('messages.vino_name') }}</p>
+                    <p>{{ __('messages.vino_title') }}</p>
+                    <p>{{ __('messages.vino_country') }}</p>
+                </div>
+                <div class="column card">
+                    <img src="{{ asset('assets/rhonda.png')}}" alt="Rhonda L. Bowen">
+                    <p>{{ __('messages.rhonda_name') }}</p>
+                    <p>{{ __('messages.rhonda_title') }}</p>
+                    <p>{{ __('messages.rhonda_country') }}</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+ <!-- footer -->
+    @include('partials.footer')
+  <!-- end of footer-->
+
+    <script src="{{ asset('js/script.js') }}"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.min.js" integrity="sha512-ykZ1QQr0Jy/4ZkvKuqWn4iF3lqPZyij9iRv6sGqLRdTPkY69YX6+7wvVGmsdBbiIfN/8OdsI7HABjvEok6ZopQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+</body>
+</html>
+
