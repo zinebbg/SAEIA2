@@ -53,3 +53,7 @@ Route::get('/partenaires', function () {
 Route::get('/concours', function () {
     return view('concours');
 });
+
+Route::get('/manifeste', function () {
+    return view('manifeste');
+});

@@ -48,7 +48,7 @@
               <a class="nav-link" href="/concours">{{ __('messages.awards') }}</a>
             </li>
             <li class="nav-item dropdown">
-              <a class="nav-link" href="manifeste.php">{{ __('messages.manifesto') }}</a>
+              <a class="nav-link" href="/manifeste">{{ __('messages.manifesto') }}</a>
             </li>
           </ul>
           <!-- Language switcher -->
