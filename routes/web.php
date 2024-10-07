@@ -65,3 +65,7 @@ Route::get('/confirmation', function () {
 Route::get('/apropos', function () {
     return view('apropos');
 });
+
+Route::get('/confirmationSponsoring', function () {
+    return view('confirmationSponsoring');
+});
