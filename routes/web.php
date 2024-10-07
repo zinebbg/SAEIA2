@@ -45,3 +45,7 @@ Route::get('/intervenants', function () {
 Route::get('/organisateurs', function () {
     return view('organisateurs');
 });
+
+Route::get('/partenaires', function () {
+    return view('partenaires');
+});

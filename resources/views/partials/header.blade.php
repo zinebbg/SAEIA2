@@ -37,8 +37,8 @@
                   {{ __('messages.saeia') }}
               </a>
               <ul class="dropdown-menu">
-                <li><a class="dropdown-item" href="organisateurs">{{ __('messages.organizers_head') }}</a></li>
-                <li><a class="dropdown-item" href="partenaires.php">{{ __('messages.partners') }}</a></li>
+                <li><a class="dropdown-item" href="/organisateurs">{{ __('messages.organizers_head') }}</a></li>
+                <li><a class="dropdown-item" href="/partenaires">{{ __('messages.partners') }}</a></li>
               </ul>
             </li>
             <li class="nav-item dropdown">
