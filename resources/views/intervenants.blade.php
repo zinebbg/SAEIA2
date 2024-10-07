@@ -116,12 +116,6 @@
                     <p>{{ __('messages.emmanuel_country') }}</p>
                 </div>
                 <div class="column card">
-                    <img src="{{ asset('assets/jérome.png')}}" alt="Jérôme Béranger">
-                    <p>{{ __('messages.jerome_name') }}</p>
-                    <p>{{ __('messages.jerome_title') }}</p>
-                    <p>{{ __('messages.jerome_country') }}</p>
-                </div>
-                <div class="column card">
                     <img src="{{ asset('assets/vino.png')}}" alt="Vino Pillay">
                     <p>{{ __('messages.vino_name') }}</p>
                     <p>{{ __('messages.vino_title') }}</p>
