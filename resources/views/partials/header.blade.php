@@ -18,7 +18,7 @@
         <div class="collapse navbar-collapse" style="justify-content: center;" id="navbarNavDropdown">
           <ul class="navbar-nav">
             <li class="nav-item dropdown">
-              <a class="nav-link" href="accueil.php">{{ __('messages.home') }}</a>
+              <a class="nav-link" href="/">{{ __('messages.home') }}</a>
             </li>
             <li class="nav-item dropdown">
               <a class="nav-link" href="inscription.php">{{ __('messages.register') }}</a>
@@ -52,12 +52,27 @@
             </li>
           </ul>
           <!-- Language switcher -->
-          <div class="language-switch ms-auto">
-              <a href="{{ url('?lang=' . (app()->getLocale() == 'fr' ? 'en' : 'fr')) }}"
-                 style="background-color: #137dc7; border-radius: 15px; padding: 5px; color: white;">
-                  {{ app()->getLocale() == 'fr' ? 'En' : 'Fr' }}
-              </a>
-          </div>
+            <div class="language-switch ms-auto">
+                <a href="#" id="lang-switch" style="background-color: #137dc7; border-radius: 15px; padding: 5px; color: white;">
+                    {{ app()->getLocale() == 'fr' ? 'En' : 'Fr' }}
+                </a>
+            </div>
+
+            <script>
+                document.getElementById('lang-switch').addEventListener('click', function(event) {
+                    event.preventDefault(); // Prevent the default link behavior
+
+                    // Get current language and determine new language
+                    const currentLang = '{{ app()->getLocale() }}';
+                    const newLang = currentLang === 'fr' ? 'en' : 'fr';
+
+                    // Set the cookie
+                    document.cookie = `lang=${newLang}; path=/; max-age=31536000`; // Expires in 1 year
+
+                    // Optionally, reload the page or redirect to apply the change
+                    location.reload(); // Reloads the page to apply the new language
+                });
+            </script>
         </div>
       </div>
     </div>
