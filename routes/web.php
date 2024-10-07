@@ -21,7 +21,10 @@ Route::get('/comites', function () {
     return view('comites');
 });
 
-
 Route::get('/sponsor', function () {
     return view('sponsor');
+});
+
+Route::get('/sessions', function () {
+    return view('sessions');
 });

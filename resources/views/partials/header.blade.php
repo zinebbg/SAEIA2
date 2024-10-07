@@ -28,7 +28,7 @@
                   {{ __('messages.program') }}
               </a>
               <ul class="dropdown-menu">
-                <li><a class="dropdown-item" href="sessions.php">{{ __('messages.sessions_head') }}</a></li>
+                <li><a class="dropdown-item" href="/sessions">{{ __('messages.sessions_head') }}</a></li>
                 <li><a class="dropdown-item" href="intervenants.php">{{ __('messages.speakers_head') }}</a></li>
               </ul>
             </li>
