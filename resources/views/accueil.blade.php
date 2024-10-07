@@ -29,7 +29,7 @@
         <div class="hero-content">
             <h1>{{ __('messages.title') }}</h1>
             <p>{{ __('messages.description') }}</p>
-            <button class="learn-more-btn" onclick="location.href='aPropos.php'">{{ __('messages.learn_more') }}</button>
+            <button class="learn-more-btn" onclick="location.href='/apropos'">{{ __('messages.learn_more') }}</button>
         </div>
     </div>
 
@@ -59,7 +59,7 @@
             <p>{{ __('messages.ai_intro') }}</p>
             <p>{{ __('messages.ai_ethics') }}</p>
             <p>{{ __('messages.ai_future') }}</p>
-            <a href="aPropos.php"><button class="cta-button">{{ __('messages.learn_more') }}</button></a>
+            <a href="/apropos"><button class="cta-button">{{ __('messages.learn_more') }}</button></a>
         </div>
     </section>
 

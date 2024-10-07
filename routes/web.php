@@ -61,3 +61,7 @@ Route::get('/manifeste', function () {
 Route::get('/confirmation', function () {
     return view('confirmation');
 });
+
+Route::get('/apropos', function () {
+    return view('apropos');
+});
