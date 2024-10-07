@@ -57,3 +57,7 @@ Route::get('/concours', function () {
 Route::get('/manifeste', function () {
     return view('manifeste');
 });
+
+Route::get('/confirmation', function () {
+    return view('confirmation');
+});
