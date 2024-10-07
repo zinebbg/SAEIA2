@@ -32,3 +32,8 @@ Route::get('/sessions', function () {
 Route::get('/poster', function () {
     return view('poster');
 });
+
+
+Route::get('/inscription', function () {
+    return view('inscription');
+});

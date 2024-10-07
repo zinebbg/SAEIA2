@@ -82,7 +82,7 @@
                     </tr>
                     </tbody>
                 </table>
-                <a href="inscription.php" style="color: #4a7ba8;">{{ __('messages.learn_more2') }}</a>
+                <a href="/inscription" style="color: #4a7ba8;">{{ __('messages.learn_more2') }}</a>
             </div>
         </div>
 </section>
