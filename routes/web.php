@@ -41,3 +41,7 @@ Route::get('/inscription', function () {
 Route::get('/intervenants', function () {
     return view('intervenants');
 });
+
+Route::get('/organisateurs', function () {
+    return view('organisateurs');
+});
