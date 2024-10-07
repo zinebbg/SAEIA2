@@ -49,3 +49,7 @@ Route::get('/organisateurs', function () {
 Route::get('/partenaires', function () {
     return view('partenaires');
 });
+
+Route::get('/concours', function () {
+    return view('concours');
+});
