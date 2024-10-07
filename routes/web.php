@@ -28,3 +28,7 @@ Route::get('/sponsor', function () {
 Route::get('/sessions', function () {
     return view('sessions');
 });
+
+Route::get('/poster', function () {
+    return view('poster');
+});
