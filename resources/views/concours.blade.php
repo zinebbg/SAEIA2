@@ -21,17 +21,15 @@
     <div class="img-background">
         <!-- Hero Content -->
         <div class="hero-content">
-            <h1>{{ __('messages.hero_title_con') }}</h1>
+            <h1>{!! __('messages.hero_title_con') !!}</h1>
         </div>
     </div>
 
     <!-- AI World Section -->
     <section class="ai-world-section">
         <div class="left-image">
-        <?php
-        $langcode1 = isset($_SESSION['lang']) ? $_SESSION['lang'] : 'fr';
-        $imagePath1 = $langcode1 === 'fr' ? '../assets/goal.jpg' : '../assets/goals_ang.jpg'; ?>
-        <img src="<?= $imagePath1; ?>" alt="AI World Event"/>
+        
+        <img src="{{ __('messages.goal_img') }}" alt="AI World Event"/>
 
         </div>
         <div class="right-content">
@@ -63,10 +61,7 @@
 
     <section class="ai-world-section">
         <div class="left-image">
-          <?php
-        $langcode = isset($_SESSION['lang']) ? $_SESSION['lang'] : 'fr';
-        $imagePath = $langcode === 'fr' ? '../assets/concours.jpg' : '../assets/concours_ang.jpg'; ?>
-        <img src="<?= $imagePath; ?>" alt="AI World Event"/>
+        <img src="{{ __('messages.concour_img') }}" alt="AI World Event"/>
         </div>
         <div class="right-content">
             <h2>{{ __('messages.phases_title') }}</h2>
@@ -84,7 +79,7 @@
             <p>{{ __('messages.special_offer_description') }}</p>
             <p>{{ __('messages.special_stands_offer') }}</p>
         </div>
-        <div class="right-content" style="width: 40%;">
+        <div class="right-content tabular">
             <table class="table table-hover" style="text-align: left;">
                 <tbody>
                 <tr>

@@ -29,13 +29,11 @@
         <table class="table" style="font-size: 11px;">
             <thead>
                 <tr>
-
-                    @foreach (__('messages.ai_world_table.header') as $header)
-                        <th scope="col" style="background: transparent; width: {{ $header === '' ? '44%' : '14%' }};">
-                            {{ $header }}
-                        </th>
-                    @endforeach
-
+                    <th scope="col" style="background: transparent; width: 250px;"></th>
+                    <th scope="col" style="width: 70px;background-color: rgb(73, 5, 112);color: aliceblue;">{{ __('messages.ai_world_table.header.1') }}</th>
+                    <th scope="col" style="width: 70px;background-color: rgb(115, 73, 139);color: aliceblue;">{{ __('messages.ai_world_table.header.2') }}</th>
+                    <th scope="col" style="width: 70px;background-color: rgb(213, 192, 228);">{{ __('messages.ai_world_table.header.3') }}</th>
+                    <th scope="col" style="width: 70px;">{{ __('messages.ai_world_table.header.4') }}</th>
                 </tr>
             </thead>
             <tbody>

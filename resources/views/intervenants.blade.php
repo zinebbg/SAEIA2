@@ -67,27 +67,22 @@
                     <p>{{ __('messages.yahya_country') }}</p>
                 </div>
                 <div class="column card">
-                    <img src="{{ asset('assets/belouali.png')}}" alt="Belouali Saida">
-                    <p>{{ __('messages.belouali_name') }}</p>
-                    <p>{{ __('messages.belouali_title_1') }}</p>
-                    <p>{{ __('messages.belouali_title_2') }}</p>
-                </div>
-                <div class="column card">
                     <img src="{{ asset('assets/elie.png')}}" alt="Elie Metri">
                     <p>{{ __('messages.elie_name') }}</p>
                     <p style="font-size: 11px;">{{ __('messages.elie_title_1') }}</p>
                     <p style="font-size: 11px;">{{ __('messages.elie_title_2') }}</p>
                     <p>{{ __('messages.elie_country') }}</p>
                 </div>
-            </div>
-
-            <div class="row">
                 <div class="column card">
                     <img src="{{ asset('assets/caroline.png')}}" alt="Caroline Sofie Axelsson">
                     <p>{{ __('messages.caroline_name') }}</p>
                     <p>{{ __('messages.caroline_title') }}</p>
                     <p>{{ __('messages.caroline_country') }}</p>
                 </div>
+            </div>
+
+            <div class="row">
+                
                 <div class="column card">
                     <img src="{{ asset('assets/diana_landi.png')}}" alt="Diana Landi">
                     <p>{{ __('messages.diana_name') }}</p>
@@ -106,15 +101,16 @@
                     <p>{{ __('messages.ana_title') }}</p>
                     <p>{{ __('messages.ana_country') }}</p>
                 </div>
-            </div>
-
-            <div class="row">
                 <div class="column card">
                     <img src="{{ asset('assets/emmanuel.png')}}" alt="Emmanuel Goffi">
                     <p>{{ __('messages.emmanuel_name') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.emmanuel_title') }}</p>
                     <p>{{ __('messages.emmanuel_country') }}</p>
                 </div>
+            </div>
+
+            <div class="row">
+                
                 <div class="column card">
                     <img src="{{ asset('assets/vino.png')}}" alt="Vino Pillay">
                     <p>{{ __('messages.vino_name') }}</p>

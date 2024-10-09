@@ -67,7 +67,7 @@ return [
     "organization_committee" => "Organizing Committee",
     "scientific_committee" => "Scientific Committee",
     "coordination_committee" => "Coordination Committee",
-    "hero_title_con" => "Young Inclusive AI/IT Startup Awards",
+    "hero_title_con" => "Young Inclusive AI/IT <br> Startup Awards",
 
     "objectives_title" => "Objectives",
     "objectives_description" => "This competition, aimed at the most daring and innovative startups, rewards a single winner.",
@@ -163,7 +163,7 @@ return [
     "required_fields" => ": required fields",
     "upload_receipt" => "**Please upload a photo of your bank receipt",
 
-    "hero_content" => "For a Manifesto of Responsible and Inclusive AI Ethics",
+    "hero_content" => "For a Manifesto of Responsible <br> and Inclusive AI Ethics",
     "vision_objectives_title" => "Vision and Objectives",
     "vision_objectives_paragraph_1" => "It is essential to recognize that values and norms vary from one culture to another. This means listening to and integrating the voices of different communities in the development of recommendations. Recommendations must strike a balance between universal ethical principles and the specific needs of different cultures. This helps to avoid cultural biases and ensure that AI respects local traditions and values.",
     "vision_objectives_paragraph_2" => "Ethical standards must be sufficiently flexible to adapt to different contexts while maintaining common core values. This requires a dynamic approach that evolves with sociocultural changes.",
@@ -325,6 +325,8 @@ return [
     "title_confirm_sponsoring" =>"Confirmation of Sponsorship" ,
     "text_confirm_sponsoring" =>" <p>Thank you for submitting your sponsorship form for the African-European Summit on Responsible AI Governance. Your request has been successfully received and is currently being processed.</p> <p>We will contact you shortly, either by email or by phone, to confirm the details of your sponsorship and provide the necessary information. If you have any questions or need further clarification, please feel free to reach out to us at <i style='font-weight:bold;'>saeintelligenceartificielle@gmail.com</i>. We are at your disposal and will be happy to assist you.</p>",
     "sara_img" => "../assets/Sara_en.png",
+    "goal_img" => "../assets/goals_ang.jpg",
+    "concour_img" =>"../assets/concours_ang.jpg",
     "pass_date" =>"You can purchase your pass from 15/10/2024",
     "title_poster_session" => "Poster Session"
 ];

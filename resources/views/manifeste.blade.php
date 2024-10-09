@@ -20,7 +20,7 @@
     <div class="img-background">
         <!-- Hero Content -->
         <div class="hero-content">
-            <h1>{{ __('messages.hero_content') }}</h1>
+            <h1>{!!__('messages.hero_content') !!}</h1>
         </div>
     </div>
 

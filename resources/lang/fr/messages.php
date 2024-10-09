@@ -68,7 +68,7 @@ return [
     "organization_committee" => "Comité d'organisation",
     "scientific_committee" => "Comité scientifique",
     "coordination_committee" => "Comité de coordination",
-    "hero_title_con" => "Young Inclusive AI/IT Startup Awards",
+    "hero_title_con" => "Young Inclusive AI/IT <br>Startup Awards",
 
     "objectives_title" => "Objectifs",
     "objectives_description" => "Ce concours, destiné aux startups les plus audacieuses et innovantes, récompense un seul gagnant.",
@@ -162,7 +162,7 @@ return [
     "submit" => "Envoyer",
     "required_fields" => ": champs obligatoire",
     "upload_receipt" => "**Veuillez charger une photo de votre reçu bancaire",
-    "hero_content" => "Pour un Manifeste de l'éthique de l'IA responsable et inclusive",
+    "hero_content" => "Pour un Manifeste de l'éthique de l'IA <br> responsable et inclusive",
 "vision_objectives_title" => "Vision et objectifs",
 "vision_objectives_paragraph_1" => "Il est essentiel de reconnaître que les valeurs et les normes varient d'une culture à l'autre. Cela implique d'écouter et d'intégrer les voix des différentes communautés dans l'élaboration des recommandations. Les recommandations doivent trouver un équilibre entre des principes éthiques universels et les besoins spécifiques de différentes cultures. Cela permet d'éviter les biais culturels et d'assurer que l'IA respecte les traditions et valeurs locales.",
 "vision_objectives_paragraph_2" => "Les normes éthiques doivent être suffisamment flexibles pour s'adapter à différents contextes tout en maintenant des valeurs fondamentales communes. Cela nécessite une approche dynamique qui évolue avec les changements socioculturels.",
@@ -325,6 +325,8 @@ return [
   "title_confirm_sponsoring" =>"Confirmation de Sponsoring" ,
   "text_confirm_sponsoring" =>" <p>Nous vous remercions pour l'envoi de votre formulaire de sponsoring pour le Sommet Africo-Européen de la Gouvernance Responsable de l'Intelligence Artificielle. Votre demande a bien été reçue et est actuellement en cours de traitement.</p> <p>Nous vous contacterons prochainement, soit par email, soit par téléphone, pour confirmer les détails de votre sponsoring et vous fournir les informations nécessaires. Si vous avez des questions ou souhaitez plus de précisions, n’hésitez pas à nous écrire à <i style='font-weight:bold;'>saeintelligenceartificielle@gmail.com</i>. Nous sommes à votre disposition et serons ravis de vous assister.</p>",
   "sara_img" => "../assets/Sara.png",
+  "concour_img" =>"../assets/concours.jpg",
+  "goal_img" => "../assets/goal.jpg",
   "pass_date" =>"Vous pouvez acquérir votre pass dès le 15/10/2024",
   "title_poster_session" => "Session Posters",
 

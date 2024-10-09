@@ -2,7 +2,7 @@
 <header id="header_one">
   <nav class="navbar navbar-expand-lg milk_bg_lux bg-text-white">
     <div class="container">
-      <a class="navbar-brand" href="/"><img style="margin-bottom: 25px" src="{{ asset('assets/seaia.png') }}" alt="logo AI"></a>
+      <a class="navbar-brand" href="/"><img src="{{ asset('assets/seaia.png') }}" alt="logo AI"></a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
