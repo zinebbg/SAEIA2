@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\FormInscritController;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -69,3 +70,7 @@ Route::get('/apropos', function () {
 Route::get('/confirmationSponsoring', function () {
     return view('confirmationSponsoring');
 });
+Route::post('/form/submit', [FormInscritController::class, 'submit'])->name('form.submit');
+Route::get('/form/confirmation', function () {
+    return view('confirmation');
+})->name('form.confirmation'); // Route to confirmation page
