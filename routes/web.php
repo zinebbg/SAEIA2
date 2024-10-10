@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\FormInscritController;
+use App\Http\Controllers\FormSponsorController;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -61,7 +62,7 @@ Route::get('/manifeste', function () {
 
 Route::get('/confirmation', function () {
     return view('confirmation');
-});
+})->name('confirmation');
 
 Route::get('/apropos', function () {
     return view('apropos');
@@ -69,8 +70,11 @@ Route::get('/apropos', function () {
 
 Route::get('/confirmationSponsoring', function () {
     return view('confirmationSponsoring');
+})->name('confirmationSponsoring');
+
+Route::prefix('form')->group(function () {
+    Route::post('/inscription', [FormInscritController::class, 'submit'])->name('form.register.submit');
+    Route::post('/sponsor', [FormSponsorController::class, 'submit'])->name('form.sponsor.submit');
 });
-Route::post('/form/submit', [FormInscritController::class, 'submit'])->name('form.submit');
-Route::get('/form/confirmation', function () {
-    return view('confirmation');
-})->name('form.confirmation'); // Route to confirmation page
+
+

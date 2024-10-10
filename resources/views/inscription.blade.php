@@ -120,9 +120,9 @@
 <section class="ai-world ai-world-section">
     <h2>{{ __('messages.pass_date') }}</h2>
 </section>
-<section class="formulaire-section">
+<section class="formulaire-section" id="formulaire">
     <div class="container">
-        <form data-testid="renderer-form" action="{{ route('form.submit') }}" method="POST" enctype="multipart/form-data">
+        <form data-testid="renderer-form" action="{{ route('form.register.submit') }}" method="POST" enctype="multipart/form-data">
             @csrf <!-- Protection CSRF -->
             <h2 class="text-center">{{ __('messages.form_title') }}</h2>
             

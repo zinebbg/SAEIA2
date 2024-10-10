@@ -329,5 +329,33 @@ return [
   "goal_img" => "../assets/goal.jpg",
   "pass_date" =>"Vous pouvez acquérir votre pass dès le 15/10/2024",
   "title_poster_session" => "Session Posters",
-
+'validation' => [
+        'Nom' => [
+            'required' => 'Le champ nom est obligatoire.',
+            'regex' => 'Le champ nom ne peut contenir que des lettres, des espaces et des traits d\'union.',
+        ],
+        'Prenom' => [
+            'required' => 'Le champ prénom est obligatoire.',
+            'regex' => 'Le champ prénom ne peut contenir que des lettres, des espaces et des traits d\'union.',
+        ],
+        'Entreprise' => [
+            'required' => 'Le champ entreprise est obligatoire.',
+        ],
+        'TitreEmploi' => [
+            'required' => 'Le champ titre d\'emploi est obligatoire.',
+        ],
+        'Email' => [
+            'required' => 'Le champ email est obligatoire.',
+            'email' => 'Veuillez entrer une adresse email valide.',
+        ],
+        'Phone' => [
+            'regex' => 'Le numéro de téléphone doit contenir exactement 9 chiffres.',
+            'required' => 'Le champ numéro de téléphone est obligatoire.',
+        ],
+        'virement_inscription' => [
+            'required' => 'Veuillez télécharger un fichier pour le virement d\'inscription.',
+            'mimes' => 'Le fichier doit être au format jpeg, png, jpg ou pdf.',
+            'max' => 'Le fichier ne doit pas dépasser 2 Mo.',
+        ],
+    ],
 ];

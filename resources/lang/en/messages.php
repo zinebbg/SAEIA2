@@ -328,5 +328,34 @@ return [
     "goal_img" => "../assets/goals_ang.jpg",
     "concour_img" =>"../assets/concours_ang.jpg",
     "pass_date" =>"You can purchase your pass from 15/10/2024",
-    "title_poster_session" => "Poster Session"
+    "title_poster_session" => "Poster Session",
+    'validation' => [
+        'Nom' => [
+            'required' => 'The name field is required.',
+            'regex' => 'The name field can only contain letters, spaces, and hyphens.',
+        ],
+        'Prenom' => [
+            'required' => 'The first name field is required.',
+            'regex' => 'The first name field can only contain letters, spaces, and hyphens.',
+        ],
+        'Entreprise' => [
+            'required' => 'The organization field is required.',
+        ],
+        'TitreEmploi' => [
+            'required' => 'The job title field is required.',
+        ],
+        'Email' => [
+            'required' => 'The email field is required.',
+            'email' => 'Please enter a valid email address.',
+        ],
+        'Phone' => [
+            'regex' => 'The phone number must contain exactly 9 digits.',
+            'required' => 'The phone field is required.',
+        ],
+        'virement_inscription' => [
+            'required' => 'Please upload a file for registration payment.',
+            'mimes' => 'The file must be a jpeg, png, jpg, or pdf.',
+            'max' => 'The file must not exceed 2MB.',
+        ],
+    ],
 ];

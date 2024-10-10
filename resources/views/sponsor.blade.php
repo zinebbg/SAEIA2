@@ -90,115 +90,115 @@
 <section class="ai-world ai-world-section">
     <h2>{{ __('messages.pass_date') }}</h2>
 </section>
-    <section class="formulaire-section">
-        <div class="container">
-              <form data-testid="renderer-form" action="../formHandler/sponsorFormHanlder.php" method="POST" enctype="multipart/form-data">
-                  <h2 class="text-center">{{ __('messages.form_title2') }}</h2>
-                <div data-testid="dynamic-input-wrapper" class="element-form">
-                    <div data-testid="dynamic-input-formgroup" id="Nom" >
+<section class="formulaire-section" id="formulaire">
+    <div class="container">
+    <form data-testid="renderer-form" action="{{ route('form.sponsor.submit') }}" method="POST" enctype="multipart/form-data">
+    @csrf <!-- CSRF Protection -->
+    <h2 class="text-center">{{ __('messages.form_title') }}</h2>
+    
+    @php
+        // Fields configuration
+        $fields = [
+            'Nom' => __('messages.name'),
+            'Prenom' => __('messages.first_name'),
+            'Entreprise' => __('messages.organization'),
+            'TitreEmploi' => __('messages.job_title'),
+            'Email' => __('messages.email'),
+        ];
+    @endphp
 
-                        <div>
-                            <label data-testid="dynamic-input-controllabel">{{ __('messages.name') }} <i class="text-danger">*</i></label>
-                        </div>
-                        <input data-testid="Text-Input" name="Nom" aria-label="Nom" type="text" class="form-control" value="{{ $_SESSION['SPONSOR_DATA']['familyName'] ?? '' }}" required>
-                        <i class="text-danger">{{ $_SESSION['SPONSOR_ERRORS']['familyNameerr'] ?? '' }}</i>
-
-                    </div>
+    <!-- Dynamic Fields Generation -->
+    @foreach ($fields as $name => $label)
+        <div data-testid="dynamic-input-wrapper" class="element-form">
+            <div data-testid="dynamic-input-formgroup" id="{{ $name }}">
+                <div>
+                    <label data-testid="dynamic-input-controllabel">{{ $label }}<i class="text-danger">*</i></label>
                 </div>
-                <div data-testid="dynamic-input-wrapper" class="element-form">
-                    <div data-testid="dynamic-input-formgroup" id="Prenom" >
-
-                        <div><label data-testid="dynamic-input-controllabel">{{ __('messages.first_name') }} <i class="text-danger">*</i></label></div>
-                        <input data-testid="Text-Input" name="Prenom" aria-label="Prenom" type="text" class="form-control" value="<?php echo $_SESSION["SPONSOR_DATA"]["firstName"] ?? ""; ?>" required>
-
-                        <i class="text-danger"> <?php echo $_SESSION["SPONSOR_ERRORS"]["firstNameerr"] ?? ""; ?></i>
-                    </div>
-                </div>
-                <div data-testid="dynamic-input-wrapper" class="element-form">
-                    <div data-testid="dynamic-input-formgroup" id="Company" >
-
-                        <div><label data-testid="dynamic-input-controllabel" >{{ __('messages.organization') }} <i class="text-danger">*</i></label></div>
-                        <input data-testid="Text-Input" name="Entreprise" aria-label="Entreprise" type="text" class="form-control" value="<?php echo $_SESSION["SPONSOR_DATA"]["entreprise"] ?? ""; ?>" required>
-                        <i class="text-danger"> <?php echo $_SESSION["SPONSOR_ERRORS"]["entrepriseerr"] ?? ""; ?></i>
-                    </div>
-                </div>
-                <div data-testid="dynamic-input-wrapper" class="element-form">
-                    <div data-testid="dynamic-input-formgroup" id="JobTitle" >
-
-                        <div><label data-testid="dynamic-input-controllabel" >{{ __('messages.job_title') }} <i class="text-danger">*</i></label></div>
-                        <input data-testid="Text-Input" name="TitreEmploi" maxlength="100" aria-label="TitreEmploi" type="text" class="form-control" value="<?php echo $_SESSION["SPONSOR_DATA"]["jobTitle"] ?? ""; ?>" required>
-
-                        <i class="text-danger"> <?php echo $_SESSION["SPONSOR_ERRORS"]["jobtitleerr"] ?? ""; ?></i>
-                    </div>
-                </div>
-                <div data-testid="dynamic-input-wrapper" class="element-form">
-                    <div data-testid="dynamic-input-formgroup" id="Email" >
-                        <div><label data-testid="dynamic-input-controllabel" >{{ __('messages.email') }} <i class="text-danger">*</i></label></div>
-                        <input data-testid="Email-Input" name="Email" maxlength="80" aria-label="Email" type="email" class="form-control" value="<?php echo $_SESSION["SPONSOR_DATA"]["email"] ?? ""; ?>" required>
-                        <i class="text-danger"> <?php echo $_SESSION["SPONSOR_ERRORS"]["emailerr"] ?? ""; ?></i>
-                    </div>
-                </div>
-                <div data-testid="dynamic-input-wrapper" class="element-form">
-                    <div data-testid="dynamic-input-formgroup" id="Phone">
-                        <div><label data-testid="dynamic-input-controllabel" >{{ __('messages.phone') }}<i class="text-danger">*</i></label></div>
-                        <div data-testid="Telephone-Input" >
-                        <div class="telephone-input-container " >
-                              <div class="input-group mb-3" >
-                                <select name="country_code" style="width:41%;" class="input-group-text">
-                                <option id="<?php echo $_SESSION["SPONSOR_DATA"]["countryCode"] ?? "212"; ?>" selected > <?php echo $_SESSION["SPONSOR_DATA"]["countryCode"] ?? "Morocco (+212)"; ?> </option>
-                                  <?php
-                                  foreach ( config('countryCodes') as $key => $value ) {
-                                      echo "<option id='".$key."'> ".$value."  </option>";
-                                  }
-                                  ?>
-                                  </select>
-                                  <input name="Phone" maxlength="9" type="text" class="form-control" value="<?php echo $_SESSION["SPONSOR_DATA"]["phone"] ?? ""; ?>" required>
-                              </div>
-                              <i class="text-danger"> <?php echo $_SESSION["SPONSOR_ERRORS"]["phoneerr"] ?? ""; ?></i>
-                          </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div data-testid="dynamic-input-wrapper" class="element-form">
-                    <div data-testid="dynamic-input-formgroup" id="sponsor">
-                        <div><label data-testid="dynamic-input-controllabel" >{{ __('messages.sponsor_type') }}<i class="text-danger">*</i></label></div>
-                        <div data-testid="Pass-Input" >
-                            <div class="pass-input-container">
-                                <select class="form-control" name="sponsoring_type" required>
-                                    <option value="<?php echo $_SESSION["SPONSOR_DATA"]["sponsorType"] ?? "1"; ?>" selected><?php echo $_SESSION["SPONSOR_DATA"]["sponsorTypeVal"] ?? "Business"; ?></option>
-                                    <option value="2">Silver</option>
-                                    <option value="3">Gold</option>
-                                  </select>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div data-testid="dynamic-input-wrapper" class="element-form">
-                    <div data-testid="dynamic-input-formgroup" id="virement">
-                        <div><label data-testid="dynamic-input-controllabel" >{{ __('messages.transfer_photo') }}<i class="text-danger">*</i> <i class="text-primary">**</i></label></div>
-
-                        <div data-testid="virement-Input" >
-                            <div class="virement-input-container"><input name="virement_sponsor" type="file" class="form-control"></div>
-                            <i class="text-danger"> <?php echo $_SESSION["SPONSOR_ERRORS"]["virementerr"] ?? ""; ?></i>
-
-                            <div><label data-testid="dynamic-input-controllabel" > <i class="text-primary">**veuiller charger une photo de votre reçu bancaire</i> </label></div>
-
-                        </div>
-                    </div>
-                </div>
-
-             <div class="div-btn">
-             <a href="#!"><button class="cta-button grise"> {{ __('messages.submit') }} </button></a>
-             <!--
-                <input data-dtm="submit_form_response" type="submit" value="{{ __('messages.submit') }}" class="btn btn-override btn-primary">
-                                -->
+                <input 
+                    data-testid="Text-Input" 
+                    name="{{ $name }}" 
+                    aria-label="{{ $name }}" 
+                    type="{{ $name === 'Email' ? 'email' : 'text' }}" 
+                    class="form-control @error($name) is-invalid @enderror" 
+                    value="{{ old($name, session('SPONSOR_DATA.' . strtolower($name), '')) }}" 
+                    required
+                >
+                @error($name)
+                    <div class="text-danger">{{ $message }}</div>
+                @enderror
             </div>
-            <div><label data-testid="dynamic-input-controllabel" > <i class="text-danger">* </i><i>: champs obligatoire</i> </label></div>
+        </div>
+    @endforeach
 
-               </form>
-         </div>
-    </section>
+    <!-- Phone Number with Country Code -->
+    <div data-testid="dynamic-input-wrapper" class="element-form">
+        <div data-testid="dynamic-input-formgroup" id="Phone">
+            <div>
+                <label data-testid="dynamic-input-controllabel">{{ __('messages.phone') }}</label>
+            </div>
+            <div class="telephone-input-container">
+                <div class="input-group mb-3">
+                    <select name="country_code" class="input-group-text" style="width:41%;">
+                        <option selected>{{ old('country_code', session('SPONSOR_DATA.countryCode', 'Morocco (+212)')) }}</option>
+                        @foreach (config('countryCodes') as $key => $value)
+                            <option value="{{ $key }}">{{ $value }}</option>
+                        @endforeach
+                    </select>
+                    <input name="Phone" maxlength="9" type="text" class="form-control @error('Phone') is-invalid @enderror" value="{{ old('Phone', session('SPONSOR_DATA.phone', '')) }}">
+                </div>
+                @error('Phone')
+                    <div class="text-danger">{{ $message }}</div>
+                @enderror
+            </div>
+        </div>
+    </div>
+
+    <!-- Sponsor Type -->
+    <div data-testid="dynamic-input-wrapper" class="element-form">
+        <div data-testid="dynamic-input-formgroup" id="sponsor">
+            <div>
+                <label data-testid="dynamic-input-controllabel">{{ __('messages.sponsor_type') }}<i class="text-danger">*</i></label>
+            </div>
+            <select class="form-control @error('sponsoring_type') is-invalid @enderror" name="sponsoring_type" required>
+                <option selected>{{ old('sponsoring_type', session('SPONSOR_DATA.sponsorTypeVal', 'Business')) }}</option>
+                <option value="2">Silver</option>
+                <option value="3">Gold</option>
+            </select>
+            @error('sponsoring_type')
+                <div class="text-danger">{{ $message }}</div>
+            @enderror
+        </div>
+    </div>
+
+    <!-- Transfer Photo -->
+    <div data-testid="dynamic-input-wrapper" class="element-form">
+        <div data-testid="dynamic-input-formgroup" id="virement">
+            <div>
+                <label data-testid="dynamic-input-controllabel">{{ __('messages.transfer_photo') }}<i class="text-danger">*</i></label>
+            </div>
+            <input name="virement_sponsor" type="file" class="form-control @error('virement_sponsor') is-invalid @enderror" required>
+            @error('virement_sponsor')
+                <div class="text-danger">{{ $message }}</div>
+            @enderror
+            <div>
+                <label><i class="text-primary">**{{ __('messages.upload_receipt') }}</i></label>
+            </div>
+        </div>
+    </div>
+
+    <!-- Submit Button -->
+    <div class="div-btn">
+        <button type="submit" class="cta-button grise">{{ __('messages.submit') }}</button>
+    </div>
+
+    <div>
+        <label><i class="text-danger">*</i><i>: {{ __('messages.required_fields') }}</i></label>
+    </div>
+</form>
+
+    </div>
+</section>
+
  <!-- footer -->
     @include('partials.footer')
   <!-- end of footer-->
