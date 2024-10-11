@@ -95,7 +95,7 @@
                 </div>
                 <div class="column">
                     <a href="https://www.annalindhfoundation.org/fr" style="margin: 20px;">
-                        <img src="{{ asset('assets/Anna-Lindh-Foundation1.png') }}" alt="Anna Lindh Foundation" style="width: 180px;" />
+                        <img src="{{ asset('assets/alflogo.png') }}" alt="Anna Lindh Foundation" style="width: 180px;" />
                     </a>
                 </div>
                 <div class="column">

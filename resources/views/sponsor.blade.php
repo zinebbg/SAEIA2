@@ -118,10 +118,10 @@
                     data-testid="Text-Input" 
                     name="{{ $name }}" 
                     aria-label="{{ $name }}" 
-                    type="{{ $name === 'Email' ? 'email' : 'text' }}" 
+                    type="text" 
                     class="form-control @error($name) is-invalid @enderror" 
                     value="{{ old($name, session('SPONSOR_DATA.' . strtolower($name), '')) }}" 
-                    required
+                    
                 >
                 @error($name)
                     <div class="text-danger">{{ $message }}</div>
@@ -134,7 +134,7 @@
     <div data-testid="dynamic-input-wrapper" class="element-form">
         <div data-testid="dynamic-input-formgroup" id="Phone">
             <div>
-                <label data-testid="dynamic-input-controllabel">{{ __('messages.phone') }}</label>
+                <label data-testid="dynamic-input-controllabel">{{ __('messages.phone') }}<i class="text-danger">*</i></label>
             </div>
             <div class="telephone-input-container">
                 <div class="input-group mb-3">
@@ -159,8 +159,8 @@
             <div>
                 <label data-testid="dynamic-input-controllabel">{{ __('messages.sponsor_type') }}<i class="text-danger">*</i></label>
             </div>
-            <select class="form-control @error('sponsoring_type') is-invalid @enderror" name="sponsoring_type" required>
-                <option selected>{{ old('sponsoring_type', session('SPONSOR_DATA.sponsorTypeVal', 'Business')) }}</option>
+            <select class="form-control @error('sponsoring_type') is-invalid @enderror" name="sponsoring_type" >
+                <option value="1" selected>Business</option>
                 <option value="2">Silver</option>
                 <option value="3">Gold</option>
             </select>

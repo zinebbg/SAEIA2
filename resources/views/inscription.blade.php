@@ -148,10 +148,9 @@
                             data-testid="Text-Input" 
                             name="{{ $name }}" 
                             aria-label="{{ $name }}" 
-                            type="{{ $name === 'Email' ? 'email' : 'text' }}" 
+                            type="text" 
                             class="form-control @error($name) is-invalid @enderror" 
                             value="{{ old($name, session('ATTENDANCE_DATA.' . strtolower($name), '')) }}" 
-                            required
                         >
                         @error($name)
                             <div class="text-danger">{{ $message }}</div>
@@ -189,8 +188,8 @@
                     <div>
                         <label data-testid="dynamic-input-controllabel">{{ __('messages.pass_type') }}<i class="text-danger">*</i></label>
                     </div>
-                    <select class="form-control @error('pass_type') is-invalid @enderror" name="pass_type" required>
-                        <option selected>{{ old('pass_type', session('ATTENDANCE_DATA.passTypeVal', 'Pass Guest')) }}</option>
+                    <select class="form-control @error('pass_type') is-invalid @enderror" name="pass_type" >
+                        <option value="1" selected>Pass Guest</option>
                         <option value="2">Pass Attendee</option>
                         <option value="3">Pass Premium</option>
                         <option value="4">Pass VIP</option>
@@ -207,7 +206,7 @@
                     <div>
                         <label data-testid="dynamic-input-controllabel">{{ __('messages.transfer_photo') }}<i class="text-danger">*</i></label>
                     </div>
-                    <input name="virement_inscription" type="file" class="form-control @error('virement_inscription') is-invalid @enderror" required>
+                    <input name="virement_inscription" type="file" class="form-control @error('virement_inscription') is-invalid @enderror" >
                     @error('virement_inscription')
                         <div class="text-danger">{{ $message }}</div>
                     @enderror

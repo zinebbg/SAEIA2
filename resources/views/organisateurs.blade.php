@@ -47,7 +47,7 @@
 <div class="line-separator"></div>
 <section class="ai-world-section">
     <div class="left-image">
-        <img src="{{ asset('assets/Anna-Lindh-Foundation1.png') }}" style="width: 350px;" alt="Anna-Lindh-Foundation">
+        <img src="{{ asset('assets/alflogo.png') }}" style="width: 350px;" alt="Anna-Lindh-Foundation">
     </div>
     <div class="right-content">
         <h2>{{ __('messages.foundation') }}</h2>
