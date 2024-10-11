@@ -95,17 +95,17 @@
                 </div>
                 <div class="column">
                     <a href="https://www.annalindhfoundation.org/fr" style="margin: 20px;">
-                        <img src="{{ asset('assets/alflogo.png') }}" alt="Anna Lindh Foundation" style="width: 180px;" />
+                        <img src="{{ asset('assets/alflogo.png') }}" alt="Anna Lindh Foundation" style="width: 200px; margin-top : 15%" />
                     </a>
                 </div>
                 <div class="column">
                     <a href="https://mia.ump.ma/" style="margin: 20px;">
-                        <img src="{{ asset('assets/miaLogo.png') }}" alt="Mia" style="width: 110px;" />
+                        <img src="{{ asset('assets/miaLogo.png') }}" alt="Mia" style="width: 120px;" />
                     </a>
                 </div>
                 <div class="column">
                     <a href="https://institut-europia.eu/" style="margin: 20px;">
-                        <img src="{{ asset('assets/europIA1.png') }}" alt="EuropIA" style="width: 170px;" />
+                        <img src="{{ asset('assets/europIA1.png') }}" alt="EuropIA" style="width: 280px;" />
                     </a>
                 </div>
             </div>

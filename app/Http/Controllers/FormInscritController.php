@@ -44,8 +44,7 @@ class FormInscritController extends Controller
                 'in:1,2,3,4' // Restrict to specific values
             ],
             'virement_inscription' => [
-                'required', 
-                'file', 
+                'required',  
                 'mimes:jpeg,png,jpg,pdf', 
                 'max:2048' // 2MB limit
             ],

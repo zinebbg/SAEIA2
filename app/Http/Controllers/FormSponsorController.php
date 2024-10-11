@@ -42,9 +42,8 @@ class FormSponsorController extends Controller
             'in:1,2,3'
         ],
         'virement_sponsor' => [
-            'required', 
-            'image', 
-            'mimes:jpeg,png,jpg', 
+            'required',  
+            'mimes:jpeg,png,jpg,pdf', 
             'max:2048' // 2MB limit
         ],
     ], [

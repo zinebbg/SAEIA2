@@ -176,7 +176,7 @@
             <div>
                 <label data-testid="dynamic-input-controllabel">{{ __('messages.transfer_photo') }}<i class="text-danger">*</i></label>
             </div>
-            <input name="virement_sponsor" type="file" class="form-control @error('virement_sponsor') is-invalid @enderror" required>
+            <input name="virement_sponsor" type="file" class="form-control @error('virement_sponsor') is-invalid @enderror">
             @error('virement_sponsor')
                 <div class="text-danger">{{ $message }}</div>
             @enderror

@@ -192,6 +192,10 @@ nav ul li a {
     background-position: center;
     background-size: cover;
     overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
 }
 
 .video-background iframe {
@@ -224,7 +228,7 @@ width: 40%;
 
 .hero-content h1 {
     padding-top: 200px;
-    font-size: 4rem;
+    font-size: 4vw;
     font-weight: 700;
     width: 80%;            /* Set width to 80% */
     margin: 0 auto;         /* Center the text horizontally */
