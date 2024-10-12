@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\FormInscritController;
 use App\Http\Controllers\FormSponsorController;
+use App\Http\Controllers\ParticipantController;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -76,5 +77,11 @@ Route::prefix('form')->group(function () {
     Route::post('/inscription', [FormInscritController::class, 'submit'])->name('form.register.submit');
     Route::post('/sponsor', [FormSponsorController::class, 'submit'])->name('form.sponsor.submit');
 });
+
+Route::get('/participants', [ParticipantController::class, 'index'])->name('participants.index');
+Route::get('/participants/{id}/edit', [ParticipantController::class, 'edit'])->name('participants.edit');
+Route::put('/participants/{id}', [ParticipantController::class, 'update'])->name('participants.update');
+Route::delete('/participants/{id}', [ParticipantController::class, 'destroy'])->name('participants.destroy');
+
 
 
