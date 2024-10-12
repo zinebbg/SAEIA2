@@ -16,7 +16,8 @@ return [
     "human_potential" => "Potentiel humain : La population de l'Oriental est jeune et dynamique, avec un potentiel important en termes d'éducation et d'innovation. Les initiatives locales en faveur de l'entrepreneuriat et de la formation professionnelle soutiennent le développement de compétences et la création d'emplois.",
     "organizers" => "Organisateurs",
     "november_dates" => "Novembre 28-29, 2024",
-    "location" => "<a style='color:inherit;' href ='https://www.google.com/maps/place/Campus+du+Savoir/@34.7354861,-1.9702465,12.48z/data=!4m6!3m5!1s0xd78668ecd1ac9fd:0xdc5ec8af174d47a7!8m2!3d34.7697796!4d-1.9425258!16s%2Fg%2F11g8wv6d_l?hl=fr&entry=ttu&g_ep=EgoyMDI0MTAwMi4xIKXMDSoASAFQAw%3D%3D'>Campus du savoir,<br/>Université Mohammed Premier, Oujda</a>",
+    "desktop_location" => "<a style='color:inherit;' href ='https://www.google.com/maps/place/Campus+du+Savoir/@34.7354861,-1.9702465,12.48z/data=!4m6!3m5!1s0xd78668ecd1ac9fd:0xdc5ec8af174d47a7!8m2!3d34.7697796!4d-1.9425258!16s%2Fg%2F11g8wv6d_l?hl=fr&entry=ttu&g_ep=EgoyMDI0MTAwMi4xIKXMDSoASAFQAw%3D%3D'>Campus du savoir,<br/>Université Mohammed Premier, Oujda</a>",
+    "mobile_location" => "<a style='color:inherit;' href ='https://www.google.com/maps/place/Campus+du+Savoir/@34.7354861,-1.9702465,12.48z/data=!4m6!3m5!1s0xd78668ecd1ac9fd:0xdc5ec8af174d47a7!8m2!3d34.7697796!4d-1.9425258!16s%2Fg%2F11g8wv6d_l?hl=fr&entry=ttu&g_ep=EgoyMDI0MTAwMi4xIKXMDSoASAFQAw%3D%3D'>Campus du savoir,UMP, Oujda</a>",
     "become_exhibitor" => "Become an exhibitor",
     "home" => "Accueil",
     "register" => "S'inscrire",
@@ -189,6 +190,19 @@ return [
     "yahya_name" => "Yahya EL MIR",
     "yahya_title" => "Fondateur et PDG de Ziwig",
     "yahya_country" => "France et Maroc",
+    
+    "annemette_name" => "Annemette Broch",
+    "annemette_title" => "Fondatrice de la Fondation DATA for GOOD",
+    "annemette_country" => "Danemark",
+
+    "nagla_name" => "Nagla Rizk",
+    "nagla_title" => "Directrice fondatrice, Centre d'accès au savoir pour le développement, Université américaine",
+    "nagla_country" => "Caire",
+
+
+    "hajar_name" => "Hajar Bouabdali",
+    "hajar_title" => "Experte en transformation digitale Conseillère du Ministre de l’Enseignement Supérieur",
+    "hajar_country" => "Maroc",
 
     "belouali_name" => "Belouali Saida",
     "belouali_title_1" => "Professeur Université Mohammed Ier",
@@ -228,9 +242,9 @@ return [
     "ana_title" => "STEAM4SDG| W4EA",
     "ana_country" => "Roumanie",
 
-    "emmanuel_name" => "Emmanuel Goffi",
-    "emmanuel_title" => "ISEP - École d'ingénieurs du numérique",
-    "emmanuel_country" => "France",
+    "ribeiro_name" => "Jérôme RIBEIRO",
+    "ribeiro_title" => "Fondateur de Human AI",
+    "ribeiro_country" => "France",
 
     "jerome_name" => "Jérôme Béranger",
     "jerome_title" => "CEO d'ADELIAA",

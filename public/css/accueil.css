@@ -31,12 +31,7 @@ body {
     z-index: 1000;
     border: red 1px solid;
 } */
-/* media queries */
-@media screen and (max-width: 991px) {
-    .festival_infos{
-        display: none;
-    }
-}
+
 
 @media screen and (min-width: 992px) {
     .mobile_nav{
@@ -158,6 +153,29 @@ nav ul {
 nav ul li {
     margin: 0 9px;
 }
+/* Different text for phones (below 600px) */
+@media only screen and (max-width: 600px) {
+    .place-text-mobile {
+        display: inline-block; /* Show the mobile version */
+        font-size: 14px; /* Adjust the font size for mobile */
+    }
+    
+    .place-text-desktop {
+        display: none; /* Hide the desktop version on mobile */
+    }
+}
+
+/* For larger screens (above 600px) */
+@media only screen and (min-width: 601px) {
+    .place-text-mobile {
+        display: none; /* Hide the mobile version on larger screens */
+    }
+
+    .place-text-desktop {
+        display: inline-block; /* Show the desktop version */
+        font-size: 16px; /* Adjust the font size for desktop */
+    }
+}
 
 nav ul li a {
     text-decoration: none;
@@ -198,6 +216,56 @@ nav ul li a {
     align-items: center;
     text-align: center;
 }
+/* Adjust for mobile view */
+@media only screen and (max-width: 600px) {
+    .header_head {
+        display: flex;
+        flex-direction: column; /* Stack items vertically */
+        align-items: flex-start; /* Align content to the left */
+        width: 100%;
+    }
+
+    .festival_infos {
+        padding-top: 0px;
+    }
+
+    .festival_infos,
+    .header_btn {
+        width: 100%; /* Ensure each section takes full width */
+        display: flex;
+        justify-content: flex-start; /* Align to the left side */
+        margin-bottom: 10px; /* Add space between elements */
+        left: 150px;
+        top: 80px;
+    }
+    .i_place_time {
+        display: inline-block;
+        font-size: 14px; /* Adjust font size for readability */
+    }
+
+    .header_btn a {
+        width: auto;
+       
+    }
+
+    /* Keep the language switcher and other nav items centered */
+    .navbar-nav {
+        text-align: center;
+    }
+
+    .navbar-nav .nav-item {
+        display: block;
+        margin-bottom: 10px;
+    }
+
+    .language-switch {
+        text-align: center;
+        margin-top: 10px;
+    }
+}
+
+
+
 
 .video-background iframe {
     position: absolute;
@@ -524,6 +592,7 @@ width: 40%;
     flex-wrap: wrap;
     justify-content: center; /* Center the cards */
     margin: 0 -15px;
+    max-width: 96%;
 }
 
 .column {
@@ -685,18 +754,36 @@ footer {
 
 /* Other footer sections styling remains the same */
 
-@media (max-width: 768px) {
+@media (max-width: 767px) {
+    
+    .footer-container {
+        padding: 10px;
+    }
     .footer-top {
         flex-direction: column;
-        text-align: center;
-    }
-
-    .footer-top-left {
-        margin-right: 0;
+        align-items: flex-start;
     }
 
     .footer-top-right {
-        max-width: 100%;
+        text-align: left;
+        margin-top: 10px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-section {
+        width: 100%;
+    }
+
+    .social-container {
+        flex-direction: column;
+    }
+
+    .social-icons a {
+        margin: 10px;
     }
 }
 .footer-paragraph

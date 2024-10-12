@@ -16,7 +16,9 @@ return [
     "human_potential" => "Human potential: The population of the Oriental is young and dynamic, with significant potential in terms of education and innovation. Local initiatives supporting entrepreneurship and vocational training help develop skills and create jobs.",
     "organizers" => "Organizers",
     "november_dates" => "November 28-29, 2024",
-    "location" => "<a style='color:inherit;' href ='https://www.google.com/maps/place/Campus+du+Savoir/@34.7354861,-1.9702465,12.48z/data=!4m6!3m5!1s0xd78668ecd1ac9fd:0xdc5ec8af174d47a7!8m2!3d34.7697796!4d-1.9425258!16s%2Fg%2F11g8wv6d_l?hl=fr&entry=ttu&g_ep=EgoyMDI0MTAwMi4xIKXMDSoASAFQAw%3D%3D'>Knowledge Campus,<br/>Mohammed Premier University, Oujda</a>",
+    "desktop_location" => "<a style='color:inherit;' href ='https://www.google.com/maps/place/Campus+du+Savoir/@34.7354861,-1.9702465,12.48z/data=!4m6!3m5!1s0xd78668ecd1ac9fd:0xdc5ec8af174d47a7!8m2!3d34.7697796!4d-1.9425258!16s%2Fg%2F11g8wv6d_l?hl=fr&entry=ttu&g_ep=EgoyMDI0MTAwMi4xIKXMDSoASAFQAw%3D%3D'>Knowledge Campus,<br/>Mohammed Premier University, Oujda</a>",
+    "mobile_location" => "<a style='color:inherit;' href ='https://www.google.com/maps/place/Campus+du+Savoir/@34.7354861,-1.9702465,12.48z/data=!4m6!3m5!1s0xd78668ecd1ac9fd:0xdc5ec8af174d47a7!8m2!3d34.7697796!4d-1.9425258!16s%2Fg%2F11g8wv6d_l?hl=fr&entry=ttu&g_ep=EgoyMDI0MTAwMi4xIKXMDSoASAFQAw%3D%3D'>Knowledge Campus, UMP, Oujda</a>",
+    
     "become_exhibitor" => "Become an exhibitor",
     "home" => "Home",
     "register" => "Register",
@@ -191,6 +193,18 @@ return [
     "yahya_title" => "Founder and CEO of Ziwig",
     "yahya_country" => "France and Morocco",
 
+    "annemette_name" => "Annemette Broch",
+    "annemette_title" => "Founder of the DATA for GOOD Foundation",
+    "annemette_country" => "Denmark",
+
+    "nagla_name" => "Nagla Rizk",
+    "nagla_title" => "Founding Director, Center for Access to Knowledge for Development, American University",
+    "nagla_country" => "Cairo",
+
+    "hajar_name" => "Hajar Bouabdali",
+    "hajar_title" => "Expert in digital transformation Advisor to the Minister of Higher Education",
+    "hajar_country" => "Morocco",
+
     "belouali_name" => "Belouali Saida",
     "belouali_title_1" => "Professor Mohammed I University",
     "belouali_title_2" => "AIEB-UNESCO",
@@ -228,9 +242,9 @@ return [
     "ana_title" => "STEAM4SDG| W4EA",
     "ana_country" => "Romania",
 
-    "emmanuel_name" => "Emmanuel Goffi",
-    "emmanuel_title" => "ISEP - School of Digital Engineering",
-    "emmanuel_country" => "France",
+    "ribeiro_name" => "Jérôme RIBEIRO",
+    "ribeiro_title" => "Founder of Human AI",
+    "ribeiro_country" => "France",
 
     "jerome_name" => "Jérôme Béranger",
     "jerome_title" => "CEO of ADELIAA",

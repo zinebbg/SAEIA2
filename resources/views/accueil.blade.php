@@ -74,7 +74,7 @@
             <p>{{ __('messages.human_potential') }}</p>
         </div>
         <div class="right-content">
-            <img src="{{ asset('assets/oriental.jpg') }}" alt="l'Oriental Marocain">
+            <img src="{{ asset('assets/aaaaa.png') }}" alt="l'Oriental Marocain">
         </div>
     </section>
 

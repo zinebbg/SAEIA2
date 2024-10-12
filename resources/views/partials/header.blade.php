@@ -10,8 +10,14 @@
         <div class="festival_infos">
           <p>
             <span><i style="color: #137dc7;" class="fa-solid fa-calendar-days"></i> <span class="text-white i_place_time">{{ __('messages.november_dates') }}</span></span><br>
-            <span><i style="color: #137dc7;" class="fa-solid fa-location-dot"></i> <span class="text-white i_place_time">{!! __('messages.location') !!}</span></span>
-          </p>
+            <span class="place-text-mobile">
+        <i style="color: #137dc7;" class="fa-solid fa-location-dot"></i> <span class="text-white i_place_time">{!! __('messages.mobile_location') !!}</span>
+    </span>
+    
+    <!-- Desktop version of the location text -->
+    <span class="place-text-desktop">
+        <i style="color: #137dc7;" class="fa-solid fa-location-dot"></i> <span class="text-white i_place_time">{!! __('messages.desktop_location') !!}</span>
+    </span>          </p>
         </div>
         <div class="header_btn"><a class="btn btn-danger btn-override" href="/sponsor">{{ __('messages.become_exhibitor') }}</a></div>
 
