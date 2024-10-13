@@ -85,7 +85,7 @@ class FormInscritController extends Controller
             'organisation' => $validatedData['Entreprise'],
             'titre_emploi' => $validatedData['TitreEmploi'],
             'email' => $validatedData['Email'],
-            'numero_tel' => $validatedData['Phone'],
+            'numero_tel' => preg_replace('/.*\((.*?)\).*/', '$1', $validatedData['country_code']) . $validatedData['Phone'],
             'type_pass' => $validatedData['pass_type'],
             'photo_de_virement' => $validatedData['photo_de_virement'],
         ]);

@@ -27,7 +27,11 @@
 
 
 <div class="container mt-5">
-    <h1>Participants List</h1>
+    <div class="d-flex justify-content-between">
+        <h1>Participants List</h1>
+        <a href="{{ route('logout') }}" class="btn btn-danger align-self-center"><i class="fas fa-sign-out-alt"></i> Logout</a>
+    </div>
+
 
     @if(session('success'))
         <div class="alert alert-success">{{ session('success') }}</div>

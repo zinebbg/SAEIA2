@@ -4,6 +4,7 @@ use App\Http\Controllers\FormInscritController;
 use App\Http\Controllers\FormSponsorController;
 use App\Http\Controllers\ParticipantController;
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\Auth\LoginController;
 
 /*
 |--------------------------------------------------------------------------
@@ -78,10 +79,19 @@ Route::prefix('form')->group(function () {
     Route::post('/sponsor', [FormSponsorController::class, 'submit'])->name('form.sponsor.submit');
 });
 
-Route::get('/participants', [ParticipantController::class, 'index'])->name('participants.index');
-Route::get('/participants/{id}/edit', [ParticipantController::class, 'edit'])->name('participants.edit');
-Route::put('/participants/{id}', [ParticipantController::class, 'update'])->name('participants.update');
-Route::delete('/participants/{id}', [ParticipantController::class, 'destroy'])->name('participants.destroy');
 
+// Authentication routes
+Route::get('/login', [LoginController::class, 'showLoginForm'])->name('login');
+Route::post('/login', [LoginController::class, 'login']);
+Route::get('/logout', [LoginController::class, 'logout'])->name('logout');
+
+// Protected routes
+Route::middleware(['auth'])->group(function () {
+    Route::get('/participants', [ParticipantController::class, 'index'])->name('participants.index');
+    Route::get('/participants/{id}/edit', [ParticipantController::class, 'edit'])->name('participants.edit');
+    Route::put('/participants/{id}', [ParticipantController::class, 'update'])->name('participants.update');
+    Route::delete('/participants/{id}', [ParticipantController::class, 'destroy'])->name('participants.destroy');
+
+});
 
 
