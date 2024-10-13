@@ -125,7 +125,7 @@
         <form data-testid="renderer-form" action="{{ route('form.register.submit') }}" method="POST" enctype="multipart/form-data">
             @csrf <!-- Protection CSRF -->
             <h2 class="text-center">{{ __('messages.form_title') }}</h2>
-            
+
             @php
                 // Fields configuration
                 $fields = [
@@ -144,13 +144,13 @@
                         <div>
                             <label data-testid="dynamic-input-controllabel">{{ $label }}<i class="text-danger">*</i></label>
                         </div>
-                        <input 
-                            data-testid="Text-Input" 
-                            name="{{ $name }}" 
-                            aria-label="{{ $name }}" 
-                            type="text" 
-                            class="form-control @error($name) is-invalid @enderror" 
-                            value="{{ old($name, session('ATTENDANCE_DATA.' . strtolower($name), '')) }}" 
+                        <input
+                            data-testid="Text-Input"
+                            name="{{ $name }}"
+                            aria-label="{{ $name }}"
+                            type="text"
+                            class="form-control @error($name) is-invalid @enderror"
+                            value="{{ old($name, session('ATTENDANCE_DATA.' . strtolower($name), '')) }}"
                         >
                         @error($name)
                             <div class="text-danger">{{ $message }}</div>
@@ -189,10 +189,10 @@
                         <label data-testid="dynamic-input-controllabel">{{ __('messages.pass_type') }}<i class="text-danger">*</i></label>
                     </div>
                     <select class="form-control @error('pass_type') is-invalid @enderror" name="pass_type" >
-                        <option value="1" selected>Pass Guest</option>
-                        <option value="2">Pass Attendee</option>
-                        <option value="3">Pass Premium</option>
-                        <option value="4">Pass VIP</option>
+                        <option value="Pass Guest" selected>Pass Guest</option>
+                        <option value="Pass Attendee">Pass Attendee</option>
+                        <option value="Pass Premium">Pass Premium</option>
+                        <option value="Pass VIP">Pass VIP</option>
                     </select>
                     @error('pass_type')
                         <div class="text-danger">{{ $message }}</div>

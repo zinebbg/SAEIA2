@@ -14,38 +14,38 @@ class FormInscritController extends Controller
         // Validate the incoming request data
         $validator = Validator::make($request->all(), [
             'Nom' => [
-                'required', 
-                'string', 
+                'required',
+                'string',
                 'max:50',
                 'regex:/^[\pL\s\-]+$/u' // Allows letters, spaces, and hyphens
             ],
             'Prenom' => [
-                'required', 
-                'string', 
+                'required',
+                'string',
                 'max:50',
                 'regex:/^[\pL\s\-]+$/u' // Allows letters, spaces, and hyphens
             ],
             'Entreprise' => 'required|string|max:150',
             'TitreEmploi' => 'required|string|max:150',
             'Email' => [
-                'required', 
-                'email', 
+                'required',
+                'email',
                 'max:100',
                 'unique:users,email', // Ensures unique email in the `users` table
             ],
             'Phone' => [
-                'nullable', 
-                'string', 
+                'nullable',
+                'string',
                 'regex:/^[0-9]{9}$/' // Ensures exactly 10 digits
             ],
             'pass_type' => [
-                'required', 
-                'string', 
-                'in:1,2,3,4' // Restrict to specific values
+                'required',
+                'string',
+                'in:Pass Guest,Pass Attendee,Pass Premium,Pass VIP' // Restrict to specific values
             ],
             'virement_inscription' => [
-                'required',  
-                'mimes:jpeg,png,jpg,pdf', 
+                'required',
+                'mimes:jpeg,png,jpg,pdf',
                 'max:2048' // 2MB limit
             ],
         ], [
@@ -62,10 +62,10 @@ class FormInscritController extends Controller
             'virement_inscription.mimes' => __('messages.validation.virement_inscription.mimes'),
             'virement_inscription.max' => __('messages.validation.virement_inscription.max'),
         ]);
-        
-        
-    
-      
+
+
+
+
         if ($validator->fails()) {
             // Redirect back with errors and scroll to the form section
             $url =  '/inscription#formulaire';
@@ -93,5 +93,5 @@ class FormInscritController extends Controller
         // Redirect to the confirmation page
         return redirect()->route('confirmation')->with('success', 'Participant data stored successfully.');
     }
-    
+
 }

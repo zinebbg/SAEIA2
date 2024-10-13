@@ -145,7 +145,7 @@
                                     <option value="{{ $key }}">{{ $value }}</option>
                                 @endforeach
                             </select>
-                            <input name="Phone" maxlength="9" type="text" class="form-control @error('Phone') is-invalid @enderror" value="{{ old('Phone', $participant->numero_tel) }}">
+                            <input name="numero_tel" maxlength="9" type="text" class="form-control @error('Phone') is-invalid @enderror" value="{{ old('Phone', $participant->numero_tel) }}">
                         </div>
                         @error('Phone')
                         <div class="text-danger">{{ $message }}</div>
@@ -160,11 +160,11 @@
                     <div>
                         <label data-testid="dynamic-input-controllabel">{{ __('messages.pass_type') }}<i class="text-danger">*</i></label>
                     </div>
-                    <select class="form-control @error('pass_type') is-invalid @enderror" name="pass_type">
-                        <option value="1" {{ $participant->type_pass == 1 ? 'selected' : '' }}>Pass Guest</option>
-                        <option value="2" {{ $participant->type_pass == 2 ? 'selected' : '' }}>Pass Attendee</option>
-                        <option value="3" {{ $participant->type_pass == 3 ? 'selected' : '' }}>Pass Premium</option>
-                        <option value="4" {{ $participant->type_pass == 4 ? 'selected' : '' }}>Pass VIP</option>
+                    <select class="form-control @error('pass_type') is-invalid @enderror" name="type_pass">
+                        <option value="Pass Guest" {{ $participant->type_pass == 1 ? 'selected' : '' }}>Pass Guest</option>
+                        <option value="Pass Attendee" {{ $participant->type_pass == 2 ? 'selected' : '' }}>Pass Attendee</option>
+                        <option value="Pass Premium" {{ $participant->type_pass == 3 ? 'selected' : '' }}>Pass Premium</option>
+                        <option value="Pass VIP" {{ $participant->type_pass == 4 ? 'selected' : '' }}>Pass VIP</option>
                     </select>
                     @error('pass_type')
                     <div class="text-danger">{{ $message }}</div>
