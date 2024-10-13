@@ -11,7 +11,7 @@ class ParticipantController extends Controller
 {
     public function index()
     {
-        $participants = Participant::paginate(10); // Adjust the number per page as needed
+        $participants = Participant::paginate(30); // Adjust the number per page as needed
         return view('participants.index', compact('participants'));
     }
     public function edit($id)
