@@ -68,22 +68,14 @@ class ParticipantController extends Controller
         $row = 2; // Start from the second row
         foreach ($participants as $participant) {
 
-            if($participant->type_pass == '1') {
-                $type = 'Guest';
-            } else if($participant->type_pass == '2') {
-                $type = 'Attendee';
-            } else if($participant->type_pass == '3') {
-                $type = 'Premium';
-            } else if($participant->type_pass == '4') {
-                $type = 'VIP';
-            }
+           
             $sheet->setCellValue('A' . $row, $participant->nom);
             $sheet->setCellValue('B' . $row, $participant->prenom);
             $sheet->setCellValue('C' . $row, $participant->organisation);
             $sheet->setCellValue('D' . $row, $participant->titre_emploi);
             $sheet->setCellValue('E' . $row, $participant->email);
             $sheet->setCellValue('F' . $row, $participant->numero_tel);
-            $sheet->setCellValue('G' . $row, $type);
+            $sheet->setCellValue('G' . $row, $participant->type_pass);
             $sheet->setCellValue('H' . $row, $participant->photo_de_virement);
             $row++;
         }
