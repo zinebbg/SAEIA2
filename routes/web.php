@@ -3,6 +3,7 @@
 use App\Http\Controllers\FormInscritController;
 use App\Http\Controllers\FormSponsorController;
 use App\Http\Controllers\ParticipantController;
+use App\Http\Controllers\SponsorController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\Auth\LoginController;
 
@@ -92,6 +93,10 @@ Route::middleware(['auth'])->group(function () {
     Route::put('/participants/{id}', [ParticipantController::class, 'update'])->name('participants.update');
     Route::delete('/participants/{id}', [ParticipantController::class, 'destroy'])->name('participants.destroy');
 
+    Route::get('/sponsors', [SponsorController::class, 'index'])->name('sponsors.index');
+    Route::get('/sponsors/{id}/edit', [SponsorController::class, 'edit'])->name('sponsors.edit');
+    Route::put('/sponsors/{id}', [SponsorController::class, 'update'])->name('sponsors.update');
+    Route::delete('/sponsors/{id}', [SponsorController::class, 'destroy'])->name('sponsors.destroy');
 });
 
 
