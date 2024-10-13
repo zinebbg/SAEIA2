@@ -198,20 +198,27 @@ return [
     "annemette_country" => "Denmark",
 
     "nagla_name" => "Nagla Rizk",
-    "nagla_title" => "Founding Director, Center for Access to Knowledge for Development, American University",
+    "nagla_title" => "Founding Director, Center for Access to Knowledge for Development",
     "nagla_country" => "Cairo",
 
+    "boutayeb_name" => "Noureddine Boutayeb",
+    "boutayeb_title" => "Former Minister - President FMPS",
+    "boutayeb_country" => "Morocco",
+
     "hajar_name" => "Hajar Bouabdali",
-    "hajar_title" => "Expert in digital transformation Advisor to the Minister of Higher Education",
+    "hajar_title" => "Expert in digital transformation Advisor",
     "hajar_country" => "Morocco",
+
+    "iffach_name" => "Sana Iffach",
+    "iffach_title" => "Founding President SIYA Act",
+    "iffach_country" => "Morocco",
 
     "belouali_name" => "Belouali Saida",
     "belouali_title_1" => "Professor Mohammed I University",
     "belouali_title_2" => "AIEB-UNESCO",
 
     "elie_name" => "Elie Metri",
-    "elie_title_1" => "Founder and CEO of QSS AI and Robotic",
-    "elie_title_2" => "Creator of 'SARA' & 'MOHAMAD'",
+    "elie_title" => "Founder and CEO of QSS AI and Robotic, Creator of 'SARA' & 'MOHAMAD'",
     "elie_country" => "Saudi Arabia",
 
     "caroline_name" => "Caroline Sofie Axelsson",

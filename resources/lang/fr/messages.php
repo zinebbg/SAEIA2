@@ -196,12 +196,20 @@ return [
     "annemette_country" => "Danemark",
 
     "nagla_name" => "Nagla Rizk",
-    "nagla_title" => "Directrice fondatrice, Centre d'accès au savoir pour le développement, Université américaine",
+    "nagla_title" => "Directrice fondatrice, Centre d'accès au savoir pour le développement",
     "nagla_country" => "Caire",
 
 
+    "boutayeb_name" => "Noureddine Boutayeb",
+    "boutayeb_title" => "Ex ministre - Président FMPS",
+    "boutayeb_country" => "Maroc",
+
+    "iffach_name" => "Sana Iffach",
+    "iffach_title" => "Présidente Fondatrice SIYA Act",
+    "iffach_country" => "Maroc",
+
     "hajar_name" => "Hajar Bouabdali",
-    "hajar_title" => "Experte en transformation digitale Conseillère du Ministre de l’Enseignement Supérieur",
+    "hajar_title" => "Experte en transformation digitale",
     "hajar_country" => "Maroc",
 
     "belouali_name" => "Belouali Saida",
@@ -210,8 +218,7 @@ return [
 
 
     "elie_name" => "Elie Metri",
-    "elie_title_1" => "Fondateur et PDG de QSS AI et Robotic",
-    "elie_title_2" => "Créateur de «SARA» & «MOHAMAD»",
+    "elie_title" => "Fondateur et PDG de QSS AI et Robotic, Créateur de «SARA» & «MOHAMAD»",
     "elie_country" => "Arabie Saoudite",
 
 
