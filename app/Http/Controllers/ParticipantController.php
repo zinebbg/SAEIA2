@@ -8,6 +8,7 @@ use Illuminate\Support\Facades\Redirect;
 use Illuminate\Support\Facades\Validator;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx;
+use File;
 use Illuminate\Support\Facades\Storage;
 
 class ParticipantController extends Controller
@@ -89,7 +90,10 @@ class ParticipantController extends Controller
 
         // Set the filename
         $filename = 'participants_' . date('Y-m-d') . '.xlsx';
-
+        $directory = storage_path('app/exports/');
+        if (!File::exists($directory)) {
+            File::makeDirectory($directory, 0755, true); // Create the directory with appropriate permissions
+        }
         // Create the writer
         $writer = new Xlsx($spreadsheet);
 

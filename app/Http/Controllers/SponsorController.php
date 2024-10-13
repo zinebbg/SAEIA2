@@ -9,6 +9,7 @@ use Illuminate\Support\Facades\Redirect;
 use Illuminate\Support\Facades\Validator;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx;
+use File;
 use Illuminate\Support\Facades\Storage;
 class SponsorController extends Controller
 {
@@ -80,10 +81,13 @@ class SponsorController extends Controller
             $sheet->setCellValue('H' . $row, $sponsor->photo_de_virement);
             $row++;
         }
-
+        $directory = storage_path('app/exports/');
+        if (!File::exists($directory)) {
+            File::makeDirectory($directory, 0755, true); // Create the directory with appropriate permissions
+        }
         // Set the filename
         $filename = 'sponsors_' . date('Y-m-d') . '.xlsx';
-
+        
         // Save the file to the storage directory
         $filePath = storage_path('app/exports/' . $filename); // Corrected file path
         $writer = new Xlsx($spreadsheet);
