@@ -14,13 +14,15 @@ return new class extends Migration
     public function up()
     {
         Schema::create('sponsor', function (Blueprint $table) {
-            $table->id(); // Auto-incrementing ID
-            $table->string('nom');
-            $table->string('prenom');
-            $table->string('titre_emploi');
-            $table->string('email')->unique(); // Unique email address
-            $table->string('numero_tel');
-            $table->string('photo_de_virement');
+            $table->id(); // Automatically creates an 'id' column as the primary key
+            $table->string('nom'); // Name
+            $table->string('prenom'); // Surname
+            $table->string('entreprise'); // Company
+            $table->string('titre_emploi'); // Job title
+            $table->string('email')->unique(); // Email address
+            $table->string('numero_tel'); // Phone number
+            $table->string('type_sponsoring'); // Type of sponsorship
+            $table->string('photo_de_virement'); // Photo of the transfer
         });
     }
 
