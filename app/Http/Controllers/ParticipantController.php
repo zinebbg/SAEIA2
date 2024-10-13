@@ -6,6 +6,9 @@ use App\Models\Participant;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Redirect;
 use Illuminate\Support\Facades\Validator;
+use PhpOffice\PhpSpreadsheet\Spreadsheet;
+use PhpOffice\PhpSpreadsheet\Writer\Xlsx;
+use Illuminate\Support\Facades\Storage;
 
 class ParticipantController extends Controller
 {
@@ -40,5 +43,64 @@ class ParticipantController extends Controller
 
         return redirect()->route('participants.index')->with('success', 'Participant deleted successfully.');
     }
+
+    public function export()
+    {
+        // Create a new spreadsheet
+        $spreadsheet = new Spreadsheet();
+        $sheet = $spreadsheet->getActiveSheet();
+
+        // Set the header row
+        $sheet->setCellValue('A1', 'Nom');
+        $sheet->setCellValue('B1', 'Prénom');
+        $sheet->setCellValue('C1', 'Organisation');
+        $sheet->setCellValue('D1', 'Titre Emploi');
+        $sheet->setCellValue('E1', 'Email');
+        $sheet->setCellValue('F1', 'Numéro Tel');
+        $sheet->setCellValue('G1', 'Type Pass');
+        $sheet->setCellValue('H1', 'Photo de Virement');
+
+        // Retrieve all participants from the database
+        $participants = Participant::all();
+
+        // Add participant data to the spreadsheet
+        $row = 2; // Start from the second row
+        foreach ($participants as $participant) {
+
+            if($participant->type_pass == '1') {
+                $type = 'Guest';
+            } else if($participant->type_pass == '2') {
+                $type = 'Attendee';
+            } else if($participant->type_pass == '3') {
+                $type = 'Premium';
+            } else if($participant->type_pass == '4') {
+                $type = 'VIP';
+            }
+            $sheet->setCellValue('A' . $row, $participant->nom);
+            $sheet->setCellValue('B' . $row, $participant->prenom);
+            $sheet->setCellValue('C' . $row, $participant->organisation);
+            $sheet->setCellValue('D' . $row, $participant->titre_emploi);
+            $sheet->setCellValue('E' . $row, $participant->email);
+            $sheet->setCellValue('F' . $row, $participant->numero_tel);
+            $sheet->setCellValue('G' . $row, $type);
+            $sheet->setCellValue('H' . $row, $participant->photo_de_virement);
+            $row++;
+        }
+
+        // Set the filename
+        $filename = 'participants_' . date('Y-m-d') . '.xlsx';
+
+        // Create the writer
+        $writer = new Xlsx($spreadsheet);
+
+        // Save the file to the storage directory
+        $filePath = storage_path('app/exports/' . $filename); // Corrected file path
+        $writer = new Xlsx($spreadsheet);
+        $writer->save($filePath); // Save the file
+
+        // Return a response to allow download
+        return response()->download($filePath)->deleteFileAfterSend(true);
+    }
+
 }
-namespace App\Http\Controllers;
+

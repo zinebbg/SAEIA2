@@ -91,7 +91,7 @@ Route::middleware(['auth'])->group(function () {
     Route::get('/participants/{id}/edit', [ParticipantController::class, 'edit'])->name('participants.edit');
     Route::put('/participants/{id}', [ParticipantController::class, 'update'])->name('participants.update');
     Route::delete('/participants/{id}', [ParticipantController::class, 'destroy'])->name('participants.destroy');
-
+    Route::get('/participants/export', [ParticipantController::class, 'export'])->name('participants.export');
 });
 
 
