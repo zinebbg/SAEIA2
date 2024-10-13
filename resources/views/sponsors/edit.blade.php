@@ -62,6 +62,7 @@
                             type="text"
                             class="form-control @error('nom') is-invalid @enderror"
                             value="{{ old('nom', $sponsor->nom) }}"
+                            required
                         >
                         @error('nom')
                         <div class="text-danger">{{ $message }}</div>
@@ -83,6 +84,7 @@
                             type="text"
                             class="form-control @error('prenom') is-invalid @enderror"
                             value="{{ old('prenom', $sponsor->prenom) }}"
+                            required
                         >
                         @error('prenom')
                         <div class="text-danger">{{ $message }}</div>
@@ -104,6 +106,7 @@
                             type="text"
                             class="form-control @error('entreprise') is-invalid @enderror"
                             value="{{ old('entreprise', $sponsor->entreprise) }}"
+                            required
                         >
                         @error('entreprise')
                         <div class="text-danger">{{ $message }}</div>
@@ -125,6 +128,7 @@
                             type="text"
                             class="form-control @error('titre_emploi') is-invalid @enderror"
                             value="{{ old('titre_emploi', $sponsor->titre_emploi) }}"
+                            required
                         >
                         @error('titre_emploi')
                         <div class="text-danger">{{ $message }}</div>
@@ -146,6 +150,7 @@
                             type="email"
                             class="form-control @error('email') is-invalid @enderror"
                             value="{{ old('email', $sponsor->email) }}"
+                            required
                         >
                         @error('email')
                         <div class="text-danger">{{ $message }}</div>
@@ -161,13 +166,7 @@
                         </div>
                         <div class="telephone-input-container">
                             <div class="input-group mb-3">
-                                <select name="country_code" class="input-group-text" style="width:41%;">
-                                    <option selected>{{ old('country_code', 'Morocco (+212)') }}</option>
-                                    @foreach (config('countryCodes') as $key => $value)
-                                        <option value="{{ $key }}">{{ $value }}</option>
-                                    @endforeach
-                                </select>
-                                <input name="numero_tel" maxlength="9" type="text"
+                                <input name="numero_tel" type="text"
                                        class="form-control @error('Phone') is-invalid @enderror"
                                        value="{{ old('Phone', $sponsor->numero_tel) }}">
                             </div>
