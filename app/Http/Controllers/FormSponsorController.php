@@ -39,7 +39,7 @@ class FormSponsorController extends Controller
         'sponsoring_type' => [
             'required', 
             'string', 
-            'in:1,2,3'
+            'in:Business,Silver,Gold'
         ],
         'virement_sponsor' => [
             'required',  

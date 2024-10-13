@@ -160,9 +160,9 @@
                 <label data-testid="dynamic-input-controllabel">{{ __('messages.sponsor_type') }}<i class="text-danger">*</i></label>
             </div>
             <select class="form-control @error('sponsoring_type') is-invalid @enderror" name="sponsoring_type" >
-                <option value="1" selected>Business</option>
-                <option value="2">Silver</option>
-                <option value="3">Gold</option>
+                <option value="Business" selected>Business</option>
+                <option value="Silver">Silver</option>
+                <option value="Gold">Gold</option>
             </select>
             @error('sponsoring_type')
                 <div class="text-danger">{{ $message }}</div>
