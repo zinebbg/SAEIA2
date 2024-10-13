@@ -69,20 +69,14 @@ class SponsorController extends Controller
         // Add sponsor data to the spreadsheet
         $row = 2; // Start from the second row
         foreach ($sponsors as $sponsor) {
-            if($sponsor->type_sponsoring == '1') {
-                $type = 'Business';
-            } else if($sponsor->type_sponsoring == '2') {
-                $type = 'Silver';
-            } else if($sponsor->type_sponsoring == '3') {
-                $type = 'Gold';
-            }
+            
             $sheet->setCellValue('A' . $row, $sponsor->nom);
             $sheet->setCellValue('B' . $row, $sponsor->prenom);
             $sheet->setCellValue('C' . $row, $sponsor->entreprise);
             $sheet->setCellValue('D' . $row, $sponsor->titre_emploi);
             $sheet->setCellValue('E' . $row, $sponsor->email);
             $sheet->setCellValue('F' . $row, $sponsor->numero_tel);
-            $sheet->setCellValue('G' . $row, $type);
+            $sheet->setCellValue('G' . $row, $sponsor->type_sponsoring);
             $sheet->setCellValue('H' . $row, $sponsor->photo_de_virement);
             $row++;
         }
