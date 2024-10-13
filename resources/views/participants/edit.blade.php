@@ -186,15 +186,15 @@
                                     class="text-danger">*</i></label>
                         </div>
                         <select class="form-control @error('pass_type') is-invalid @enderror" name="type_pass">
-                            <option value="Pass Guest" {{ $participant->type_pass == 1 ? 'selected' : '' }}>Pass Guest
+                            <option value="Pass Guest" {{ $participant->type_pass == "Pass Guest" ? 'selected' : '' }}>Pass Guest
                             </option>
-                            <option value="Pass Attendee" {{ $participant->type_pass == 2 ? 'selected' : '' }}>Pass
+                            <option value="Pass Attendee" {{ $participant->type_pass == "Pass Attendee" ? 'selected' : '' }}>Pass
                                 Attendee
                             </option>
-                            <option value="Pass Premium" {{ $participant->type_pass == 3 ? 'selected' : '' }}>Pass
+                            <option value="Pass Premium" {{ $participant->type_pass == "Pass Premium" ? 'selected' : '' }}>Pass
                                 Premium
                             </option>
-                            <option value="Pass VIP" {{ $participant->type_pass == 4 ? 'selected' : '' }}>Pass VIP
+                            <option value="Pass VIP" {{ $participant->type_pass == "Pass VIP" ? 'selected' : '' }}>Pass VIP
                             </option>
                         </select>
                         @error('pass_type')
