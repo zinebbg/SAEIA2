@@ -115,12 +115,6 @@
                     <p>{{ __('messages.Alessandro_country') }}</p>
                 </div>
                 <div class="column card">
-                    <img src="{{ asset('assets/ribeiro.jpg')}}" alt="Jérôme RIBEIRO">
-                    <p>{{ __('messages.ribeiro_name') }}</p>
-                    <p>{{ __('messages.ribeiro_title') }}</p>
-                    <p>{{ __('messages.ribeiro_country') }}</p>
-                </div>
-                <div class="column card">
                     <img src="{{ asset('assets/iffach.png')}}" alt="{{ __('messages.iffach_name') }}">
                     <p>{{ __('messages.iffach_name') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.iffach_title') }}</p>

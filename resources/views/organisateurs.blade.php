@@ -57,21 +57,30 @@
 <div class="line-separator"></div>
 <section class="ai-world-section">
     <div class="left-content">
-        <h2>{{ __('messages.ai_house') }}</h2>
-        <p>{{ __('messages.ai_house_description') }}</p>
+        <h2>{{ __('messages.afriqai') }}</h2>
+        <p>{{ __('messages.afriqai_description') }}</p>
     </div>
     <div class="right-image">
+        <img src="{{ asset('assets/afriqai1.jpg') }}" style="width: 400px;" alt="Mia">
+    </div>
+</section>
+<section class="ai-world-section">
+    <div class="left-image">
         <img src="{{ asset('assets/miaLogo.png') }}" style="width: 200px;" alt="Mia">
+    </div>
+    <div class="right-content">
+        <h2>{{ __('messages.ai_house') }}</h2>
+        <p>{{ __('messages.ai_house_description') }}</p>
     </div>
 </section>
 <div class="line-separator"></div>
 <section class="ai-world-section">
-    <div class="left-image">
-        <img src="{{ asset('assets/europIA1.png') }}" alt="EuropIA">
-    </div>
-    <div class="right-content">
+    <div class="left-content">
         <h2>{{ __('messages.europia') }}</h2>
         <p>{{ __('messages.europia_description') }}</p>
+    </div>
+    <div class="right-image">
+        <img src="{{ asset('assets/europIA1.png') }}" alt="EuropIA">
     </div>
 </section>
 

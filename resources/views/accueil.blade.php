@@ -99,6 +99,11 @@
                     </a>
                 </div>
                 <div class="column">
+                    <a href="#!" style="margin: 20px;">
+                        <img src="{{ asset('assets/afriqai1.jpg') }}" alt="Association AFRIQ'AI" style="width: 200px; margin-top : 15%" />
+                    </a>
+                </div>
+                <div class="column">
                     <a href="https://mia.ump.ma/" style="margin: 20px;">
                         <img src="{{ asset('assets/miaLogo.png') }}" alt="Mia" style="width: 120px;" />
                     </a>

@@ -46,6 +46,10 @@ return [
     "ump" => "Université Mohammed Premier Oujda",
     "oriental_region" => "Région de l'Oriental",
     "anna_lindh_foundation" => "Fondation Anna Lindh",
+
+    "afriqai" => "AFRIQ'AI",
+    "afriqai_description" => "Nouvellement fondée, l'association AFRIQ'AI est dédiée à la promotion et au développement de l'intelligence artificielle (IA) en Afrique, avec une attention particulière portée aux questions d'éthique et d'impact sociétal des technologies IA. L'association se donne pour mission de créer un espace de dialogue et de collaboration entre chercheurs, professionnels, entreprises et décideurs politiques autour des enjeux liés à l'IA. AFRIQ'AI se positionne comme un acteur clé dans l'organisation d'événements tels que des conférences internationales, des formations spécialisées sur l'IA et l'éthique, ainsi que la publication d'ouvrages de référence dans ce domaine.",
+
     "mia" => "Maison de l'IA",
     "europia" => "Europia",
     "brochure" => "Brochure",
@@ -149,7 +153,30 @@ return [
             "Le sommet propose quatre formules, chacune donnant accès à une gamme d'expériences diversifiées et enrichissantes."
         ]
         ],
-    "form_title" => "Formulaire d'inscription",
+    "proc_pass" =>"Procédure d'obtention du Pass",
+    "participe_info" => "Pour <span style='font-weight: bold;'> confirmer votre participation au SAE'IA</span>, veuillez suivre les étapes suivantes :",
+    "virement"=>"<span style='font-weight: bold;'>Effectuez le virement bancaire</span> en utilisant les informations ci-dessous :",
+      "compte" => [
+        "Titulaire du compte : <span style='font-weight: bold;'>[Nom du titulaire]</span>",
+        "Numéro de compte bancaire (IBAN) : <span style='font-weight: bold;'>[Insérer le numéro IBAN]</span>",
+        "Code SWIFT/BIC : <span style='font-weight: bold;'>[Insérer le code SWIFT/BIC]</span>",
+        "Banque : <span style='font-weight: bold;'>[Nom de la banque]</span>"
+      ],
+    
+    "virement_instruction" =>"Lors du virement, merci d’inclure dans les détails de la transaction <span style='font-weight: bold;'>votre nom et le type de pass</span> que vous souhaitez obtenir (parmi les formules disponibles), afin de faciliter l’identification de votre paiement.",
+    "form_instruction"=> "<span style='font-weight: bold;'>Remplissez le formulaire </span> : Une fois le virement effectué, veuillez remplir le formulaire en ligne disponible en bas de cette page, en joignant les informations demandées.",
+   "verif_proc"=>"<span style='font-weight: bold;'> Vérification et confirmation </span>: Après réception de votre formulaire et de votre virement, nous procéderons à la vérification de votre participation. Vous recevrez alors un email de confirmation avec plus de détails sur les prochaines étapes.",
+    
+
+
+   "proc_sponsoring" =>"Procédure de Sponsoring",
+    "sponsor_info" => "Pour <span style='font-weight: bold;'> confirmer votre sponsoring au SAE'IA</span>, veuillez suivre les étapes suivantes :",
+    
+    "vir_instruction" =>"Lors du virement, merci d’inclure dans les détails de la transaction <span style='font-weight: bold;'>le nom de l'entreprise et le type de sponsoring</span> que vous souhaitez obtenir (parmi les formules disponibles), afin de faciliter l’identification de votre paiement.",
+  "verif_sponsoring"=>" <span style='font-weight: bold;'> Vérification et confirmation </span>: Après réception de votre formulaire et de votre virement, nous procéderons à la vérification de votre sponsoring. Vous recevrez alors un email de confirmation avec plus de détails sur les prochaines étapes.",
+    
+   
+   "form_title" => "Formulaire d'inscription",
     "form_title2" => "Formulaire de sponsoring",
     "name" => "Nom",
     "first_name" => "Prénom",
@@ -184,7 +211,7 @@ return [
     "kritikos_title_1" => "Directorat général pour la recherche et l'innovation",
     "kritikos_title_2" => "Commission européenne",
     "marco_name" => "Marco Landi",
-    "marco_title" => "Président EuropIA Ancien Numéro d’Apple monde",
+    "marco_title" => "Président EuropIA Ancien Numéro 1 monde",
     "marco_country" => "Italie",
 
     "yahya_name" => "Yahya EL MIR",

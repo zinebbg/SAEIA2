@@ -118,7 +118,23 @@
     </div>
 </section>
 <section class="ai-world ai-world-section">
-    <h2>{{ __('messages.pass_date') }}</h2>
+<div class="left-content" style="margin-left: 50px;">
+    <h2>{{ __('messages.proc_pass') }}</h2>
+    <div>{!! __('messages.participe_info') !!} </div>
+        <ol>
+            <li>{!! __('messages.virement') !!} 
+                <ul>
+                @foreach (__('messages.compte') as $paragraph)
+                    <li>{!! $paragraph !!}</li>
+                @endforeach
+                </ul>
+                {!! __('messages.virement_instruction') !!}
+            </li>
+            <li>{!! __('messages.form_instruction') !!} </li>
+            <li>{!! __('messages.verif_proc') !!}</li>
+        </ol>
+
+</div>
 </section>
 <section class="formulaire-section" id="formulaire">
     <div class="container">

@@ -150,6 +150,31 @@ return [
             "The summit offers four packages, each providing access to a diverse range of enriching experiences."
         ]
         ],
+        "proc_pass" =>"Pass procedure",
+        "participe_info" => "<span style='font-weight: bold;'> To confirm your participation </span> in SAE'IA, please follow the steps below :",
+        "virement"=>"<span style='font-weight: bold;'>Make the bank transfer</span> using the information below:",
+          "compte" => [
+            "Account holder: <span style='font-weight: bold;'>[Name of account holder]</span>",
+            "Bank account number (IBAN) : <span style='font-weight: bold;'>[Insert IBAN number]</span>",
+            "SWIFT/BIC code : <span style='font-weight: bold;'>[Insert SWIFT/BIC code]</span>",
+            "Bank : <span style='font-weight: bold;'>[Name of bank}</span>"
+          ],
+        
+        "virement_instruction" =>"When transferring funds, please include in the transaction details your name and the type of pass you wish to obtain (among the available formulas), to facilitate identification of your payment.",
+        "form_instruction"=> "<span style='font-weight: bold;'>Fill in the form </span>: Once the transfer has been made, please fill in the online form at the bottom of this page, enclosing the requested information.",
+       "verif_proc"=>"<span style='font-weight: bold;'> Verification and confirmation </span>:  Once we have received your form and transfer, we will verify your participation. You will then receive a confirmation email with details of the next steps.",    
+
+
+       "proc_sponsoring" =>"Sponsorship procedure",
+       "sponsor_info" => "To <span style='font-weight: bold;'> confirm your sponsorship </span>of SAE'IA, please follow the steps below:",
+
+       
+       "vir_instruction" =>"When transferring funds, please include in the transaction details <stong>the name of the company and the type of sponsorship</strong> you wish to obtain (among the available formulas), to facilitate identification of your payment.",
+     "verif_sponsoring"=>" <span style='font-weight: bold;'> Verification and confirmation </span>:  Once we have received your form and transfer, we will verify your sponsorship. You will then receive a confirmation email with details of the next steps.",
+       
+      
+
+
     "form_title" => "Registration Form",
     "form_title2" => "Sponsoring Form",
     "name" => "Last Name",
@@ -186,7 +211,7 @@ return [
     "kritikos_title_1" => "Directorate-General for Research and Innovation",
     "kritikos_title_2" => "European Commission",
     "marco_name" => "Marco Landi",
-    "marco_title" => "President of EuropIA, Former Apple Worldwide Executive",
+    "marco_title" => "Chairman EuropIA Former world No. 1",
     "marco_country" => "Italy",
 
     "yahya_name" => "Yahya EL MIR",
@@ -271,6 +296,9 @@ return [
     "region_description" => "The Oriental region holds a strategic geographical position. Facing Europe to the north, this region is destined to play the role of a crossroads for African and European communication and exchange, acting as a bridge between Africa and Europe. With a population of over 2.4 million, the Oriental region highlights its human capital, trained in renowned institutions such as Mohammed Premier University of Oujda and various training centers. These institutions focus on scientific research and skills enhancement, contributing to the region's prosperity and attractiveness.",
     "foundation" => "Anna Lindh Foundation",
     "foundation_description" => "The Anna Lindh Foundation (ALF) was established in 2005 by the European Union and neighboring countries to encourage intercultural dialogue and mutual understanding in Euro-Mediterranean societies. Since then, the ALF has successfully engaged a wide range of stakeholders, leveraging its extensive network of more than four thousand civil society entities and the support of the forty-two member states that constitute its Board of Governors.",
+    
+    "afriqai" => "AFRIQ'AI",
+    "afriqai_description" => "Newly founded, the AFRIQ'AI association is dedicated to the promotion and development of artificial intelligence (AI) in Africa, with a particular focus on questions of ethics and the societal impact of AI technologies. The association's mission is to create a space for dialogue and collaboration between researchers, professionals, companies and political decision-makers around AI-related issues. AFRIQ'AI positions itself as a key player in the organization of events such as international conferences, specialized training courses on AI and ethics, and the publication of reference works in this field",
     "ai_house" => "MIA",
     "ai_house_description" => "During AI Week in 2022, the MIA was inaugurated at Mohammed Premier University. It is the first franchise of the Alpes Maritimes AI House in Africa, and supports the region's digital transformation by acting as a space for AI awareness and understanding.",
     "europia_description" => "EuropIA Institute, through its conferences, articles, and seminars, highlights the need to question AI, its benefits, and its utility while also raising awareness of potentially dangerous drifts. EuropIA is convinced that developing multidisciplinary AI study programs, investing in youth education, and promoting technology culture is more than just a technical asset for a nation—it's industrial humanism!",
@@ -298,6 +326,7 @@ return [
     "submit_poster" => "To submit your poster, please send a title and a 400-word abstract (in English, French or Arabic) to the following email: <strong>saeintelligenceartificielle@gmail.com</strong> by <strong>midnight, October 25, 2024</strong>.",
     "all_proposals_reviewed" => "All proposals will be examined by a scientific committee, and a prize will be awarded to the best poster. Selected candidates will be asked to print their posters in A0 format (portrait orientation).",
     "schedule_heading" => "Schedule",
+    
     "call_launch" => "<span style='color: #0b5394;'>Call for contributions launch</span>",
     "call_launch_date" => "<span style='color: #0b5394;'>October 09, 2024</span>",
     "submission_deadline" => "<span style='color: #0b5394;'>Abstract submission deadline</span>",

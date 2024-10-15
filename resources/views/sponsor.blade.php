@@ -87,9 +87,27 @@
         <p>{{ __('messages.four_options') }}</p>
     </div>
 </section>
+
 <section class="ai-world ai-world-section">
-    <h2>{{ __('messages.pass_date') }}</h2>
+<div class="left-content" style="margin-left: 50px;">
+    <h2>{{ __('messages.proc_sponsoring') }}</h2>
+    <div>{!! __('messages.sponsor_info') !!} </div>
+        <ol>
+            <li>{!! __('messages.virement') !!} 
+                <ul>
+                @foreach (__('messages.compte') as $paragraph)
+                    <li>{!! $paragraph !!}</li>
+                @endforeach
+                </ul>
+                {!! __('messages.vir_instruction') !!}
+            </li>
+            <li>{!! __('messages.form_instruction') !!} </li>
+            <li>        {!! __('messages.verif_sponsoring') !!}</li>
+        </ol>
+
+</div>
 </section>
+
 <section class="formulaire-section" id="formulaire">
     <div class="container">
     <form data-testid="renderer-form" action="{{ route('form.sponsor.submit') }}" method="POST" enctype="multipart/form-data">
