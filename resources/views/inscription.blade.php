@@ -66,6 +66,13 @@
                 <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
             </tr>
             <tr>
+                <th scope="row" style="text-align: left;">{{ __('messages.row41') }}</th>
+                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
+                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
+                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
+                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>                
+            </tr>
+            <tr>
                 <th scope="row" style="text-align: left;">{{ __('messages.row5') }}</th>
                 <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
                 <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
