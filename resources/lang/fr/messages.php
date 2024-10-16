@@ -1,6 +1,6 @@
 <?php
 return [
-    "title" => "Sommet Africo-Européen de la gouvernance responsable de l'IA",
+    "title" => "Forum Africo-Européen de la gouvernance responsable de l'IA",
     "description" => "Rejoignez-nous à Oujda pour un évènement inoubliable en novembre 2024!",
     "learn_more" => "En Savoir Plus",
     "experts" => "Experts réunis",
@@ -9,7 +9,7 @@ return [
     "ai_without_borders" => "L'IA sans frontières",
     "ai_intro" => "L'IA représente une révolution technologique majeure. Elle façonne notre quotidien à travers des algorithmes et espaces connectés.",
     "ai_ethics" => "Il est essentiel que cette \"rupture\" ne devienne pas une fracture technologique ou éthique entre les régions du monde.",
-    "ai_future" => "Le sommet vise à assurer des espaces de débat pour un futur numérique inclusif et éthique par une gouvernance responsable de l’IA.",
+    "ai_future" => "Le forum vise à assurer des espaces de débat pour un futur numérique inclusif et éthique par une gouvernance responsable de l’IA.",
     "why_oriental" => "Pourquoi l’Oriental ?",
     "strategic_position" => "Positionnement stratégique : La région de l’Oriental se trouve à la croisée des chemins entre l'Afrique et l'Europe, ce qui en fait un lieu clé pour une collaboration intercontinentale.",
     "cultural_richness" => "Richesse culturelle : L'Oriental est un carrefour de traditions, mêlant influences berbères, arabes et andalouses. Cette richesse culturelle se manifeste à travers les festivals, l'artisanat et la gastronomie, attirant les visiteurs et favorisant le tourisme culturel.",
@@ -24,7 +24,7 @@ return [
     "program" => "Programme",
     "sessions_head" => "Sessions",
     "speakers_head" => "Intervenants",
-    "saeia" => "SAE'IA",
+    "saeia" => "FAE'IA",
     "organizers_head" => "Organisateurs",
     "partners" => "Partenaires",
     "committees" => "Comités",
@@ -32,10 +32,10 @@ return [
     "manifesto" => "Manifeste",
     "exhibitor_button" => "Devenir exposant",
     "language_switch" => " En ",
-    "ai_world_section_title" => "Sara invitée du SAE’AI",
-    "ai_world_section_p1" => "Nous sommes ravis d'annoncer que lors de notre événement SAE'IA, l'intervenante renommée humanoïde Sara sera présente parmi nous.",
+    "ai_world_section_title" => "Sara invitée du FAE’IA",
+    "ai_world_section_p1" => "Nous sommes ravis d'annoncer que lors de notre événement FAE'IA, l'intervenante renommée humanoïde Sara sera présente parmi nous.",
     "ai_world_section_p2" => "Sara symbolise une nouvelle ère technologique où les machines dépassent l'exécution d'instructions simples pour interagir naturellement avec les humains. Grâce à l'IA, la reconnaissance émotionnelle et des technologies avancées, ces robots apportent des solutions pratiques aux défis contemporains, tout en soulevant des questions éthiques sur leur rôle dans nos vies.",
-    "footer_title" => "Sommet Africo-Européen de la gouvernance responsable de l'IA",
+    "footer_title" => "Forum Africo-Européen de la gouvernance responsable de l'IA",
     "footer_paragraph" => "Rassembler les forces vives de l'Intelligence Artificielle pour bâtir un avenir d'innovation inclusive en Afrique et en Europe, où la technologie devient un levier d'opportunités et de transformation pour tous.",
     "footer_events_title" => "Évènements à Explorer",
     "footer_organizers_title" => "Organisateurs",
@@ -57,7 +57,7 @@ return [
     "ai_ethics_recommendation" => "Recommandation sur l’éthique de l’IA",
     "governing_ai" => "Gouverner l'IA pour l'humanité",
     "morocco_ai_report" => "Maroc : rapport d’évaluation de l’état de préparation à l’IA",
-    "page_title" => "SAE'IA 2024",
+    "page_title" => "FAE'IA 2024",
     "hero_title" => "À Propos",
     "ai_world_section1_text1" => "L'intelligence artificielle (IA) représente une étape révolutionnaire dans l'évolution technologique.",
     "ai_world_section1_text2" => "Les métavers, les espaces connectés et l'intelligence ambiante deviendront bientôt notre réalité quotidienne.",
@@ -119,7 +119,7 @@ return [
     "pass_vip_price" => "1200dh",
 
     "participate_button" => "Participer",
-    "hero_title_sub" => "Prenez part au sommet",
+    "hero_title_sub" => "Prenez part au forum",
     "row1" => "L’ensemble des conférences sur les 2 journées",
     "row2" => "L’ensemble des panels sur les 2 journées",
     "row3" => "L’ensemble des pitchs startup",
@@ -148,13 +148,13 @@ return [
     "why_join" => [
         "title" => "Pourquoi nous rejoindre ?",
         "content" => [
-            "Soutenir le Sommet Africo-Européen de la gouvernance responsable de l'IA, c'est faire partie d'une initiative internationale qui questionne l’avenir numérique de ces régions en mettant au centre l'éthique, la diversité culturelle, et l'inclusion.",
+            "Soutenir le Forum Africo-Européen de la gouvernance responsable de l'IA, c'est faire partie d'une initiative internationale qui questionne l’avenir numérique de ces régions en mettant au centre l'éthique, la diversité culturelle, et l'inclusion.",
             "Cet événement unique vous offre une plateforme privilégiée pour interagir avec les leaders mondiaux de l'IA, tout en promouvant vos valeurs et votre engagement en faveur d'une technologie responsable et humaine.",
-            "Le sommet propose quatre formules, chacune donnant accès à une gamme d'expériences diversifiées et enrichissantes."
+            "Le forum propose quatre formules, chacune donnant accès à une gamme d'expériences diversifiées et enrichissantes."
         ]
         ],
     "proc_pass" =>"Procédure d'obtention du Pass",
-    "participe_info" => "Pour <span style='font-weight: bold;'> confirmer votre participation au SAE'IA</span>, veuillez suivre les étapes suivantes :",
+    "participe_info" => "Pour <span style='font-weight: bold;'> confirmer votre participation au FAE'IA</span>, veuillez suivre les étapes suivantes :",
     "virement"=>"<span style='font-weight: bold;'>Effectuez le virement bancaire</span> en utilisant les informations ci-dessous :",
       "compte" => [
         "Titulaire du compte : <span style='font-weight: bold;'>[Nom du titulaire]</span>",
@@ -170,7 +170,7 @@ return [
 
 
    "proc_sponsoring" =>"Procédure de Sponsoring",
-    "sponsor_info" => "Pour <span style='font-weight: bold;'> confirmer votre sponsoring au SAE'IA</span>, veuillez suivre les étapes suivantes :",
+    "sponsor_info" => "Pour <span style='font-weight: bold;'> confirmer votre sponsoring au FAE'IA</span>, veuillez suivre les étapes suivantes :",
     
     "vir_instruction" =>"Lors du virement, merci d’inclure dans les détails de la transaction <span style='font-weight: bold;'>le nom de l'entreprise et le type de sponsoring</span> que vous souhaitez obtenir (parmi les formules disponibles), afin de faciliter l’identification de votre paiement.",
   "verif_sponsoring"=>" <span style='font-weight: bold;'> Vérification et confirmation </span>: Après réception de votre formulaire et de votre virement, nous procéderons à la vérification de votre sponsoring. Vous recevrez alors un email de confirmation avec plus de détails sur les prochaines étapes.",
@@ -330,7 +330,7 @@ return [
     "submission_deadline_date" => "<span style='color: #0b5394;'>25 Octobre 2024</span>",
     "response_authors" => "<span style='color: #0b5394;'>Réponses aux auteurs</span>",
     "response_authors_date" => "<span style='color: #0b5394;'>20 Novembre</span>",
-    "sae_ia" => "<span style='color: #0b5394;'>SAE'IA</span>",
+    "sae_ia" => "<span style='color: #0b5394;'>FAE'IA</span>",
     "sae_ia_date" => "<span style='color: #0b5394;'>28, 29 Novembre 2024</span>",
     "fees_heading" => "Frais d'enregistrement pour les doctorants",
     "pass_guest" => "<span style='color: #0b5394;'>Pass Guest</span>",
@@ -356,9 +356,9 @@ return [
     "guests_silver" => "4 Invités",
     "guests_business" => "2 Invités",
     "join_us" => "Rejoignez-nous pour faire la différence",
-    "support_event" => "Soutenir le Sommet Africo-Européen de la gouvernance responsable de l'IA, c'est faire partie d'une initiative internationale qui questionne l’avenir numérique de ces régions en mettant au centre l'éthique, la diversité culturelle, et l'inclusion.",
+    "support_event" => "Soutenir le Forum Africo-Européen de la gouvernance responsable de l'IA, c'est faire partie d'une initiative internationale qui questionne l’avenir numérique de ces régions en mettant au centre l'éthique, la diversité culturelle, et l'inclusion.",
     "unique_event" => "Cet événement unique vous offre une plateforme privilégiée pour interagir avec les leaders mondiaux de l'IA, tout en promouvant vos valeurs et votre engagement en faveur d'une technologie responsable et humaine.",
-    "four_options" => "Le sommet propose quatre formules, chacune donnant accès à une gamme d'expériences diversifiées et enrichissantes.",
+    "four_options" => "Le forum propose quatre formules, chacune donnant accès à une gamme d'expériences diversifiées et enrichissantes.",
 
     "error1" => "veuillez entrez un nom valide",
     "error2" =>"veuillez entrez un prénom valide",
@@ -368,10 +368,10 @@ return [
     "error6" =>"veuillez entrer un numéro de téléphone valide",
     "error7" =>"veuillez charger une photo de reçu de virement bancaire ",
 "title_confirm_inscription" =>"Confirmation d'inscription" ,
-    "text_confirm_inscription" =>"  <p>Merci pour votre inscription au Sommet Africo-Européen de la Gouvernance Responsable de l'Intelligence Artificielle. Votre demande a bien été reçue et est actuellement en cours de traitement.</p>
+    "text_confirm_inscription" =>"  <p>Merci pour votre inscription au Forum Africo-Européen de la Gouvernance Responsable de l'Intelligence Artificielle. Votre demande a bien été reçue et est actuellement en cours de traitement.</p>
   <p>une fois votre inscription confirmée, vous recevrez votre pass d'accès par email. Si vous avez des questions ou des préoccupations, n’hésitez pas à nous contacter à l'adresse suivante : <i style='font-weight:bold;'> saeintelligenceartificielle@gmail.com </i>. Nous serons ravis de vous assister. </p>",
   "title_confirm_sponsoring" =>"Confirmation de Sponsoring" ,
-  "text_confirm_sponsoring" =>" <p>Nous vous remercions pour l'envoi de votre formulaire de sponsoring pour le Sommet Africo-Européen de la Gouvernance Responsable de l'Intelligence Artificielle. Votre demande a bien été reçue et est actuellement en cours de traitement.</p> <p>Nous vous contacterons prochainement, soit par email, soit par téléphone, pour confirmer les détails de votre sponsoring et vous fournir les informations nécessaires. Si vous avez des questions ou souhaitez plus de précisions, n’hésitez pas à nous écrire à <i style='font-weight:bold;'>saeintelligenceartificielle@gmail.com</i>. Nous sommes à votre disposition et serons ravis de vous assister.</p>",
+  "text_confirm_sponsoring" =>" <p>Nous vous remercions pour l'envoi de votre formulaire de sponsoring pour le Forum Africo-Européen de la Gouvernance Responsable de l'Intelligence Artificielle. Votre demande a bien été reçue et est actuellement en cours de traitement.</p> <p>Nous vous contacterons prochainement, soit par email, soit par téléphone, pour confirmer les détails de votre sponsoring et vous fournir les informations nécessaires. Si vous avez des questions ou souhaitez plus de précisions, n’hésitez pas à nous écrire à <i style='font-weight:bold;'>saeintelligenceartificielle@gmail.com</i>. Nous sommes à votre disposition et serons ravis de vous assister.</p>",
   "sara_img" => "../assets/Sara.png",
   "concour_img" =>"../assets/concours.jpg",
   "goal_img" => "../assets/goal.jpg",

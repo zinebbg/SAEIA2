@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SAE'IA 2024</title>
+    <title>FAE'IA 2024</title>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" integrity="sha512-jnSuA4Ss2PkkikSOLtYs8BlYIeeIK1h99ty4YfvRPAlzr377vr3CXDb7sb7eEEBYjDtcYj+AjBH3FLv5uSJuXg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
@@ -23,8 +23,31 @@
         <h1>{{ __('messages.hero_title_sub') }}</h1>
     </div>
 </div>
-
+<div class="container" style="margin-left: 50px;">
+        <h2>{{ __('messages.why_join.title') }}</h2>
+        @foreach (__('messages.why_join.content') as $paragraph)
+            <p>{{ $paragraph }}</p>
+        @endforeach
+    </div>
 <section class="ai-world-section">
+
+<div class="right-content" style="margin-left: 50px;">
+    <h2>{{ __('messages.proc_pass') }}</h2>
+    <div>{!! __('messages.participe_info') !!} </div>
+        <ol>
+            <li>{!! __('messages.virement') !!} 
+                <ul>
+                @foreach (__('messages.compte') as $paragraph)
+                    <li>{!! $paragraph !!}</li>
+                @endforeach
+                </ul>
+                {!! __('messages.virement_instruction') !!}
+            </li>
+            <li>{!! __('messages.form_instruction') !!} </li>
+            <li>{!! __('messages.verif_proc') !!}</li>
+        </ol>
+
+</div>
     <div class="left-content" style="margin-right: 25px;">
         <table class="table" style="font-size: 11px;">
             <thead>
@@ -110,31 +133,10 @@
             </tbody>
         </table>
     </div>
-    <div class="right-content" style="margin-left: 50px;">
-        <h2>{{ __('messages.why_join.title') }}</h2>
-        @foreach (__('messages.why_join.content') as $paragraph)
-            <p>{{ $paragraph }}</p>
-        @endforeach
-    </div>
+    
 </section>
 <section class="ai-world ai-world-section">
-<div class="left-content" style="margin-left: 50px;">
-    <h2>{{ __('messages.proc_pass') }}</h2>
-    <div>{!! __('messages.participe_info') !!} </div>
-        <ol>
-            <li>{!! __('messages.virement') !!} 
-                <ul>
-                @foreach (__('messages.compte') as $paragraph)
-                    <li>{!! $paragraph !!}</li>
-                @endforeach
-                </ul>
-                {!! __('messages.virement_instruction') !!}
-            </li>
-            <li>{!! __('messages.form_instruction') !!} </li>
-            <li>{!! __('messages.verif_proc') !!}</li>
-        </ol>
 
-</div>
 </section>
 <section class="formulaire-section" id="formulaire">
     <div class="container">

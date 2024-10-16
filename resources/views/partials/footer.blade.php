@@ -2,7 +2,7 @@
     <div class="footer-container">
         <div class="footer-top">
             <div class="footer-top-left">
-                <img src="{{ asset('assets/seaia.png') }}" alt="SAE'IA Logo" class="footer-logo">
+                <img src="{{ asset('assets/seaia.png') }}" alt="FAE'IA Logo" class="footer-logo">
                 <p class="footer-subtitle">{{ __('messages.footer_title') }}</p>
             </div>
             <div class="footer-top-right">
