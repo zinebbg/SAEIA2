@@ -43,12 +43,13 @@ return [
     "footer_documents_title" => "Documents importants",
     "ai_event_business" => "AI Event for Business & Society",
     "ai_for_good" => "AI for Good",
+    "miathon" => "MIATHON",
     "ump" => "Université Mohammed Premier Oujda",
     "oriental_region" => "Région de l'Oriental",
     "anna_lindh_foundation" => "Fondation Anna Lindh",
 
     "afriqai" => "AFRIQ'AI",
-    "afriqai_description" => "Nouvellement fondée, l'association AFRIQ'AI est dédiée à la promotion et au développement de l'intelligence artificielle (IA) en Afrique, avec une attention particulière portée aux questions d'éthique et d'impact sociétal des technologies IA. L'association se donne pour mission de créer un espace de dialogue et de collaboration entre chercheurs, professionnels, entreprises et décideurs politiques autour des enjeux liés à l'IA. AFRIQ'AI se positionne comme un acteur clé dans l'organisation d'événements tels que des conférences internationales, des formations spécialisées sur l'IA et l'éthique, ainsi que la publication d'ouvrages de référence dans ce domaine.",
+    "afriqai_description" => "L'institut AFRIQ'AI est dédiée à la promotion et au développement de l'intelligence artificielle (IA) en Afrique, avec une attention particulière portée aux questions d'éthique et d'impact sociétal des technologies IA. AFRIQ'AI se donne pour mission de créer un espace de dialogue et de collaboration entre chercheurs, professionnels, entreprises et décideurs politiques autour des enjeux liés à l'IA. l'institut se positionne comme un acteur clé dans l'organisation d'événements tels que des conférences internationales, des formations spécialisées sur l'IA et l'éthique, ainsi que la publication d'ouvrages de référence dans ce domaine.",
 
     "mia" => "Maison de l'IA",
     "europia" => "Europia",
@@ -121,9 +122,10 @@ return [
     "participate_button" => "Participer",
     "hero_title_sub" => "Prenez part au forum",
     "row1" => "L’ensemble des conférences sur les 2 journées",
-    "row2" => "L’ensemble des panels sur les 2 journées",
+    "row2" => "L’ensemble des panels sur les 2 journées excepté les panels Anna lindh  ",
     "row3" => "L’ensemble des pitchs startup",
     "row4" => "Full access à l’Espace Exposition",
+    "row41" => "Accéder au stand Sara",
     "row5" => "Accès aux Pauses café",
     "row6" => "Accès à la zone Restauration",
     "row7" => "Accès à la Cérémonie Young Inclusive AI/IT startup Awards",
@@ -211,7 +213,7 @@ return [
     "kritikos_title_1" => "Directorat général pour la recherche et l'innovation",
     "kritikos_title_2" => "Commission européenne",
     "marco_name" => "Marco Landi",
-    "marco_title" => "Président EuropIA Ancien Numéro 1 monde",
+    "marco_title" => "Président EuropIA Ancien Numéro 1 d'apple monde",
     "marco_country" => "Italie",
 
     "yahya_name" => "Yahya EL MIR",
@@ -228,7 +230,7 @@ return [
 
 
     "boutayeb_name" => "Noureddine Boutayeb",
-    "boutayeb_title" => "Ex ministre - Président FMPS",
+    "boutayeb_title" => "Président FMPS",
     "boutayeb_country" => "Maroc",
 
     "iffach_name" => "Sana Iffach",

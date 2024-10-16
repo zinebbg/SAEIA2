@@ -44,6 +44,7 @@ return [
     "footer_documents_title" => "Important Documents",
     "ai_event_business" => "AI Event for Business & Society",
     "ai_for_good" => "AI for Good",
+    "miathon" => "MIATHON",
     "ump" => "Mohammed Premier University Oujda",
     "oriental_region" => "Oriental Region",
     "anna_lindh_foundation" => "Anna Lindh Foundation",
@@ -118,9 +119,10 @@ return [
 
     "hero_title_sub" => "Join the Forum",
     "row1" => "All conferences over the two days",
-    "row2" => "All panels over the two days",
+    "row2" => "All panels on the 2 days except the Anna Lindh panels ",
     "row3" => "All startup pitches",
     "row4" => "Full access to the Exhibition Space",
+    "row41" => "Access to the Sara stand",
     "row5" => "Access to Coffee Breaks",
     "row6" => "Access to the Catering area",
     "row7" => "Access to the Young Inclusive AI/IT startup Awards Ceremony",
@@ -211,7 +213,7 @@ return [
     "kritikos_title_1" => "Directorate-General for Research and Innovation",
     "kritikos_title_2" => "European Commission",
     "marco_name" => "Marco Landi",
-    "marco_title" => "Chairman EuropIA Former world No. 1",
+    "marco_title" => "Chairman EuropIA Former Number 1 at apple monde",
     "marco_country" => "Italy",
 
     "yahya_name" => "Yahya EL MIR",
@@ -227,7 +229,7 @@ return [
     "nagla_country" => "Cairo",
 
     "boutayeb_name" => "Noureddine Boutayeb",
-    "boutayeb_title" => "Former Minister - President FMPS",
+    "boutayeb_title" => "President FMPS",
     "boutayeb_country" => "Morocco",
 
     "hajar_name" => "Hajar Bouabdali",
