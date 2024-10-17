@@ -1,6 +1,6 @@
 <?php
 return [
-    "title" => "African-European Forum on Responsible AI Governance",
+    "title" => "African-European Symposium on Responsible AI Governance",
     "description" => "Join us in Oujda for an unforgettable event in November 2024!",
     "learn_more" => "Learn More",
     "experts" => "Experts gathered",
@@ -9,7 +9,7 @@ return [
     "ai_without_borders" => "AI without borders",
     "ai_intro" => "AI represents a major technological revolution. It shapes our daily lives through algorithms and connected spaces.",
     "ai_ethics" => "It is essential that this 'disruption' does not become a technological or ethical divide between regions of the world.",
-    "ai_future" => "The forum aims to provide spaces for debate to ensure an inclusive and ethical digital future through responsible AI governance.",
+    "ai_future" => "The Symposium aims to provide spaces for debate to ensure an inclusive and ethical digital future through responsible AI governance.",
     "why_oriental" => "Why the Oriental region?",
     "strategic_position" => "Strategic position: The Oriental region is at the crossroads between Africa and Europe, making it a key location for intercontinental collaboration.",
     "cultural_richness" => "Cultural richness: The Oriental is a crossroads of traditions, blending Berber, Arab, and Andalusian influences. This cultural richness is expressed through festivals, crafts, and gastronomy, attracting visitors and promoting cultural tourism.",
@@ -25,7 +25,7 @@ return [
     "program" => "Program",
     "sessions_head" => "Sessions",
     "speakers_head" => "Speakers",
-    "saeia" => "FAE'IA",
+    "saeia" => "SAE'IA",
     "organizers_head" => "Organizers",
     "partners" => "Partners",
     "committees" => "Committees",
@@ -33,10 +33,10 @@ return [
     "manifesto" => "Manifesto",
     "exhibitor_button" => "Become an exhibitor",
     "language_switch" => " Fr ",
-    "ai_world_section_title" => "Sara guest at FAE'IA",
-    "ai_world_section_p1" => "We are thrilled to announce that at our FAE'IA event, the renowned speaker Humanoid Sara will be joining us.",
+    "ai_world_section_title" => "Sara guest at SAE'IA",
+    "ai_world_section_p1" => "We are thrilled to announce that at our SAE'IA event, the renowned speaker Humanoid Sara will be joining us.",
     "ai_world_section_p2" => "Sara symbolizes a new technological era in which machines go beyond the execution of simple instructions to interact naturally with humans. Thanks to AI, emotional recognition and advanced technologies, these robots provide practical solutions to contemporary challenges, while raising ethical questions about their role in our lives.",
-    "footer_title" => "African-European Forum on Responsible AI Governance",
+    "footer_title" => "African-European Symposium on Responsible AI Governance",
     "footer_paragraph" => "Bringing together the vital forces of Artificial Intelligence to build an inclusive innovation future in Africa and Europe, where technology becomes a lever for opportunities and transformation for all.",
     "footer_events_title" => "Events to Explore",
     "footer_organizers_title" => "Organizers",
@@ -55,7 +55,7 @@ return [
     "ai_ethics_recommendation" => "Recommendation on AI Ethics",
     "governing_ai" => "Governing AI for Humanity",
     "morocco_ai_report" => "Morocco: Assessment Report on AI Readiness",
-    "page_title" => "FAE'IA 2024",
+    "page_title" => "SAE'IA 2024",
     "hero_title" => "About",
     "ai_world_section1_text1" => "Artificial intelligence (AI) represents a revolutionary step in technological evolution.",
     "ai_world_section1_text2" => "Metaverses, connected spaces, and ambient intelligence will soon become our daily reality.",
@@ -147,13 +147,13 @@ return [
     "why_join" => [
         "title" => "Why Join Us?",
         "content" => [
-            "Supporting the African-European Forum on responsible AI governance means being part of an international initiative that addresses the digital future of these regions by bringing ethics, cultural diversity and inclusion center stage.",
+            "Supporting the African-European Symposium on responsible AI governance means being part of an international initiative that addresses the digital future of these regions by bringing ethics, cultural diversity and inclusion center stage.",
             "This unique event offers you a privileged platform to interact with global AI leaders while promoting your values and commitment to responsible and human-centric technology.",
-            "The forum offers four packages, each providing access to a diverse range of enriching experiences."
+            "The Symposium offers four packages, each providing access to a diverse range of enriching experiences."
         ]
         ],
         "proc_pass" =>"Pass procedure",
-        "participe_info" => "<span style='font-weight: bold;'> To confirm your participation </span> in FAE'IA, please follow the steps below :",
+        "participe_info" => "<span style='font-weight: bold;'> To confirm your participation </span> in SAE'IA, please follow the steps below :",
         "virement"=>"<span style='font-weight: bold;'>Make the bank transfer</span> using the information below:",
           "compte" => [
             "Account holder: <span style='font-weight: bold;'>[Name of account holder]</span>",
@@ -168,7 +168,7 @@ return [
 
 
        "proc_sponsoring" =>"Sponsorship procedure",
-       "sponsor_info" => "To <span style='font-weight: bold;'> confirm your sponsorship </span>of FAE'IA, please follow the steps below:",
+       "sponsor_info" => "To <span style='font-weight: bold;'> confirm your sponsorship </span>of SAE'IA, please follow the steps below:",
 
        
        "vir_instruction" =>"When transferring funds, please include in the transaction details <stong>the name of the company and the type of sponsorship</strong> you wish to obtain (among the available formulas), to facilitate identification of your payment.",
@@ -335,7 +335,7 @@ return [
     "submission_deadline_date" => "<span style='color: #0b5394;'>October 25, 2024</span>",
     "response_authors" => "<span style='color: #0b5394;'>Feedback to authors</span>",
     "response_authors_date" => "<span style='color: #0b5394;'>November 20</span>",
-    "sae_ia" => "<span style='color: #0b5394;'>FAE'IA</span>",
+    "sae_ia" => "<span style='color: #0b5394;'>SAE'IA</span>",
     "sae_ia_date" => "<span style='color: #0b5394;'>November 28-29, 2024</span>",
     "fees_heading" => "Registration fees for PhD students",
     "pass_guest" => "<span style='color: #0b5394;'>Guest Pass</span>",
@@ -360,9 +360,9 @@ return [
     "guests_silver" => "4 Guests",
     "guests_business" => "2 Guests",
     "join_us" => "Join Us to Make a Difference",
-    "support_event" => "Supporting the Africa-Europe Forum on Responsible AI Governance means being part of an international initiative that questions the digital future of these regions by putting ethics, cultural diversity, and inclusion at the center.",
+    "support_event" => "Supporting the Africa-Europe Symposium on Responsible AI Governance means being part of an international initiative that questions the digital future of these regions by putting ethics, cultural diversity, and inclusion at the center.",
     "unique_event" => "This unique event offers you a privileged platform to interact with global AI leaders while promoting your values and commitment to responsible and human technology.",
-    "four_options" => "The forum offers four packages, each providing access to a range of diverse and enriching experiences.",
+    "four_options" => "The Symposium offers four packages, each providing access to a range of diverse and enriching experiences.",
 
 
     "error1" => "please enter a valid name",
@@ -373,9 +373,9 @@ return [
     "error6" => "please enter a valid phone number",
     "error7" => "please upload a photo of bank transfer receipt",
     "title_confirm_inscription" =>"Registration Confirmation" ,
-    "text_confirm_inscription" =>"<p>Thank you for registering for the African-European Forum on Responsible AI Governance. Your request has been successfully received and is currently being processed.</p> <p>Once your registration is confirmed, you will receive your access pass via email. If you have any questions or concerns, feel free to contact us at: <i style='font-weight:bold;'> saeintelligenceartificielle@gmail.com </i>. We will be happy to assist you.</p>",
+    "text_confirm_inscription" =>"<p>Thank you for registering for the African-European Symposium on Responsible AI Governance. Your request has been successfully received and is currently being processed.</p> <p>Once your registration is confirmed, you will receive your access pass via email. If you have any questions or concerns, feel free to contact us at: <i style='font-weight:bold;'> saeintelligenceartificielle@gmail.com </i>. We will be happy to assist you.</p>",
     "title_confirm_sponsoring" =>"Confirmation of Sponsorship" ,
-    "text_confirm_sponsoring" =>" <p>Thank you for submitting your sponsorship form for the African-European Forum on Responsible AI Governance. Your request has been successfully received and is currently being processed.</p> <p>We will contact you shortly, either by email or by phone, to confirm the details of your sponsorship and provide the necessary information. If you have any questions or need further clarification, please feel free to reach out to us at <i style='font-weight:bold;'>saeintelligenceartificielle@gmail.com</i>. We are at your disposal and will be happy to assist you.</p>",
+    "text_confirm_sponsoring" =>" <p>Thank you for submitting your sponsorship form for the African-European Symposium on Responsible AI Governance. Your request has been successfully received and is currently being processed.</p> <p>We will contact you shortly, either by email or by phone, to confirm the details of your sponsorship and provide the necessary information. If you have any questions or need further clarification, please feel free to reach out to us at <i style='font-weight:bold;'>saeintelligenceartificielle@gmail.com</i>. We are at your disposal and will be happy to assist you.</p>",
     "sara_img" => "../assets/Sara_en.png",
     "goal_img" => "../assets/goals_ang.jpg",
     "concour_img" =>"../assets/concours_ang.jpg",
