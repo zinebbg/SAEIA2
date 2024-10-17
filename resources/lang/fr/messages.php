@@ -24,6 +24,8 @@ return [
     "program" => "Programme",
     "sessions_head" => "Sessions",
     "speakers_head" => "Intervenants",
+    "speaker_head" => "Intervenant",
+    "participant_head" => "Participant",
     "saeia" => "SAE'IA",
     "organizers_head" => "Organisateurs",
     "partners" => "Partenaires",
@@ -120,7 +122,7 @@ return [
     "pass_vip_price" => "1200dh",
 
     "participate_button" => "Participer",
-    "hero_title_sub" => "Prenez part au forum",
+    "hero_title_sub" => "Prenez part au Symposium",
     "row1" => "L’ensemble des conférences sur les 2 journées",
     "row2" => "L’ensemble des panels sur les 2 journées excepté les panels Anna lindh  ",
     "row3" => "L’ensemble des pitchs startup",
@@ -155,6 +157,15 @@ return [
             "Le Symposium propose quatre formules, chacune donnant accès à une gamme d'expériences diversifiées et enrichissantes."
         ]
         ],
+        "why_joinSpeaker" => [
+    "title" => "Pourquoi nous rejoindre en tant qu'intervenant ?",
+    "content" => [
+        "Devenir intervenant au Symposium Africano-Européen sur la gouvernance responsable de l'IA vous offre l'opportunité de mener le débat sur l'avenir numérique éthique et inclusif de l'Afrique et de l'Europe. Votre expertise contribuera à façonner les politiques en matière d'IA et à alimenter des discussions qui placent l'éthique, la diversité culturelle et l'inclusion au premier plan.",
+        "Cette plateforme unique vous connecte avec des leaders mondiaux de l'IA, vous permettant de mettre en avant votre vision et votre engagement pour une technologie de l'IA responsable et centrée sur l'humain.",
+        "Rejoignez-nous pour partager vos perspectives et participer à cet événement transformateur."
+    ]
+],
+
     "proc_pass" =>"Procédure d'obtention du Pass",
     "participe_info" => "Pour <span style='font-weight: bold;'> confirmer votre participation au SAE'IA</span>, veuillez suivre les étapes suivantes :",
     "virement"=>"<span style='font-weight: bold;'>Effectuez le virement bancaire</span> en utilisant les informations ci-dessous :",

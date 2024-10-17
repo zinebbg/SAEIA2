@@ -25,6 +25,8 @@ return [
     "program" => "Program",
     "sessions_head" => "Sessions",
     "speakers_head" => "Speakers",
+    "speaker_head" => "Speaker",
+    "participant_head" => "Participant",
     "saeia" => "SAE'IA",
     "organizers_head" => "Organizers",
     "partners" => "Partners",
@@ -117,7 +119,7 @@ return [
 
     "participate_button" => "Participate",
 
-    "hero_title_sub" => "Join the Forum",
+    "hero_title_sub" => "Join the Symposium",
     "row1" => "All conferences over the two days",
     "row2" => "All panels on the 2 days except the Anna Lindh panels ",
     "row3" => "All startup pitches",
@@ -150,6 +152,14 @@ return [
             "Supporting the African-European Symposium on responsible AI governance means being part of an international initiative that addresses the digital future of these regions by bringing ethics, cultural diversity and inclusion center stage.",
             "This unique event offers you a privileged platform to interact with global AI leaders while promoting your values and commitment to responsible and human-centric technology.",
             "The Symposium offers four packages, each providing access to a diverse range of enriching experiences."
+        ]
+        ],
+    "why_joinSpeaker" => [
+        "title" => "Why Join Us as a Speaker?",
+        "content" => [
+            "Becoming a speaker at the African-European Symposium on Responsible AI Governance gives you the opportunity to lead the conversation on the ethical and inclusive digital future of Africa and Europe. Your expertise will help shape AI policies and contribute to discussions that place ethics, cultural diversity, and inclusion at the forefront.",
+            "This unique platform connects you with global AI leaders, allowing you to showcase your vision and commitment to responsible, human-centric AI technology.",
+            " Join us to share your insights and be part of this transformative event."
         ]
         ],
         "proc_pass" =>"Pass procedure",

@@ -43,6 +43,10 @@ Route::get('/inscription', function () {
     return view('inscription');
 });
 
+Route::get('/conferencier', function () {
+    return view('conferencier');
+});
+
 Route::get('/intervenants', function () {
     return view('intervenants');
 });
@@ -102,7 +106,9 @@ Route::middleware(['auth'])->group(function () {
     Route::delete('/sponsors/{id}', [SponsorController::class, 'destroy'])->name('sponsors.destroy');
     Route::get('/sponsors/export', [SponsorController::class, 'export'])->name('sponsors.export');
 
-
+    Route::get('/conference-form', function () {
+        return view('conference_form');
+    })->name('conference.form');
 });
 
 

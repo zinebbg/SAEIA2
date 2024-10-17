@@ -22,33 +22,10 @@
     <div class="hero-content">
         <h1>{{ __('messages.hero_title_sub') }}</h1>
     </div>
-</div>
-<div class="container" style="margin-left: 50px;">
-        <h2>{{ __('messages.why_join.title') }}</h2>
-        @foreach (__('messages.why_join.content') as $paragraph)
-            <p>{{ $paragraph }}</p>
-        @endforeach
     </div>
-<section class="ai-world-section">
+    <section class="ai-world-section">
 
-<div class="right-content" style="margin-left: 50px;">
-    <h2>{{ __('messages.proc_pass') }}</h2>
-    <div>{!! __('messages.participe_info') !!} </div>
-        <ol>
-            <li>{!! __('messages.virement') !!} 
-                <ul>
-                @foreach (__('messages.compte') as $paragraph)
-                    <li>{!! $paragraph !!}</li>
-                @endforeach
-                </ul>
-                {!! __('messages.virement_instruction') !!}
-            </li>
-            <li>{!! __('messages.form_instruction') !!} </li>
-            <li>{!! __('messages.verif_proc') !!}</li>
-        </ol>
-
-</div>
-    <div class="left-content" style="margin-right: 25px;">
+    <div class="left-content" >
         <table class="table" style="font-size: 11px;">
             <thead>
                 <tr>
@@ -140,10 +117,37 @@
             </tbody>
         </table>
     </div>
-    
+    <div class="right-content" >
+        <h2>{{ __('messages.why_join.title') }}</h2>
+        @foreach (__('messages.why_join.content') as $paragraph)
+            <p>{{ $paragraph }}</p>
+        @endforeach
+    </div>
 </section>
-<section class="ai-world ai-world-section">
+<section class="ai-world-section" style="padding-top: 0px; padding-bottom:0px;">
 
+<div class="left-content" style="text-align: justify; margin-right:25px;">
+    <h2>{{ __('messages.proc_pass') }}</h2>
+    <div>{!! __('messages.participe_info') !!} </div>
+        <ol>
+            <li>{!! __('messages.virement') !!} 
+                <ul>
+                @foreach (__('messages.compte') as $paragraph)
+                    <li>{!! $paragraph !!}</li>
+                @endforeach
+                </ul>
+                {!! __('messages.virement_instruction') !!}
+            </li>
+            <li>{!! __('messages.form_instruction') !!} </li>
+            <li>{!! __('messages.verif_proc') !!}</li>
+        </ol>
+
+    </div>
+   
+    <div class="right-content">
+    <img src="{{ asset('assets/poster.jpg') }}" alt="SAE">
+    </div>
+    
 </section>
 <section class="formulaire-section" id="formulaire">
     <div class="container">
