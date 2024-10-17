@@ -120,7 +120,7 @@ return [
     "pass_vip_price" => "1200dh",
 
     "participate_button" => "Participer",
-    "hero_title_sub" => "Prenez part au forum",
+    "hero_title_sub" => "Prenez part au Symposium",
     "row1" => "L’ensemble des conférences sur les 2 journées",
     "row2" => "L’ensemble des panels sur les 2 journées excepté les panels Anna lindh  ",
     "row3" => "L’ensemble des pitchs startup",
@@ -159,10 +159,10 @@ return [
     "participe_info" => "Pour <span style='font-weight: bold;'> confirmer votre participation au SAE'IA</span>, veuillez suivre les étapes suivantes :",
     "virement"=>"<span style='font-weight: bold;'>Effectuez le virement bancaire</span> en utilisant les informations ci-dessous :",
       "compte" => [
-        "Titulaire du compte : <span style='font-weight: bold;'>[Nom du titulaire]</span>",
-        "Numéro de compte bancaire (IBAN) : <span style='font-weight: bold;'>[Insérer le numéro IBAN]</span>",
-        "Code SWIFT/BIC : <span style='font-weight: bold;'>[Insérer le code SWIFT/BIC]</span>",
-        "Banque : <span style='font-weight: bold;'>[Nom de la banque]</span>"
+        "Titulaire du compte : <span style='font-weight: bold;'>AFRIQ'AI</span>",
+        "Numéro de compte bancaire (IBAN) : <span style='font-weight: bold;'>157 570 2121 1910 6232 0004</span>",
+        "Code SWIFT/BIC : <span style='font-weight: bold;'>BCPOMAMC MA64</span>",
+        "Banque : <span style='font-weight: bold;'>Banque Populaire</span>"
       ],
     
     "virement_instruction" =>"Lors du virement, merci d’inclure dans les détails de la transaction <span style='font-weight: bold;'>votre nom et le type de pass</span> que vous souhaitez obtenir (parmi les formules disponibles), afin de faciliter l’identification de votre paiement.",
