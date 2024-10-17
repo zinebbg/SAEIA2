@@ -84,12 +84,11 @@
         <h2>{{ __('messages.join_us') }}</h2>
         <p>{{ __('messages.support_event') }}</p>
         <p>{{ __('messages.unique_event') }}</p>
-        <p>{{ __('messages.four_options') }}</p>
     </div>
 </section>
 
-<section class="ai-world ai-world-section">
-<div class="left-content" style="margin-left: 50px;">
+<section class="ai-world ai-world-section" style="padding-top: 0px; padding-bottom:0px;" >
+<div class="left-content" style="text-align: justify; margin-right:25px;">
     <h2>{{ __('messages.proc_sponsoring') }}</h2>
     <div>{!! __('messages.sponsor_info') !!} </div>
         <ol>
@@ -106,6 +105,9 @@
         </ol>
 
 </div>
+<div class="right-content">
+        <img src="{{ asset('assets/sponsor.jpg') }}" alt="SAE">
+    </div>
 </section>
 
 <section class="formulaire-section" id="formulaire">

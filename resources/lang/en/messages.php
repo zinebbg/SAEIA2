@@ -166,10 +166,10 @@ return [
         "participe_info" => "<span style='font-weight: bold;'> To confirm your participation </span> in SAE'IA, please follow the steps below :",
         "virement"=>"<span style='font-weight: bold;'>Make the bank transfer</span> using the information below:",
           "compte" => [
-            "Account holder: <span style='font-weight: bold;'>[Name of account holder]</span>",
-            "Bank account number (IBAN) : <span style='font-weight: bold;'>[Insert IBAN number]</span>",
-            "SWIFT/BIC code : <span style='font-weight: bold;'>[Insert SWIFT/BIC code]</span>",
-            "Bank : <span style='font-weight: bold;'>[Name of bank}</span>"
+            "Account holder: <span style='font-weight: bold;'>AFRIQ'AI</span>",
+            "Bank account number (IBAN) : <span style='font-weight: bold;'>157 570 2121 1910 6232 0004</span>",
+            "SWIFT/BIC code : <span style='font-weight: bold;'>BCPOMAMC MA64</span>",
+            "Bank : <span style='font-weight: bold;'>Banque Populaire</span>"
           ],
         
         "virement_instruction" =>"When transferring funds, please include in the transaction details your name and the type of pass you wish to obtain (among the available formulas), to facilitate identification of your payment.",
