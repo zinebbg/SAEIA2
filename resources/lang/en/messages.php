@@ -25,6 +25,8 @@ return [
     "program" => "Program",
     "sessions_head" => "Sessions",
     "speakers_head" => "Speakers",
+    "speaker_head" => "Speaker",
+    "participant_head" => "Participant",
     "saeia" => "SAE'IA",
     "organizers_head" => "Organizers",
     "partners" => "Partners",
@@ -152,6 +154,14 @@ return [
             "The Symposium offers four packages, each providing access to a diverse range of enriching experiences."
         ]
         ],
+    "why_joinSpeaker" => [
+        "title" => "Why Join Us as a Speaker?",
+        "content" => [
+            "Becoming a speaker at the African-European Symposium on Responsible AI Governance gives you the opportunity to lead the conversation on the ethical and inclusive digital future of Africa and Europe. Your expertise will help shape AI policies and contribute to discussions that place ethics, cultural diversity, and inclusion at the forefront.",
+            "This unique platform connects you with global AI leaders, allowing you to showcase your vision and commitment to responsible, human-centric AI technology.",
+            " Join us to share your insights and be part of this transformative event."
+        ]
+        ],
         "proc_pass" =>"Pass procedure",
         "participe_info" => "<span style='font-weight: bold;'> To confirm your participation </span> in SAE'IA, please follow the steps below :",
         "virement"=>"<span style='font-weight: bold;'>Make the bank transfer</span> using the information below:",
@@ -186,6 +196,9 @@ return [
     "email" => "Email",
     "phone" => "Phone Number",
     "pass_type" => "Pass Type",
+    "affiliation"=>"Institutional affiliation",
+    "poste"=> "Position or Professional Title",
+    "biography" => "Short biography",
     "sponsor_type" => "Sponsoring Type",
     "transfer_photo" => "Transfer Photo",
     "submit" => "Submit",
