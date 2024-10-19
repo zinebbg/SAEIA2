@@ -61,7 +61,7 @@
         <p>{{ __('messages.afriqai_description') }}</p>
     </div>
     <div class="right-image">
-        <img src="{{ asset('assets/afriqai1.jpg') }}" style="width: 400px;" alt="Mia">
+        <img src="{{ asset('assets/afriqai1.png') }}" style="width: 400px;" alt="Mia">
     </div>
 </section>
 

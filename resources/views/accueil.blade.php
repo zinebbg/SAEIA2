@@ -100,7 +100,7 @@
                 </div>
                 <div class="column">
                     <a href="#!" style="margin: 20px;">
-                        <img src="{{ asset('assets/afriqai1.jpg') }}" alt="Association AFRIQ'AI" style="width: 200px; margin-top : 45px" />
+                        <img src="{{ asset('assets/afriqai1.png') }}" alt="Association AFRIQ'AI" style="width: 200px;" />
                     </a>
                 </div>
 
