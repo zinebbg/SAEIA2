@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\ConferenceController;
 use App\Http\Controllers\FormInscritController;
 use App\Http\Controllers\FormSponsorController;
 use App\Http\Controllers\ParticipantController;
@@ -82,6 +83,7 @@ Route::get('/confirmationSponsoring', function () {
 Route::prefix('form')->group(function () {
     Route::post('/inscription', [FormInscritController::class, 'submit'])->name('form.register.submit');
     Route::post('/sponsor', [FormSponsorController::class, 'submit'])->name('form.sponsor.submit');
+    Route::post('/conferencier', [ConferenceController::class, 'submit'])->name('form.conferencier.submit');
 });
 
 
@@ -105,6 +107,8 @@ Route::middleware(['auth'])->group(function () {
     Route::put('/sponsors/{id}', [SponsorController::class, 'update'])->name('sponsors.update');
     Route::delete('/sponsors/{id}', [SponsorController::class, 'destroy'])->name('sponsors.destroy');
     Route::get('/sponsors/export', [SponsorController::class, 'export'])->name('sponsors.export');
+    
+    Route::post('/conference-store', [ConferenceController::class, 'store'])->name('conference.store');
 
     Route::get('/conference-form', function () {
         return view('conference_form');

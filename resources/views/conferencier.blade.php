@@ -148,31 +148,113 @@
 </section>
 <section class="formulaire-section" id="formulaire">
     <div class="container">
-    <form action="{{ route('conference.form') }}" method="POST">
-        @csrf
-        <!-- Nom complet -->
-        <label for="name">Nom complet :</label>
-        <input type="text" id="name" name="name" required><br>
+    <form data-testid="renderer-form" action="{{ route('form.conferencier.submit') }}" method="POST" enctype="multipart/form-data">
+    @csrf <!-- Protection CSRF -->
+    <h2 class="text-center">Formulaire des Conférenciers</h2>
 
-        <!-- Adresse e-mail -->
-        <label for="email">Adresse e-mail :</label>
-        <input type="email" id="email" name="email" required><br>
+    @php
+        // Configuration des champs
+        $fields = [
+            
+            'Nom' => __('messages.name'),
+            'Prenom' => __('messages.first_name'),
+            'Email' => __('messages.email'),
+            'Affiliation'=> __('messages.affiliation'),
+            'poste'=> __('messages.poste'),   
+                    
+        ];
+    @endphp
 
-        <!-- Affiliation institutionnelle -->
-        <label for="affiliation">Affiliation :</label>
-        <input type="text" id="affiliation" name="affiliation" required><br>
+    <!-- Génération dynamique des champs -->
+    @foreach ($fields as $name => $label)
+        <div data-testid="dynamic-input-wrapper" class="element-form">
+            <div data-testid="dynamic-input-formgroup" id="{{ $name }}">
+                <div>
+                    <label data-testid="dynamic-input-controllabel">{{ $label }}<i class="text-danger">*</i></label>
+                </div>
+                <input
+                    data-testid="Text-Input"
+                    name="{{ $name }}"
+                    aria-label="{{ $name }}"
+                    type="text"
+                    class="form-control @error($name) is-invalid @enderror"
+                    value="{{ old($name, session('ATTENDANCE_DATA.' . strtolower($name), '')) }}"
+                >
+                @error($name)
+                    <div class="text-danger">{{ $message }}</div>
+                @enderror
+            </div>
+        </div>
+    @endforeach
 
-        <!-- Sujet de la présentation -->
-        <label for="topic">Sujet de la présentation :</label>
-        <input type="text" id="topic" name="topic" required><br>
+    <!-- Résumé de la présentation -->
+    <div data-testid="dynamic-input-wrapper" class="element-form">
+        <div data-testid="dynamic-input-formgroup" id="abstract">
+            <div>
+                <label data-testid="dynamic-input-controllabel">{!! __('messages.biography') !!}<i class="text-danger">*</i></label>
+            </div>
+            <textarea
+                data-testid="Text-Area"
+                name="abstract"
+                aria-label="abstract"
+                class="form-control @error('abstract') is-invalid @enderror"
+            >{{ old('abstract', session('ATTENDANCE_DATA.abstract', '')) }}</textarea>
+            @error('abstract')
+                <div class="text-danger">{{ $message }}</div>
+            @enderror
+        </div>
+    </div>
 
-        <!-- Résumé de la présentation -->
-        <label for="abstract">Résumé :</label>
-        <textarea id="abstract" name="abstract" required></textarea><br>
+    <!-- Numéro de téléphone avec code pays -->
+    <div data-testid="dynamic-input-wrapper" class="element-form">
+        <div data-testid="dynamic-input-formgroup" id="Phone">
+            <div>
+                <label data-testid="dynamic-input-controllabel">Téléphone</label>
+            </div>
+            <div class="telephone-input-container">
+                <div class="input-group mb-3">
+                    <select name="country_code" class="input-group-text" style="width:41%;">
+                        <option selected>{{ old('country_code', session('ATTENDANCE_DATA.countryCode', 'Maroc (+212)')) }}</option>
+                        @foreach (config('countryCodes') as $key => $value)
+                            <option value="{{ $key }}">{{ $value }}</option>
+                        @endforeach
+                    </select>
+                    <input name="Phone" maxlength="9" type="text" class="form-control @error('Phone') is-invalid @enderror" value="{{ old('Phone', session('ATTENDANCE_DATA.phone', '')) }}">
+                </div>
+                @error('Phone')
+                    <div class="text-danger">{{ $message }}</div>
+                @enderror
+            </div>
+        </div>
+    </div>
 
-        <!-- Soumettre -->
-        <button type="submit">Soumettre</button>
-    </form>
+
+    <!-- Téléchargement de la photo -->
+    <div data-testid="dynamic-input-wrapper" class="element-form">
+        <div data-testid="dynamic-input-formgroup" id="photo">
+            <div>
+                <label data-testid="dynamic-input-controllabel">Photo du conférencier<i class="text-danger">*</i></label>
+            </div>
+            <input name="photo" type="file" class="form-control @error('photo') is-invalid @enderror">
+            @error('photo')
+                <div class="text-danger">{{ $message }}</div>
+            @enderror
+            <div>
+                <label><i class="text-primary">**Téléchargez une photo professionnelle</i></label>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bouton de soumission -->
+    <div class="div-btn">
+        <button type="submit" class="cta-button">Soumettre</button>
+    </div>
+
+    <div>
+        <label><i class="text-danger">*</i><i>: Champs obligatoires</i></label>
+    </div>
+</form>
+
     </div>
 </section>
 
