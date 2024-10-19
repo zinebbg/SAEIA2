@@ -145,7 +145,7 @@
     </div>
    
     <div class="right-content">
-    <img src="{{ asset('assets/poster.jpg') }}" alt="SAE">
+<img src="{{ asset('assets/IA_IMG.jpg') }}" alt="SAE">
     </div>
     
 </section>
