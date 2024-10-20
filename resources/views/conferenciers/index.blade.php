@@ -28,7 +28,7 @@
 
 <div class="container mt-5">
     <div class="d-flex justify-content-between">
-        <h1>conferenciers List</h1>
+        <h1>Conferenciers List</h1>
         <a href="{{ route('conferenciers.export') }}" class="btn btn-success">Export to Excel</a>
         <a href="{{ route('logout') }}" class="btn btn-danger align-self-center"><i class="fas fa-sign-out-alt"></i> Logout</a>
     </div>
@@ -43,12 +43,12 @@
         <tr>
             <th scope="col">Nom</th>
             <th scope="col">Prénom</th>
-            <th scope="col">Organisation</th>
-            <th scope="col">Titre Emploi</th>
+            <th scope="col">Affiliation</th>
+            <th scope="col">Poste</th>
             <th scope="col">Email</th>
             <th scope="col">Numéro de Téléphone</th>
-            <th scope="col">Type Pass</th>
-            <th scope="col">Reçu de Virement</th>
+            <th scope="col">Biographie</th>
+            <th scope="col">Photo</th>
             <th scope="col">Actions</th>
         </tr>
         </thead>
@@ -61,7 +61,7 @@
                 <td>{{ $conferencier->poste }}</td>
                 <td>{{ $conferencier->email }}</td>
                 <td>{{ $conferencier->numero_tel }}</td>
-                <td>{{ $conferencier->abstract }}</td>
+                <td style="max-width: 200px;">{{ $conferencier->abstract }}</td>
 {{--                <td><img src="{{ asset('path_to_images/' . $conferencier->photo) }}" alt="Virement Photo" width="50" class="img-thumbnail"></td>--}}
                 <td>
                     <!-- Button to trigger modal or open PDF -->
