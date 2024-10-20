@@ -174,7 +174,12 @@
                     <p>{{ __('messages.Alessandro_title') }}</p>
                     <p>{{ __('messages.Alessandro_country') }}</p>
                 </div>
-
+                <div class="column card">
+                    <img src="{{ asset('assets/seydina.png')}}" alt="{{ __('messages.seydina_name') }}">
+                    <p>{{ __('messages.seydina_name') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.seydina_title') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.seydina_country') }}</p>
+                </div>
                 <div class="column card">
                     <img src="{{ asset('assets/hajar.png')}}" alt="{{ __('messages.hajar_name') }}">
                     <p>{{ __('messages.hajar_name') }}</p>

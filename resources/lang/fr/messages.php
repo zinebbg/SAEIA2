@@ -265,6 +265,11 @@ return [
     "belouali_title" => "Professeur Université Mohammed Ier",
     "belouali_country" => "AIEB-UNESCO",
 
+
+    "seydina_name" => "Seydina Moussa Ndiaye",
+    "seydina_title" => "MC à l'Université Cheikh Hamidou Kane",
+    "seydina_country" => "Sénégal",
+
     "toumi_name" => "Toumi Bouchentouf",
     "toumi_title" => "Professeur Université Mohammed Ier",
     "toumi_country" => "MIA",

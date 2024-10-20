@@ -262,6 +262,11 @@ return [
     "belouali_title" => "Professor Mohammed I University",
     "belouali_country" => "AIEB-UNESCO",
 
+    "seydina_name" => "Seydina Moussa Ndiaye",
+    "seydina_title" => "Lecturer at Cheikh Hamidou Kane University",
+    "seydina_country" => "Senegal",
+
+
     "toumi_name" => "Toumi Bouchentouf",
     "toumi_title" => "Professor Mohammed I University",
     "toumi_country" => "MIA",
