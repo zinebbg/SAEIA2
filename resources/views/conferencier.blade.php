@@ -97,7 +97,7 @@
     <div data-testid="dynamic-input-wrapper" class="element-form">
         <div data-testid="dynamic-input-formgroup" id="Phone">
             <div>
-                <label data-testid="dynamic-input-controllabel">Téléphone</label>
+                <label data-testid="dynamic-input-controllabel">{{ __('messages.phone') }}<i class="text-danger">*</i></label>
             </div>
             <div class="telephone-input-container">
                 <div class="input-group mb-3">
@@ -121,26 +121,26 @@
     <div data-testid="dynamic-input-wrapper" class="element-form">
         <div data-testid="dynamic-input-formgroup" id="photo">
             <div>
-                <label data-testid="dynamic-input-controllabel">Photo du conférencier<i class="text-danger">*</i></label>
+                <label data-testid="dynamic-input-controllabel">{{ __('messages.picture') }}<i class="text-danger">*</i></label>
             </div>
             <input name="photo" type="file" class="form-control @error('photo') is-invalid @enderror">
             @error('photo')
                 <div class="text-danger">{{ $message }}</div>
             @enderror
             <div>
-                <label><i class="text-primary">**Téléchargez une photo professionnelle</i></label>
+                <label><i class="text-primary">{{ __('messages.upload_pic') }}</i></label>
             </div>
         </div>
     </div>
 
     <!-- Bouton de soumission -->
     <div class="div-btn">
-        <button type="submit" class="cta-button">Soumettre</button>
+        <button type="submit" class="cta-button">{{ __('messages.submit') }}</button>
     </div>
 
     <div>
-        <label><i class="text-danger">*</i><i>: Champs obligatoires</i></label>
-    </div>
+                <label><i class="text-danger">*</i><i>: {{ __('messages.required_fields') }}</i></label>
+            </div>
 </form>
 
     </div>

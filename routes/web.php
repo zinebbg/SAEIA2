@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\ConferenceController;
+use App\Http\Controllers\ConferencierController;
 use App\Http\Controllers\FormInscritController;
 use App\Http\Controllers\FormSponsorController;
 use App\Http\Controllers\ParticipantController;
@@ -85,7 +86,10 @@ Route::prefix('form')->group(function () {
     Route::post('/sponsor', [FormSponsorController::class, 'submit'])->name('form.sponsor.submit');
     Route::post('/conferencier', [ConferenceController::class, 'submit'])->name('form.conferencier.submit');
 });
-
+Route::get('/conference-form', function () {
+        return view('conference_form');
+    })->name('conference.form');
+Route::post('/conference-store', [ConferenceController::class, 'store'])->name('conference.store');
 
 // Authentication routes
 Route::get('/login', [LoginController::class, 'showLoginForm'])->name('login');
@@ -108,11 +112,14 @@ Route::middleware(['auth'])->group(function () {
     Route::delete('/sponsors/{id}', [SponsorController::class, 'destroy'])->name('sponsors.destroy');
     Route::get('/sponsors/export', [SponsorController::class, 'export'])->name('sponsors.export');
     
-    Route::post('/conference-store', [ConferenceController::class, 'store'])->name('conference.store');
+    Route::get('/conferenciers', [ConferencierController::class, 'index'])->name('conferenciers.index');
+    Route::get('/conferenciers/{id}/edit', [ConferencierController::class, 'edit'])->name('conferenciers.edit');
+    Route::put('/conferenciers/{id}', [ConferencierController::class, 'update'])->name('conferenciers.update');
+    Route::delete('/conferenciers/{id}', [ConferencierController::class, 'destroy'])->name('conferenciers.destroy');
+    Route::get('/conferenciers/export', [ConferencierController::class, 'export'])->name('conferenciers.export');
+    
 
-    Route::get('/conference-form', function () {
-        return view('conference_form');
-    })->name('conference.form');
+    
 });
 
 
