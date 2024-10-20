@@ -203,9 +203,11 @@ return [
     "pass_type" => "Type de Pass",
     "sponsor_type" => "Type de Sponsoring",
     "transfer_photo" => "Photo de virement",
+    "picture"=> "Photo de l'intervenant",
     "submit" => "Envoyer",
     "required_fields" => ": champs obligatoire",
     "upload_receipt" => "**Veuillez charger une photo de votre reçu bancaire",
+    "upload_pic" => "**Veuillez télécharger une photo professionnelle",
     "hero_content" => "Pour un Manifeste de l'éthique de l'IA <br> responsable et inclusive",
 "vision_objectives_title" => "Vision et objectifs",
 "vision_objectives_paragraph_1" => "Il est essentiel de reconnaître que les valeurs et les normes varient d'une culture à l'autre. Cela implique d'écouter et d'intégrer les voix des différentes communautés dans l'élaboration des recommandations. Les recommandations doivent trouver un équilibre entre des principes éthiques universels et les besoins spécifiques de différentes cultures. Cela permet d'éviter les biais culturels et d'assurer que l'IA respecte les traditions et valeurs locales.",
@@ -421,5 +423,15 @@ return [
             'mimes' => 'Le fichier doit être au format jpeg, png, jpg ou pdf.',
             'max' => 'Le fichier ne doit pas dépasser 2 Mo.',
         ],
+        'Affiliation' => [
+            'required' => "Le champ Affiliation institutionnelle est obligatoire.",
+        ],
+        'poste' => [
+            'required' => "Le champ Poste ou titre professionnel est obligatoire.",
+        ],
+        'abstract' => [
+            'required' => "Le champ Courte biographie est obligatoire.",
+        ],
+
     ],
 ];

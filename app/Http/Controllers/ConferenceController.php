@@ -34,7 +34,7 @@ class ConferenceController extends Controller
             'poste' => 'required|string|max:150',
             'abstract' => 'required|string|max:5000',
             'Phone' => [
-                'nullable',
+                'required',
                 'string',
                 'regex:/^[0-9]{9}$/'
             ],
@@ -50,10 +50,10 @@ class ConferenceController extends Controller
             'Prenom.regex' => __('messages.validation.Prenom.regex'),
             'Email.required' => __('messages.validation.Email.required'),
             'Email.email' => __('messages.validation.Email.email'),
-            'Affiliation.required' => 'L\'affiliation est obligatoire',
-            'poste.required' => 'Le poste est obligatoire',
-            'abstract.required' => 'Le résumé est obligatoire',
-            'Phone.regex' => __('messages.validation.Phone.regex'),
+            'Affiliation.required' =>  __('messages.validation.Affiliation.required'),
+            'poste.required' =>  __('messages.validation.poste.required'),
+            'abstract.required' =>  __('messages.validation.abstract.required'),
+            'Phone.required' => __('messages.validation.Phone.required'),
             'photo.required' => __('messages.validation.virement_inscription.required'),
             'photo.mimes' => __('messages.validation.virement_inscription.mimes'),
             'photo.max' => __('messages.validation.virement_inscription.max'),
