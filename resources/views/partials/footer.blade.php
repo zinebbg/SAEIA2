@@ -55,7 +55,7 @@
             <a href="https://web.facebook.com/profile.php?id=61566540801437" target="_blank" aria-label="Facebook">
                 <img src="{{ asset('assets/facebook.png') }}" alt="Facebook">
             </a>
-            <a href="https://www.youtube.com/watch?v=CqodLL5EsS8" target="_blank" aria-label="YouTube">
+            <a href="https://www.youtube.com/@miaumpo" target="_blank" aria-label="YouTube">
                 <img src="{{ asset('assets/youtube.png') }}" alt="YouTube">
             </a>
             <a href="https://www.linkedin.com/in/mia-ump-maroc/" target="_blank" aria-label="LinkedIn">

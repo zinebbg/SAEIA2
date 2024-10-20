@@ -23,128 +23,16 @@
         <h1>{{ __('messages.hero_title_sub') }}</h1>
     </div>
 </div>
-<div class="container" style="margin-left: 50px;">
-        <h2>{{ __('messages.why_joinSpeaker.title') }}</h2>
+<section class="ai-world-section">
+
+    <div class="left-content" style="text-align: justify; margin-right:25px;">
         @foreach (__('messages.why_joinSpeaker.content') as $paragraph)
             <p>{{ $paragraph }}</p>
         @endforeach
     </div>
-<section class="ai-world-section">
-
-
-
-    <div class="right-content" style="margin-right: 25px;">
-        <table class="table" style="font-size: 11px;">
-            <thead>
-                <tr>
-                    <th scope="col" style="background: transparent; width: 250px;"></th>
-                    <th scope="col" style="width: 70px;background-color: rgb(73, 5, 112);color: aliceblue;">{{ __('messages.ai_world_table.header.1') }}</th>
-                    <th scope="col" style="width: 70px;background-color: rgb(115, 73, 139);color: aliceblue;">{{ __('messages.ai_world_table.header.2') }}</th>
-                    <th scope="col" style="width: 70px;background-color: rgb(213, 192, 228);">{{ __('messages.ai_world_table.header.3') }}</th>
-                    <th scope="col" style="width: 70px;">{{ __('messages.ai_world_table.header.4') }}</th>
-                </tr>
-            </thead>
-            <tbody>
-            <tr>
-                <th scope="row" style="text-align: left;">{{ __('messages.row1') }}</th>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-            </tr>
-            <tr>
-                <th scope="row" style="text-align: left;">{{ __('messages.row2') }}</th>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-            </tr>
-            <tr>
-                <th scope="row" style="text-align: left;">{{ __('messages.row3') }}</th>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-            </tr>
-            <tr>
-                <th scope="row" style="text-align: left;">{{ __('messages.row4') }}</th>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-            </tr>
-            <tr>
-                <th scope="row" style="text-align: left;">{{ __('messages.row41') }}</th>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>                
-            </tr>
-            <tr>
-                <th scope="row" style="text-align: left;">{{ __('messages.row5') }}</th>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-                <td></td>
-            </tr>
-            <tr>
-                <th scope="row" style="text-align: left;">{{ __('messages.row6') }}</th>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-                <td></td>
-                <td></td>
-            </tr>
-            <tr>
-                <th scope="row" style="text-align: left;">{{ __('messages.row7') }}</th>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-                <td></td>
-            </tr>
-            <tr>
-                <th scope="row" style="text-align: left;">{{ __('messages.row8') }}</th>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-                <td></td>
-                <td></td>
-                <td></td>
-            </tr>
-            <tr>
-                <th scope="row" style="text-align: left;">{{ __('messages.row9') }}</th>
-                <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
-                <td></td>
-                <td></td>
-                <td></td>
-            </tr>
-            <tr>
-                <th scope="row" style="text-align: left;">{{ __('messages.row10') }}</th>
-                <td style="font-weight: bold;">2000 MAD</td>
-                <td style="font-weight: bold;">1200 MAD</td>
-                <td style="font-weight: bold;">800 MAD</td>
-                <td style="font-weight: bold;">500 MAD</td>
-            </tr>
-            </tbody>
-        </table>
+    <div class="right-content">
+        <img src="{{ asset('assets/speaker.jpg') }}" alt="SAE">
     </div>
-   <div class="left-content" style="margin-left: 50px;">
-    <h2>{{ __('messages.proc_pass') }}</h2>
-    <div>{!! __('messages.participe_info') !!} </div>
-        <ol>
-            <li>{!! __('messages.virement') !!} 
-                <ul>
-                @foreach (__('messages.compte') as $paragraph)
-                    <li>{!! $paragraph !!}</li>
-                @endforeach
-                </ul>
-                {!! __('messages.virement_instruction') !!}
-            </li>
-            <li>{!! __('messages.form_instruction') !!} </li>
-            <li>{!! __('messages.verif_proc') !!}</li>
-        </ol>
-
-</div> 
-</section>
-<section class="ai-world ai-world-section">
-
 </section>
 <section class="formulaire-section" id="formulaire">
     <div class="container">

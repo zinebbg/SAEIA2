@@ -118,7 +118,7 @@ return [
     "pass_attendee_price" => "Gratuit",
     "pass_premium" => "Pass Premium",
     "pass_premium_price" => "400dh",
-    "pass_vip" => "Pass VIP",
+    "pass_vip" => "Pass Elite",
     "pass_vip_price" => "1200dh",
 
     "participate_button" => "Participer",
@@ -137,13 +137,13 @@ return [
     "ai_world_table" => [
         "header" => [
             "",
-            "VIP",
+            "Elite",
             "Premium",
             "Attendee",
             "Guest"
         ],
         "prices" => [
-            "VIP" => "2000 dh",
+            "Elite" => "2000 dh",
             "Premium" => "1200 dh",
             "Attendee" => "800 dh",
             "Guest" => "500 dh"
@@ -160,8 +160,8 @@ return [
         "why_joinSpeaker" => [
     "title" => "Pourquoi nous rejoindre en tant qu'intervenant ?",
     "content" => [
-        "Devenir intervenant au Symposium Africano-Européen sur la gouvernance responsable de l'IA vous offre l'opportunité de mener le débat sur l'avenir numérique éthique et inclusif de l'Afrique et de l'Europe. Votre expertise contribuera à façonner les politiques en matière d'IA et à alimenter des discussions qui placent l'éthique, la diversité culturelle et l'inclusion au premier plan.",
-        "Cette plateforme unique vous connecte avec des leaders mondiaux de l'IA, vous permettant de mettre en avant votre vision et votre engagement pour une technologie de l'IA responsable et centrée sur l'humain.",
+        "Devenir intervenant au Symposium Africano-Européen sur la Gouvernance Responsable de l'IA est une occasion unique de jouer un rôle de premier plan dans le débat sur l’avenir numérique éthique et inclusif de l’Afrique et de l’Europe. En partageant votre expertise, vous contribuerez à façonner des politiques innovantes en matière d’IA, tout en nourrissant des discussions axées sur l’éthique, la diversité culturelle et l’inclusion.",
+        "Ce symposium vous offre une plateforme exceptionnelle pour vous connecter avec des leaders mondiaux de l’IA et présenter votre vision d’une technologie responsable, centrée sur l’humain. Vous aurez l’opportunité de démontrer votre engagement en faveur d’une intelligence artificielle qui respecte les valeurs humaines tout en répondant aux défis sociétaux.",
         "Rejoignez-nous pour partager vos perspectives et participer à cet événement transformateur."
     ]
 ],
@@ -242,6 +242,10 @@ return [
     "nagla_title" => "Directrice fondatrice, Centre d'accès au savoir pour le développement",
     "nagla_country" => "Caire",
 
+    
+    "karatzas_name" => "Isidoros Karatzas",
+    "karatzas_title" => "Conseiller principal, DG RTD",
+    "karatzas_country" => "Commission Européenne",
 
     "boutayeb_name" => "Noureddine Boutayeb",
     "boutayeb_title" => "Président FMPS",
@@ -255,10 +259,35 @@ return [
     "hajar_title" => "Experte en transformation digitale",
     "hajar_country" => "Maroc",
 
-    "belouali_name" => "Belouali Saida",
-    "belouali_title_1" => "Professeur Université Mohammed Ier",
-    "belouali_title_2" => "AIEB-UNESCO",
+    "belouali_name" => "Saida Belouali",
+    "belouali_title" => "Professeur Université Mohammed Ier",
+    "belouali_country" => "AIEB-UNESCO",
 
+    "toumi_name" => "Toumi Bouchentouf",
+    "toumi_title" => "Professeur Université Mohammed Ier",
+    "toumi_country" => "MIA",
+
+    
+    "aissatou_name" => "Aissatou Jeanne Ndiaye",
+    "aissatou_title" => "Directeur des TIC, gouvernement du Sénégal",
+    "aissatou_country" => "Sénégal",
+
+    "tiamiyou_name" => "Tiamiyou Radji",
+    "tiamiyou_title" => "PDG- Sénégal Flying Labs",
+    "tiamiyou_country" => "Sénégal",
+
+    "cleopa_name" => "Cleopa Otieno",
+    "cleopa_title" => "PDG - Kenya Flying Labs",
+    "cleopa_country" => "Kenya",
+
+    
+    "semplici_name" => "Stefano Semplici",
+    "semplici_title" => "Professeur d'éthique sociale, Université de Rome 'Tor Vergata'",
+    "semplici_country" => "Italie",
+
+    "berjamy_name" => "Imane Berjamy",
+    "berjamy_title" => "Tech Industry Expert - SAP AI Blackbelt",
+    "berjamy_country" => "Maroc",
 
     "elie_name" => "Elie Metri",
     "elie_title" => "Fondateur et PDG de QSS AI et Robotic, Créateur de «SARA» & «MOHAMAD»",
@@ -268,6 +297,7 @@ return [
     "caroline_name" => "Caroline Sofie Axelsson",
     "caroline_title" => "PDG Life with Artificials",
     "caroline_country" => "Danemark",
+
     "claude_name" => "Claude Kirchner",
     "claude_title" => "Directeur Comité national pilote d'éthique du numérique",
     "claude_country" => "France",
@@ -352,7 +382,7 @@ return [
     "pass_guest" => "<span style='color: #0b5394;'>Pass Guest</span>",
     "pass_attendee2" => "<span style='color: #0b5394;'>Pass Attendee</span>",
     "pass_premium2" => "<span style='color: #0b5394;'>Pass Premium</span>",
-    "pass_vip2" => "<span style='color: #0b5394;'>Pass VIP</span>",
+    "pass_vip2" => "<span style='color: #0b5394;'>Pass Elite</span>",
     "learn_more2" => "savoir plus sur les différents accès des Pass",
 
 "hero_title2" => "Soutenez l'innovation pour demain",

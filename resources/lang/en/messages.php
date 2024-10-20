@@ -114,7 +114,7 @@ return [
     "pass_attendee_price" => "Free",
     "pass_premium" => "Pass Premium",
     "pass_premium_price" => "400dh",
-    "pass_vip" => "Pass VIP",
+    "pass_vip" => "Pass Elite",
     "pass_vip_price" => "1200dh",
 
     "participate_button" => "Participate",
@@ -134,13 +134,13 @@ return [
     "ai_world_table" => [
         "header" => [
             "",
-            "VIP",
+            "Elite",
             "Premium",
             "Attendee",
             "Guest"
         ],
         "prices" => [
-            "VIP" => "2000 dh",
+            "Elite" => "2000 dh",
             "Premium" => "1200 dh",
             "Attendee" => "800 dh",
             "Guest" => "500 dh"
@@ -157,9 +157,9 @@ return [
     "why_joinSpeaker" => [
         "title" => "Why Join Us as a Speaker?",
         "content" => [
-            "Becoming a speaker at the African-European Symposium on Responsible AI Governance gives you the opportunity to lead the conversation on the ethical and inclusive digital future of Africa and Europe. Your expertise will help shape AI policies and contribute to discussions that place ethics, cultural diversity, and inclusion at the forefront.",
-            "This unique platform connects you with global AI leaders, allowing you to showcase your vision and commitment to responsible, human-centric AI technology.",
-            " Join us to share your insights and be part of this transformative event."
+            "Becoming a speaker at the African-European Symposium on Responsible AI Governance is a unique opportunity to play a leading role in the debate on the ethical and inclusive digital future of Africa and Europe. By sharing your expertise, you will help shape innovative AI policies, while fuelling discussions focused on ethics, cultural diversity and inclusion.",
+            "This symposium offers you an exceptional platform to connect with global AI leaders and present your vision of responsible, human-centric technology. You will have the opportunity to demonstrate your commitment to artificial intelligence that respects human values while addressing societal challenges.",
+            " Join us to share your perspectives and take part in this transformative event."
         ]
         ],
         "proc_pass" =>"Pass procedure",
@@ -241,6 +241,10 @@ return [
     "nagla_title" => "Founding Director, Center for Access to Knowledge for Development",
     "nagla_country" => "Cairo",
 
+    "karatzas_name" => "Isidoros Karatzas",
+    "karatzas_title" => "Senior advisor, DG RTD",
+    "karatzas_country" => "European Commission",
+
     "boutayeb_name" => "Noureddine Boutayeb",
     "boutayeb_title" => "President FMPS",
     "boutayeb_country" => "Morocco",
@@ -253,9 +257,33 @@ return [
     "iffach_title" => "Founding President SIYA Act",
     "iffach_country" => "Morocco",
 
-    "belouali_name" => "Belouali Saida",
-    "belouali_title_1" => "Professor Mohammed I University",
-    "belouali_title_2" => "AIEB-UNESCO",
+    "belouali_name" => "Saida Belouali",
+    "belouali_title" => "Professor Mohammed I University",
+    "belouali_country" => "AIEB-UNESCO",
+
+    "toumi_name" => "Toumi Bouchentouf",
+    "toumi_title" => "Professor Mohammed I University",
+    "toumi_country" => "MIA",
+
+    "aissatou_name" => "Aissatou Jeanne Ndiaye",
+    "aissatou_title" => "Director of ICT, Government of Senegal",
+    "aissatou_country" => "Senegal",
+
+    "tiamiyou_name" => "Tiamiyou Radji",
+    "tiamiyou_title" => "CEO - Senegal Flying Labs",
+    "tiamiyou_country" => "Senegal",
+
+    "semplici_name" => "Stefano Semplici",
+    "semplici_title" => "Professor of Social ethics, University of Rome 'Tor Vergata'",
+    "semplici_country" => "Italy",
+
+    "cleopa_name" => "Cleopa Otieno",
+    "cleopa_title" => "CEO - Kenya Flying Labs",
+    "cleopa_country" => "Kenya",
+
+    "berjamy_name" => "Imane Berjamy",
+    "berjamy_title" => "Tech Industry Expert - SAP AI Blackbelt",
+    "berjamy_country" => "Morocco",
 
     "elie_name" => "Elie Metri",
     "elie_title" => "Founder and CEO of QSS AI and Robotic, Creator of 'SARA' & 'MOHAMAD'",
@@ -265,7 +293,7 @@ return [
     "caroline_title" => "CEO Life with Artificials",
     "caroline_country" => "Denmark",
 
-        "claude_name" => "Claude Kirchner",
+    "claude_name" => "Claude Kirchner",
     "claude_title" => "Director of the National Pilot Committee for Digital Ethics",
     "claude_country" => "France",
 
@@ -354,7 +382,7 @@ return [
     "pass_guest" => "<span style='color: #0b5394;'>Guest Pass</span>",
     "pass_attendee2" => "<span style='color: #0b5394;'>Attendee Pass</span>",
     "pass_premium2" => "<span style='color: #0b5394;'>Premium Pass</span>",
-    "pass_vip2" => "<span style='color: #0b5394;'>VIP Pass</span>",
+    "pass_vip2" => "<span style='color: #0b5394;'>Elite Pass</span>",
     "learn_more2" => "learn more about the different Passes access",
     "hero_title2" => "Support Innovation for Tomorrow",
     "price_ht" => "Price Excluding Tax",

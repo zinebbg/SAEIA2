@@ -221,7 +221,7 @@
                         <option value="Pass Guest" selected>Pass Guest</option>
                         <option value="Pass Attendee">Pass Attendee</option>
                         <option value="Pass Premium">Pass Premium</option>
-                        <option value="Pass VIP">Pass VIP</option>
+                        <option value="Pass Elite">Pass Elite</option>
                     </select>
                     @error('pass_type')
                         <div class="text-danger">{{ $message }}</div>

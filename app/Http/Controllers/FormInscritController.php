@@ -41,7 +41,7 @@ class FormInscritController extends Controller
             'pass_type' => [
                 'required',
                 'string',
-                'in:Pass Guest,Pass Attendee,Pass Premium,Pass VIP' // Restrict to specific values
+                'in:Pass Guest,Pass Attendee,Pass Premium,Pass Elite' // Restrict to specific values
             ],
             'virement_inscription' => [
                 'required',
