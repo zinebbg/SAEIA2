@@ -361,6 +361,7 @@ return [
     "session_posters" => "Poster Session",
     "panel_ai_for_all" => "Round Table:  AI and future prospects",
     "panel_women_in_ai" => "Women in AI Panel",
+    "panel_gouvernance" => "Responsible AI Governance",
     "AI_Corner" => "AI Corner Training",
     "dialogue_med_eb" => "MED-EB Informal Dialogue ",
     "available_soon" => "Available Soon",

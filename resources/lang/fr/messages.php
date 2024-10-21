@@ -363,6 +363,7 @@ return [
     "session_posters" => "Session Posters",
     "panel_ai_for_all" => "Table Ronde : IA et perspectives futures",
     "panel_women_in_ai" => "Panel IA au féminin",
+    "panel_gouvernance" => "Gouvernance Responsable de l’IA",
     "dialogue_med_eb" => "Dialogue Informel MED-EB",
     "AI_Corner" => "AI Corner Training",
     "available_soon" => "Bientôt disponible",

@@ -69,7 +69,7 @@
                 <a href="#!"><button class="cta-button grise">{{ __('messages.available_soon') }}</button></a>
             </div>
             <div class="column card">
-                <p>{{ __('messages.panel_women_in_ai') }}</p>
+                <p>{{ __('messages.panel_gouvernance') }}</p>
                 <a href="#!"><button class="cta-button grise">{{ __('messages.available_soon') }}</button></a>
             </div>
             <div class="column card">
