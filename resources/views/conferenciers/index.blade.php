@@ -74,32 +74,11 @@
                             <div class="modal-dialog modal-dialog-centered">
                                 <div class="modal-content">
                                     <div class="modal-header">
-                                        <h5 class="modal-title" id="modalLabel{{ $conferencier->id }}">Reçu de Virement</h5>
+                                        <h5 class="modal-title" id="modalLabel{{ $conferencier->id }}">Photo</h5>
                                         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                                     </div>
                                     <div class="modal-body text-center">
                                         <img src="{{ asset('storage/' . $conferencier->photo) }}" alt="Photo" class="img-fluid">
-                                    </div>
-                                    <div class="modal-footer">
-                                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    @elseif (pathinfo($conferencier->photo, PATHINFO_EXTENSION) == 'pdf')
-                        <button type="button" class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#pdfModal{{ $conferencier->id }}">
-                            View PDF
-                        </button>
-                        <!-- Modal for PDF -->
-                        <div class="modal fade" id="pdfModal{{ $conferencier->id }}" tabindex="-1" aria-labelledby="pdfModalLabel{{ $conferencier->id }}" aria-hidden="true">
-                            <div class="modal-dialog modal-dialog-centered modal-lg">
-                                <div class="modal-content">
-                                    <div class="modal-header">
-                                        <h5 class="modal-title" id="pdfModalLabel{{ $conferencier->id }}">Reçu de Virement</h5>
-                                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                                    </div>
-                                    <div class="modal-body">
-                                        <iframe src="{{ asset('storage/' . $conferencier->photo) }}" width="100%" height="500px"></iframe>
                                     </div>
                                     <div class="modal-footer">
                                         <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
