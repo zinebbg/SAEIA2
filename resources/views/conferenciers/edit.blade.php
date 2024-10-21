@@ -185,11 +185,15 @@
                         </div>
                         <div class="telephone-input-container">
                             <div class="input-group mb-3">
-                                <input name="biography" type="text"
-                                       class="form-control @error('biography') is-invalid @enderror"
-                                       value="{{ old('Phone', $conferencier->abstract) }}">
-                            </div>
-                            @error('biography')
+                            <textarea
+                data-testid="Text-Area"
+                name="abstract"
+                aria-label="abstract"
+                class="form-control @error('abstract') is-invalid @enderror">
+           {{ old('abstract', $conferencier->abstract) }}</textarea>
+                          </div>      
+                           
+                            @error('abstract')
                             <div class="text-danger">{{ $message }}</div>
                             @enderror
                         </div>
