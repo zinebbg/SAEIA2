@@ -201,10 +201,11 @@ return [
     "biography" => "Short biography",
     "sponsor_type" => "Sponsoring Type",
     "transfer_photo" => "Transfer Photo",
+    "picture"=>"Speaker's picture",
     "submit" => "Submit",
     "required_fields" => ": required fields",
     "upload_receipt" => "**Please upload a photo of your bank receipt",
-
+    'upload_pic' => "**Please upload a professional photo",
     "hero_content" => "For a Manifesto of Responsible <br> and Inclusive AI Ethics",
     "vision_objectives_title" => "Vision and Objectives",
     "vision_objectives_paragraph_1" => "It is essential to recognize that values and norms vary from one culture to another. This means listening to and integrating the voices of different communities in the development of recommendations. Recommendations must strike a balance between universal ethical principles and the specific needs of different cultures. This helps to avoid cultural biases and ensure that AI respects local traditions and values.",
@@ -422,5 +423,16 @@ return [
             'mimes' => 'The file must be a jpeg, png, jpg, or pdf.',
             'max' => 'The file must not exceed 2MB.',
         ],
+        'Affiliation' => [
+            'required' => 'The Institutional affiliation field is required.',
+        ],
+        'poste' => [
+            'required' => 'The Position or Professional Title field is required.',
+        ],
+        'abstract' => [
+            'required' => 'The Short biography field is required.',
+        ],
+        
+            
     ],
 ];
