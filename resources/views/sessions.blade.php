@@ -42,13 +42,53 @@
             </div>
             <div class="column card">
                 <p>{{ __('messages.panel_afriq_ai') }}</p>
-                <a href="#!"><button class="cta-button grise">{{ __('messages.available_soon') }}</button></a>
+                <div>
+                    <button type="button" class="btn btn-danger btn-override" data-bs-toggle="modal" data-bs-target="#pdfModal_afriq_ai">{{ __('messages.learn_more') }}</button>
+                </div>
+
+                <!-- Modal for PDF -->
+                <div class="modal fade" id="pdfModal_afriq_ai" tabindex="-1" aria-labelledby="pdfModalLabel_afriq_ai" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered modal-lg">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="pdfModalLabel_afriq_ai">{{ __('messages.panel_afriq_ai') }}</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <iframe src="{{ asset('assets/sessions_pdf/afriq_ai.pdf') }}" width="100%" height="500px"></iframe>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
         <div class="row">
             <div class="column card">
                 <p>{{ __('messages.conferences_prestige') }}</p>
-                <a href="#!"><button class="cta-button grise">{{ __('messages.available_soon') }}</button></a>
+                <div>
+                    <button type="button" class="btn btn-danger btn-override" data-bs-toggle="modal" data-bs-target="#pdfModal_prestige">{{ __('messages.learn_more') }}</button>
+                </div>
+
+                <!-- Modal for PDF -->
+                <div class="modal fade" id="pdfModal_prestige" tabindex="-1" aria-labelledby="pdfModalLabel_prestige" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered modal-lg">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="pdfModalLabel_prestige">{{ __('messages.conferences_prestige') }}</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <iframe src="{{ asset('assets/sessions_pdf/prestige.pdf') }}" width="100%" height="500px"></iframe>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
             <div class="column card">
                 <p>{{ __('messages.workshops_companies') }}</p>
@@ -56,7 +96,27 @@
             </div>
             <div class="column card">
                 <p>{{ __('messages.panel_flying_lab') }}</p>
-                <a href="#!"><button class="cta-button grise">{{ __('messages.available_soon') }}</button></a>
+                <div>
+                    <button type="button" class="btn btn-danger btn-override" data-bs-toggle="modal" data-bs-target="#pdfModal_flying_lab">{{ __('messages.learn_more') }}</button>
+                </div>
+
+                <!-- Modal for PDF -->
+                <div class="modal fade" id="pdfModal_flying_lab" tabindex="-1" aria-labelledby="pdfModalLabel_flying_lab" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered modal-lg">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="pdfModalLabel_flying_lab">{{ __('messages.panel_flying_lab') }}</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <iframe src="{{ asset('assets/sessions_pdf/flying_lab.pdf') }}" width="100%" height="500px"></iframe>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
             <div class="column card">
                 <p>{{ __('messages.session_posters') }}</p>
