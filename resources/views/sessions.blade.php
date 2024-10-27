@@ -43,7 +43,7 @@
             <div class="column card">
                 <p>{{ __('messages.panel_afriq_ai') }}</p>
                 <div>
-                    <button type="button" class="btn btn-danger btn-override" data-bs-toggle="modal" data-bs-target="#pdfModal_afriq_ai">{{ __('messages.learn_more') }}</button>
+                    <button type="button" class="btn btn-danger btn-override" style="font-size: 14px;" data-bs-toggle="modal" data-bs-target="#pdfModal_afriq_ai">{{ __('messages.learn_more') }}</button>
                 </div>
 
                 <!-- Modal for PDF -->
@@ -69,7 +69,7 @@
             <div class="column card">
                 <p>{{ __('messages.conferences_prestige') }}</p>
                 <div>
-                    <button type="button" class="btn btn-danger btn-override" data-bs-toggle="modal" data-bs-target="#pdfModal_prestige">{{ __('messages.learn_more') }}</button>
+                    <button type="button" class="btn btn-danger btn-override" style="font-size: 14px;" data-bs-toggle="modal" data-bs-target="#pdfModal_prestige">{{ __('messages.learn_more') }}</button>
                 </div>
 
                 <!-- Modal for PDF -->
@@ -97,7 +97,7 @@
             <div class="column card">
                 <p>{{ __('messages.panel_flying_lab') }}</p>
                 <div>
-                    <button type="button" class="btn btn-danger btn-override" data-bs-toggle="modal" data-bs-target="#pdfModal_flying_lab">{{ __('messages.learn_more') }}</button>
+                    <button type="button" class="btn btn-danger btn-override" style="font-size: 14px;" data-bs-toggle="modal" data-bs-target="#pdfModal_flying_lab">{{ __('messages.learn_more') }}</button>
                 </div>
 
                 <!-- Modal for PDF -->

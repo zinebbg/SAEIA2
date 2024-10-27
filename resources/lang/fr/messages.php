@@ -242,7 +242,7 @@ return [
 
     "nagla_name" => "Nagla Rizk",
     "nagla_title" => "Directrice fondatrice, Centre d'accès au savoir pour le développement",
-    "nagla_country" => "Caire",
+    "nagla_country" => "Égypte",
 
     
     "karatzas_name" => "Isidoros Karatzas",
@@ -262,8 +262,8 @@ return [
     "hajar_country" => "Maroc",
 
     "belouali_name" => "Saida Belouali",
-    "belouali_title" => "Professeur Université Mohammed Ier",
-    "belouali_country" => "AIEB-UNESCO",
+    "belouali_title" => "Professeur Université Mohammed Ier, AIEB-UNESCO",
+    "belouali_country" => "Maroc",
 
 
     "seydina_name" => "Seydina Moussa Ndiaye",
@@ -271,9 +271,85 @@ return [
     "seydina_country" => "Sénégal",
 
     "toumi_name" => "Toumi Bouchentouf",
-    "toumi_title" => "Professeur Université Mohammed Ier",
-    "toumi_country" => "MIA",
+    "toumi_title" => "Professeur Université Mohammed Ier, Responsable MIA",
+    "toumi_country" => "Maroc",
 
+    "barkaoui_name" => "Alae-Eddine Barkaoui",
+    "barkaoui_title" => "Vice président de la région de l'Oriental",
+    "barkaoui_country" => "Maroc",
+
+    "jaafar_name" => "Khalid Jaafar",
+    "jaafar_title" => "Vice-président de l'Université Mohammed Ier",
+    "jaafar_country" => "Maroc",
+
+    "bougroun_name" => "Zineb Bougroun",
+    "bougroun_title" => "Professeur Université Mohammed Ier",
+    "bougroun_country" => "Maroc",
+
+    
+    "elfarissi_name" => "Ilhame El Farissi",
+    "elfarissi_title" => "Professeur Université Mohammed Ier",
+    "elfarissi_country" => "Maroc",
+
+    "hmiddou_name" => "Imane Hmiddou",
+    "hmiddou_title" => "Experte en gouvernance de l'IA",
+    "hmiddou_country" => "Allemagne",
+
+    "berrich_name" => "Jamal Berrich",
+    "berrich_title" => "Professeur Chercheur et coordinateur principal MFL",
+    "berrich_country" => "Maroc",
+
+    "jroundi_name" => "Imane Jroundi",
+    "jroundi_title" => "Directeur de l'Unité de responsabilité sociale",
+    "jroundi_country" => "Maroc",
+
+    "haddiya_name" => "Intissar Haddiya",
+    "haddiya_title" => "Professeur de néphrologie FMPO",
+    "haddiya_country" => "Maroc",
+
+    "humel_name" => "Patrik Hummel",
+    "humel_title" => "Professeur assistant à l'université de technologie d'Eindhoven",
+    "humel_country" => "Pays-Bas",
+
+    "abda_name" => "Abda Naima",
+    "abda_title" => "Professeur Agrégé - Médecine Communautaire FMPO",
+    "abda_country" => "Maroc",
+
+    "chihi_name" => "Houda Chihi",
+    "chihi_title" => "Fondateur de ICT Innov LAB",
+    "chihi_country" => "Tunisie",
+
+    "vasiliki_name" => "Vasiliki Mollaki",
+    "vasiliki_title" => "Généticien, expert en éthique",
+    "vasiliki_country" => "Grèce",
+
+    "gmira_name" => "Maha Gmira",
+    "gmira_title" => "Expert en stratégie d'IA",
+    "gmira_country" => "Canada",
+
+    "sbaa_name" => "Mohammed Sbaa",
+    "sbaa_title" => "Professeur Université Mohammed Ier",
+    "sbaa_country" => "Maroc",
+
+    "hakkou_name" => "Abdelkader Hakkou",
+    "hakkou_title" => "Président CERBO",
+    "hakkou_country" => "Maroc",
+
+    "jaldi_name" => "Abdessalam Saad Jaldi",
+    "jaldi_title" => "Spécialiste des relations internationales",
+    "jaldi_country" => "Maroc",
+
+    "amrani_name" => "Rim Amrani",
+    "amrani_title" => "Vice-doyenne de la recherche et la coopération FMPO",
+    "amrani_country" => "Maroc",
+
+    "laurent_name" => "Laurent Angibaud",
+    "laurent_title" => "Fondateur et Directeur de Mediacom",
+    "laurent_country" => "France",
+
+    "emran_name" => "Omran Najjar",
+    "emran_title" => "Senior Technical Product Owner AI - HOT",
+    "emran_country" => "Allemagne",
     
     "aissatou_name" => "Aissatou Jeanne Ndiaye",
     "aissatou_title" => "Directeur des TIC, gouvernement du Sénégal",
@@ -282,6 +358,27 @@ return [
     "tiamiyou_name" => "Tiamiyou Radji",
     "tiamiyou_title" => "PDG- Sénégal Flying Labs",
     "tiamiyou_country" => "Sénégal",
+
+    "lakhdissi_name"=>"Zouheir Lakhdissi",
+    "lakhdissi_title" => "Consultant en numérique et en IA",
+    "lakhdissi_country" => "Maroc",
+
+    "armin_name"=>"Armin Ibrišimović",
+    "armin_title" => "UNESCO | Maghreb - Chef Sciences Sociales & Humaines | IA",
+    "armin_country" => "Maroc",
+
+    "abdi_name"=>"Najia El Abbadi",
+    "abdi_title" => "Présidente de la Fédération mondiale des sociétés de neurochirurgie (WFNS)",
+    "abdi_country" => "Maroc",
+
+    "alaoui_name"=>"Mehdi Alaoui",
+    "alaoui_title" => "Fondateur et PDG @ LaStartupStation",
+    "alaoui_country" => "Maroc",
+
+    "ghanimi_name"=>"Rajae Ghanimi",
+    "ghanimi_title" => "Docteur (PhD) en IA appliquée à la santé ",
+    "ghanimi_country" => "Maroc",
+
 
     "cleopa_name" => "Cleopa Otieno",
     "cleopa_title" => "PDG - Kenya Flying Labs",
@@ -304,6 +401,7 @@ return [
     "caroline_name" => "Caroline Sofie Axelsson",
     "caroline_title" => "PDG Life with Artificials",
     "caroline_country" => "Danemark",
+    
 
     "claude_name" => "Claude Kirchner",
     "claude_title" => "Directeur Comité national pilote d'éthique du numérique",
@@ -340,6 +438,126 @@ return [
     "vino_name" => "Vino Pillay",
     "vino_title" => "Présidente, IWFCI SA",
     "vino_country" => "Afrique du Sud",
+
+    "thouraya_name" => "Thouraya Bouchamia",
+    "thouraya_title" => "Communication et sensibilisation",
+    "thouraya_country" => "Tunisie",
+
+    "wissal_name" => "Wissal Chafik",
+    "wissal_title" => "Chargé des politiques publiques à la Fondation Anna Lindh",
+    "wissal_country" => "Égypte",
+
+    "caroli_name" => "Laura Caroli",
+    "caroli_title" => "Conseiller politique principal, Parlement européen",
+    "caroli_country" => "Belgique",
+
+    "adams_name" => "Rachel Adams",
+    "adams_title" => "PDG et fondateur du Centre mondial sur la gouvernance de l'IA",
+    "adams_country" => "Afrique du Sud",
+
+    "grossman_name" => "Nicolás Grossman",
+    "grossman_title" => "Directeur de projet, Global Index on Responsible AI",
+    "grossman_country" => "Argentine",
+
+    "benabdellah_name" => "Yahya Benabdellah",
+    "benabdellah_title" => "Journaliste et doctorant",
+    "benabdellah_country" => "Maroc",
+
+    "meftah_name" => "Rajae Meftah",
+    "meftah_title" => "Présidente AFEM Oriental",
+    "meftah_country" => "Maroc",
+
+    "mezeklieva_name" => "Violeta Mezeklieva",
+    "mezeklieva_title" => "Consultante et formatrice en gestion des risques en IA",
+    "mezeklieva_country" => "France",
+
+    "idrissi_name" => "Imane Idrissi",
+    "idrissi_title" => "Compliance officer en droit du numérique et éthique de l’IA",
+    "idrissi_country" => "Maroc",
+
+    "safae_name" => "Safae Guerbaoui",
+    "safae_title" => "Chef service de la gestion des risques, préfecture Oujda angad",
+    "safae_country" => "Maroc",
+
+    "benrbia_name" => "Khadija Benrbia",
+    "benrbia_title" => "Professeur Université Mohammed Ier",
+    "benrbia_country" => "Maroc",
+
+    "rahmoune_name" => "Mohammed Rahmoune",
+    "rahmoune_title" => "Professeur Université Mohammed Ier",
+    "rahmoune_country" => "Maroc",
+
+    "elmahi_name" => "Imad Elmahi",
+    "elmahi_title" => "Professeur Université Mohammed Ier",
+    "elmahi_country" => "Maroc",
+    
+    "amensou_name" => "Saida Amensou",
+    "amensou_title" => "Professeur Université Mohammed Ier",
+    "amensou_country" => "Maroc",
+
+    "bensghir_name" => "Afaf Bensghir",
+    "bensghir_title" => "Professeur Université Mohammed Ier",
+    "bensghir_country" => "Maroc",
+
+    "daoudi_name" => "Salah Daoudi",
+    "daoudi_title" => "Professeur Université Mohammed Ier",
+    "daoudi_country" => "Maroc",
+
+    "belkasmi_name" => "Mohammed Ghaouth Belkasmi",
+    "belkasmi_title" => "Professeur Université Mohammed Ier",
+    "belkasmi_country" => "Maroc",
+
+    "saber_name" => "Mohammed Saber",
+    "saber_title" => "Professeur Université Mohammed Ier",
+    "saber_country" => "Maroc",
+    
+    "emharraf_name" => "Mohammed Emharraf",
+    "emharraf_title" => "Professeur Université Mohammed Ier",
+    "emharraf_country" => "Maroc",
+
+    "badaoui_name" => "Mohammed Badaoui",
+    "badaoui_title" => "Professeur Université Mohammed Ier",
+    "badaoui_country" => "Maroc",
+
+    "baddou_name" => "Mohammed Amine Baddou",
+    "baddou_title" => "Professeur Université Mohammed Ier",
+    "baddou_country" => "Maroc",
+
+    "melhaoui_name" => "Sanae Melhaoui",
+    "melhaoui_title" => "Professeur Université Mohammed Ier",
+    "melhaoui_country" => "Maroc",
+
+    "slimani_name" => "Ilham Slimani",
+    "slimani_title" => "Professeur Université Mohammed Ier",
+    "slimani_country" => "Maroc",
+
+    "mazouz_name" => "Sanae Mazouz",
+    "mazouz_title" => "Professeur Université Mohammed Ier",
+    "mazouz_country" => "Maroc",
+
+    "kasmi_name" => "Mohamed Amine Kassmi",
+    "kasmi_title" => "Professeur Université Mohammed Ier",
+    "kasmi_country" => "Maroc",
+
+    "kaddari_name" => "Zakaria Kaddari",
+    "kaddari_title" => "Professeur Université Mohammed Ier",
+    "kaddari_country" => "Maroc",
+
+    "ganbour_name" => "Rachid El Ganbour",
+    "ganbour_title" => "Professeur Université Mohammed Ier",
+    "ganbour_country" => "Maroc",
+
+    "jamoula_name" => "Lamyae Jmoula",
+    "jamoula_title" => "Maîtresse de conférences, sciences de l’information et de la communication",
+    "jamoula_country" => "Maroc",
+    
+    "aissaoui_name" => "Karima Aissaoui",
+    "aissaoui_title" => "Professeur Université Mohammed Ier",
+    "aissaoui_country" => "Maroc",
+
+    "bensaoud_name" => "Raja Bensaoud",
+    "bensaoud_title" => "Enseignante Master et MBA Grandes Ecoles",
+    "bensaoud_country" => "Maroc",
 
     "rhonda_name" => "Rhonda L. Bowen",
     "rhonda_title" => "Présidente Bells Solutions",
@@ -384,6 +602,7 @@ return [
     "call_launch_date" => "<span style='color: #0b5394;'>09 Octobre 2024</span>",
     "submission_deadline" => "<span style='color: #0b5394;'>Date limite de soumission des résumés</span>",
     "submission_deadline_date" => "<span style='color: #0b5394;'>25 Octobre 2024</span>",
+    "submission_new_deadline_date" => "<span style='color: #0b5394;'>05 Novembre 2024</span>",
     "response_authors" => "<span style='color: #0b5394;'>Réponses aux auteurs</span>",
     "response_authors_date" => "<span style='color: #0b5394;'>20 Novembre</span>",
     "sae_ia" => "<span style='color: #0b5394;'>SAE'IA</span>",

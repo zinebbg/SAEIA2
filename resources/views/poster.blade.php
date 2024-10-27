@@ -53,7 +53,7 @@
                     </tr>
                     <tr>
                         <td>{!! __('messages.submission_deadline') !!}</td>
-                        <td>{!! __('messages.submission_deadline_date') !!}</td>
+                        <td><strike>{!! __('messages.submission_deadline_date') !!}</strike> <br/> {!! __('messages.submission_new_deadline_date') !!}</td>
                     </tr>
                     <tr>
                         <td>{!! __('messages.response_authors') !!}</td>

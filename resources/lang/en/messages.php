@@ -240,7 +240,7 @@ return [
 
     "nagla_name" => "Nagla Rizk",
     "nagla_title" => "Founding Director, Center for Access to Knowledge for Development",
-    "nagla_country" => "Cairo",
+    "nagla_country" => "Egypt",
 
     "karatzas_name" => "Isidoros Karatzas",
     "karatzas_title" => "Senior advisor, DG RTD",
@@ -259,8 +259,8 @@ return [
     "iffach_country" => "Morocco",
 
     "belouali_name" => "Saida Belouali",
-    "belouali_title" => "Professor Mohammed I University",
-    "belouali_country" => "AIEB-UNESCO",
+    "belouali_title" => "Professor Mohammed I University, AIEB-UNESCO ",
+    "belouali_country" => "Morocco",
 
     "seydina_name" => "Seydina Moussa Ndiaye",
     "seydina_title" => "Lecturer at Cheikh Hamidou Kane University",
@@ -268,8 +268,104 @@ return [
 
 
     "toumi_name" => "Toumi Bouchentouf",
-    "toumi_title" => "Professor Mohammed I University",
-    "toumi_country" => "MIA",
+    "toumi_title" => "Professor Mohammed I University, Manager of MIA",
+    "toumi_country" => "Morocco",
+
+    "barkaoui_name" => "Alae-Eddine Barkaoui",
+    "barkaoui_title" => "Vice-Chairman of the Oriental region",
+    "barkaoui_country" => "Morocco",
+
+    "jaafar_name" => "Khalid Jaafar",
+    "jaafar_title" => "Vice-President of Mohammed I University",
+    "jaafar_country" => "Maroc",
+
+    "bougroun_name" => "Zineb Bougroun",
+    "bougroun_title" => "Professor Mohammed I University",
+    "bougroun_country" => "Morocco",
+
+    "elfarissi_name" => "Ilhame El Farissi",
+    "elfarissi_title" => "Professor Mohammed I University",
+    "elfarissi_country" => "Morocco",
+    
+    "hmiddou_name" => "Imane Hmiddou",
+    "hmiddou_title" => "AI Governance Expert",
+    "hmiddou_country" => "Germany",
+
+    "berrich_name" => "Jamal Berrich",
+    "berrich_title" => "Professor Researcher & Lead Coordinator MFL",
+    "berrich_country" => "Morocco",
+
+    "jroundi_name" => "Imane Jroundi",
+    "jroundi_title" => "Director of the Social accountability Unit",
+    "jroundi_country" => "Morocco",
+
+    "haddiya_name" => "Intissar Haddiya",
+    "haddiya_title" => "Professor of Nephrology FMPO",
+    "haddiya_country" => "Morocco",
+
+    "humel_name" => "Patrik Hummel",
+    "humel_title" => "Assistant Professor at Eindhoven University of Technology",
+    "humel_country" => "Netherlands",
+
+    "abda_name" => "Abda Naima",
+    "abda_title" => "Associate Professor - Community Medicine FMPO",
+    "abda_country" => "Morocco",
+
+    "chihi_name" => "Houda Chihi",
+    "chihi_title" => "Founder of ICT Innov LAB",
+    "chihi_country" => "Tunisia",
+
+    "vasiliki_name" => "Vasiliki Mollaki",
+    "vasiliki_title" => "Geneticist, Ethics Expert",
+    "vasiliki_country" => "Greece",
+
+    "gmira_name" => "Maha Gmira",
+    "gmira_title" => "AI Strategy Expert",
+    "gmira_country" => "Canada",
+
+    "sbaa_name" => "Mohammed Sbaa",
+    "sbaa_title" => "Professor Mohammed I University",
+    "sbaa_country" => "Morocco",
+
+    "hakkou_name" => "Abdelkader Hakkou",
+    "hakkou_title" => "President of CERBO",
+    "hakkou_country" => "Morocco",
+
+    "jaldi_name" => "Abdessalam Saad Jaldi",
+    "jaldi_title" => "Senior International Relations Specialist",
+    "jaldi_country" => "Morocco",
+
+    "abdi_name"=>"Najia El Abbadi",
+    "abdi_title" => "President of the World Federation of Neurosurgical Societies (WFNS)",
+    "abdi_country" => "Morocco",
+
+    "ghanimi_name"=>"Rajae Ghanimi",
+    "ghanimi_title" => "PhD in AI applied to healthcare ",
+    "ghanimi_country" => "Morocco",
+
+    "amrani_name" => "Rim Amrani",
+    "amrani_title" => "Vice-Dean of Research and Cooperation FMPO",
+    "amrani_country" => "Morocco",
+
+    "laurent_name" => "Laurent Angibaud",
+    "laurent_title" => "Founder and Director of Mediacom",
+    "laurent_country" => "France",
+
+    "lakhdissi_name"=>"Zouheir Lakhdissii",
+    "lakhdissi_title" => "Digital and AI consultant",
+    "lakhdissi_country" => "Morocco",
+
+    "alaoui_name"=>"Mehdi Alaoui",
+    "alaoui_title" => "Founder & CEO @ LaStartupStation",
+    "alaoui_country" => "Morocco",
+
+    "armin_name"=>"Armin Ibrišimović",
+    "armin_title" => "UNESCO | Maghreb - Head of Social & Human Sciences | IA",
+    "armin_country" => "Morocco",
+
+    "emran_name" => "Omran Najjar",
+    "emran_title" => "Senior Technical Product Owner AI - HOT",
+    "emran_country" => "Germany",
 
     "aissatou_name" => "Aissatou Jeanne Ndiaye",
     "aissatou_title" => "Director of ICT, Government of Senegal",
@@ -339,6 +435,127 @@ return [
     "rhonda_title" => "President Bells Solutions",
     "rhonda_country" => "Germany",
 
+    "thouraya_name" => "Thouraya Bouchamia",
+    "thouraya_title" => "Communications and Outreach",
+    "thouraya_country" => "Tunisia",
+    
+    "bensaoud_name" => "Raja Bensaoud",
+    "bensaoud_title" => "Master and MBA Grandes Ecoles teacher",
+    "bensaoud_country" => "Morocco",
+
+    "benabdellah_name" => "Yahya Benabdellah",
+    "benabdellah_title" => "Journalist & PhD Candidate",
+    "benabdellah_country" => "Morocco",
+
+    "meftah_name" => "Rajae Meftah",
+    "meftah_title" => "President of AFEM Oriental",
+    "meftah_country" => "Morocco",
+    
+    "mezeklieva_name" => "Violeta Mezeklieva",
+    "mezeklieva_title" => "IA risk management consultant and trainer",
+    "mezeklieva_country" => "France",
+
+    "idrissi_name" => "Imane Idrissi",
+    "idrissi_title" => "Compliance officer in digital law and AI ethics",
+    "idrissi_country" => "Morocco",
+
+    "benrbia_name" => "Khadija Benrbia",
+    "benrbia_title" => "Professor Mohammed I University",
+    "benrbia_country" => "Morocco",
+
+    "rahmoune_name" => "Mohammed Rahmoune",
+    "rahmoune_title" => "Professor Mohammed I University",
+    "rahmoune_country" => "Morocco",
+
+    "elmahi_name" => "Imad Elmahi",
+    "elmahi_title" => "Professor Mohammed I University",
+    "elmahi_country" => "Morocco",
+
+    "amensou_name" => "Saida Amensou",
+    "amensou_title" => "Professor Mohammed I University",
+    "amensou_country" => "Morocco",
+
+    "bensghir_name" => "Afaf Bensghir",
+    "bensghir_title" => "Professor Mohammed I University",
+    "bensghir_country" => "Morocco",
+
+    "daoudi_name" => "Salah Daoudi",
+    "daoudi_title" => "Professor Mohammed I University",
+    "daoudi_country" => "Morocco",
+
+    "belkasmi_name" => "Mohammed Ghaouth Belkasmi",
+    "belkasmi_title" => "Professor Mohammed I University",
+    "belkasmi_country" => "Morocco",
+
+    "saber_name" => "Mohammed Saber",
+    "saber_title" => "Professor Mohammed I University",
+    "saber_country" => "Morocco",
+
+    "emharraf_name" => "Mohammed Emharraf",
+    "emharraf_title" => "Professor Mohammed I University",
+    "emharraf_country" => "Morocco",
+
+    "badaoui_name" => "Mohammed Badaoui",
+    "badaoui_title" => "Professor Mohammed I University",
+    "badaoui_country" => "Morocco",
+
+    "baddou_name" => "Mohammed Amine Baddou",
+    "baddou_title" => "Professor Mohammed I University",
+    "baddou_country" => "Morocco",
+
+    
+    "melhaoui_name" => "Sanae Melhaoui",
+    "melhaoui_title" => "Professor Mohammed I University",
+    "melhaoui_country" => "Morocco",
+
+    "aissaoui_name" => "Karima Aissaoui",
+    "aissaoui_title" => "Professor Mohammed I University",
+    "aissaoui_country" => "Morocco",
+    
+    "slimani_name" => "Ilham Slimani",
+    "slimani_title" => "Professor Mohammed I University",
+    "slimani_country" => "Morocco",
+
+    "mazouz_name" => "Sanae Mazouz",
+    "mazouz_title" => "Professor Mohammed I University",
+    "mazouz_country" => "Morocco",
+
+    "kasmi_name" => "Mohamed Amine Kassmi",
+    "kasmi_title" => "Professor Mohammed I University",
+    "kasmi_country" => "Morocco",
+
+    "kaddari_name" => "Zakaria Kaddari",
+    "kaddari_title" => "Professor Mohammed I University",
+    "kaddari_country" => "Morocco",
+
+    "jamoula_name" => "Lamyae Jmoula",
+    "jamoula_title" => "Senior Lecturer, Information and Communication Sciences",
+    "jamoula_country" => "Morocco",
+
+    "ganbour_name" => "Rachid El Ganbour",
+    "ganbour_title" => "Professor Mohammed I University",
+    "ganbour_country" => "Morocco",
+
+    "safae_name" => "Safae Guerbaoui",
+    "safae_title" => "Head of Risk Management Department, Oujda Angad Prefecture",
+    "safae_country" => "Morocco",
+
+    "wissal_name" => "Wissal Chafik",
+    "wissal_title" => "Public Policy Associate at Anna Lindh Foundation",
+    "wissal_country" => "Egypt",
+    
+    "caroli_name" => "Laura Caroli",
+    "caroli_title" => "Senior Policy Advisor, European Parliament",
+    "caroli_country" => "Belgium",
+
+    "adams_name" => "Rachel Adams",
+    "adams_title" => "CEO and Founder of the Global Center on AI Governance",
+    "adams_country" => "South Africa",
+
+    "grossman_name" => "Nicolás Grossman",
+    "grossman_title" => "Project Director en Global Index on Responsible AI",
+    "grossman_country" => "Argentina",
+
     "university" => "UNIVERSITÉ MOHAMMED PREMIER",
     "university_description" => "Mohammed Premier University of Oujda, founded in 1978, is one of Morocco's leading academic institutions. Located in the Oriental region, it offers a wide range of programs in sciences, arts, and humanities. Renowned for its research and innovation, the university contributes significantly to regional and national development. It stands out for its growing interest in artificial intelligence, with research programs and educational initiatives aiming to integrate AI across various fields. It is home to the first Artificial Intelligence House in Morocco, a space dedicated to AI awareness. The university also promotes the internationalization of education and academic partnerships through various exchanges and collaborations.",
     "region" => "Oriental Region",
@@ -383,6 +600,7 @@ return [
     "call_launch_date" => "<span style='color: #0b5394;'>October 09, 2024</span>",
     "submission_deadline" => "<span style='color: #0b5394;'>Abstract submission deadline</span>",
     "submission_deadline_date" => "<span style='color: #0b5394;'>October 25, 2024</span>",
+    "submission_new_deadline_date" => "<span style='color: #0b5394;'>November 05, 2024</span>",
     "response_authors" => "<span style='color: #0b5394;'>Feedback to authors</span>",
     "response_authors_date" => "<span style='color: #0b5394;'>November 20</span>",
     "sae_ia" => "<span style='color: #0b5394;'>SAE'IA</span>",
