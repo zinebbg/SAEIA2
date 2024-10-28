@@ -41,7 +41,7 @@
         <p>{{ __('messages.region_description') }}</p>
     </div>
     <div class="right-image">
-        <img src="{{ asset('assets/oriental1.png') }}" style="width: 400px;" alt="Région de l'oriental">
+        <img src="{{ asset('assets/oriental1.png') }}" style="width: 200px;" alt="Région de l'oriental">
     </div>
 </section>
 <div class="line-separator"></div>
@@ -68,7 +68,7 @@
 <div class="line-separator"></div>
 <section class="ai-world-section">
 <div class="left-image">
-        <img src="{{ asset('assets/europIA1.png') }}" alt="EuropIA">
+        <img src="{{ asset('assets/europIA1.png') }}" style="width: 400px;" alt="EuropIA">
     </div>
     <div class="right-content">
         <h2>{{ __('messages.europia') }}</h2>

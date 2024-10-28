@@ -89,8 +89,8 @@
                     </a>
                 </div>
                 <div class="column">
-                    <a href="https://conseilregionoriental.ma/" style="margin: 20px;">
-                        <img src="{{ asset('assets/oriental1.png') }}" alt="Région de l'oriental" style="width: 150px;" />
+                    <a href="https://conseilregionoriental.ma/" style="margin: 10px;">
+                        <img src="{{ asset('assets/oriental1.png') }}" alt="Région de l'oriental" style="width: 80px;" />
                     </a>
                 </div>
                 <div class="column">
@@ -100,7 +100,7 @@
                 </div>
                 <div class="column">
                     <a href="#!" style="margin: 20px;">
-                        <img src="{{ asset('assets/afriqai1.png') }}" alt="Association AFRIQ'AI" style="width: 200px;" />
+                        <img src="{{ asset('assets/afriqai1.png') }}" alt="Association AFRIQ'AI" style="width: 220px;" />
                     </a>
                 </div>
 
@@ -111,7 +111,7 @@
                 </div>
                 <div class="column">
                     <a href="https://mia.ump.ma/" style="margin: 20px;">
-                        <img src="{{ asset('assets/miaLogo.png') }}" alt="Mia" style="width: 120px;" />
+                        <img src="{{ asset('assets/miaLogo.png') }}" alt="Mia" style="width: 110px;" />
                     </a>
                 </div>
             </div>

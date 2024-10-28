@@ -171,12 +171,6 @@
                 </div>
 
                 <div class="column card">
-                    <img src="{{ asset('assets/cleopa.png')}}" alt="{{ __('messages.cleopa_name') }}">
-                    <p>{{ __('messages.cleopa_name') }}</p>
-                    <p style="font-size: 15px;">{{ __('messages.cleopa_title') }}</p>
-                    <p style="font-size: 15px;">{{ __('messages.cleopa_country') }}</p>
-                </div>
-                <div class="column card">
                     <img src="{{ asset('assets/rhonda.png')}}" alt="Rhonda L. Bowen">
                     <p>{{ __('messages.rhonda_name') }}</p>
                     <p>{{ __('messages.rhonda_title') }}</p>
@@ -193,6 +187,13 @@
                     <p>{{ __('messages.vino_name') }}</p>
                     <p>{{ __('messages.vino_title') }}</p>
                     <p>{{ __('messages.vino_country') }}</p>
+                </div>
+                
+                <div class="column card">
+                    <img src="{{ asset('assets/cleopa.png')}}" alt="{{ __('messages.cleopa_name') }}">
+                    <p>{{ __('messages.cleopa_name') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.cleopa_title') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.cleopa_country') }}</p>
                 </div>
                 <div class="column card">
                     <img src="{{ asset('assets/berjamy.png')}}" alt="{{ __('messages.berjamy_name') }}">
@@ -389,6 +390,12 @@
                     <p style="font-size: 15px;">{{ __('messages.alaoui_country') }}</p>
                 </div>
                 <div class="column card">
+                    <img src="{{ asset('assets/ganbour.png')}}" alt="{{ __('messages.ganbour_name') }}">
+                    <p>{{ __('messages.ganbour_name') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.ganbour_title') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.ganbour_country') }}</p>
+                </div>
+                <div class="column card">
                     <img src="{{ asset('assets/laurent.png')}}" alt="{{ __('messages.laurent_name') }}">
                     <p>{{ __('messages.laurent_name') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.laurent_title') }}</p>
@@ -521,12 +528,7 @@
                     <p style="font-size: 15px;">{{ __('messages.jamoula_title') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.jamoula_country') }}</p>
                 </div>
-                <div class="column card">
-                    <img src="{{ asset('assets/ganbour.png')}}" alt="{{ __('messages.ganbour_name') }}">
-                    <p>{{ __('messages.ganbour_name') }}</p>
-                    <p style="font-size: 15px;">{{ __('messages.ganbour_title') }}</p>
-                    <p style="font-size: 15px;">{{ __('messages.ganbour_country') }}</p>
-                </div>
+
             </div>
 
         </div>
