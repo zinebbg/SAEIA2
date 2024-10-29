@@ -20,7 +20,7 @@
     <div class="img-background">
     <!-- Hero Content -->
     <div class="hero-content">
-        <h1>{{ __('messages.hero_title_sub') }}</h1>
+        <h1>{{ __('messages.conf_title_sub') }}</h1>
     </div>
 </div>
 <section class="ai-world-section">

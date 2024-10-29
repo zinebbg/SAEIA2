@@ -228,6 +228,12 @@
                     <p style="font-size: 15px;">{{ __('messages.hakkou_country') }}</p>
                 </div>
                 <div class="column card">
+                    <img src="{{ asset('assets/cintia.png')}}" alt="{{ __('messages.cintia_name') }}">
+                    <p>{{ __('messages.cintia_name') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.cintia_title') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.cintia_country') }}</p>
+                </div>
+                <div class="column card">
                     <img src="{{ asset('assets/mezeklieva.png')}}" alt="{{ __('messages.mezeklieva_name') }}">
                     <p>{{ __('messages.mezeklieva_name') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.mezeklieva_title') }}</p>

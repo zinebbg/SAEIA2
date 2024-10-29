@@ -29,11 +29,11 @@
     <div class="container">
         <div class="row">
             <div class="column card">
-                <p>{{ __('messages.panel_universities') }}</p>
+                <p>{!! __('messages.panel_universities') !!}</p>
                 <a href="#!"><button class="cta-button grise">{{ __('messages.available_soon') }}</button></a>
             </div>
             <div class="column card">
-                <p>{{ __('messages.debate_anna_lindh') }}</p>
+                <p>{!! __('messages.debate_anna_lindh') !!}</p>
                 <a href="#!"><button class="cta-button grise">{{ __('messages.available_soon') }}</button></a>
             </div>
             <div class="column card">
@@ -134,7 +134,7 @@
         </div>
         <div class="row">
             <div class="column card">
-                <p>{{ __('messages.panel_ai_for_all') }}</p>
+                <p>{!! __('messages.panel_ai_for_all') !!}</p>
                 <a href="#!"><button class="cta-button grise">{{ __('messages.available_soon') }}</button></a>
             </div>
             <div class="column card">
@@ -142,11 +142,11 @@
                 <a href="#!"><button class="cta-button grise">{{ __('messages.available_soon') }}</button></a>
             </div>
             <div class="column card">
-                <p>{{ __('messages.dialogue_med_eb') }}</p>
+                <p>{!! __('messages.dialogue_med_eb') !!}</p>
                 <a href="#!"><button class="cta-button grise">{{ __('messages.available_soon') }}</button></a>
             </div>
             <div class="column card">
-                <p>{{ __('messages.AI_Corner') }}</p>
+                <p>{!! __('messages.AI_Corner') !!}</p>
                 <a href="#!"><button class="cta-button grise">{{ __('messages.available_soon') }}</button></a>
             </div>
         </div>

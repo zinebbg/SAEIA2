@@ -120,6 +120,7 @@ return [
     "participate_button" => "Participate",
 
     "hero_title_sub" => "Join the Symposium",
+    "conf_title_sub" => "Become Speaker",
     "row1" => "All conferences over the two days",
     "row2" => "All panels on the 2 days except the Anna Lindh panels ",
     "row3" => "All startup pitches",
@@ -261,6 +262,10 @@ return [
     "belouali_name" => "Saida Belouali",
     "belouali_title" => "Professor Mohammed I University, AIEB-UNESCO ",
     "belouali_country" => "Morocco",
+
+    "cintia_name" => "Cíntia Águas",
+    "cintia_title" => " Executive Secretary at National Council of Ethics",
+    "cintia_country" => "Portugal",
 
     "seydina_name" => "Seydina Moussa Ndiaye",
     "seydina_title" => "Lecturer at Cheikh Hamidou Kane University",
