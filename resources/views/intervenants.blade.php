@@ -552,16 +552,16 @@
                     <p style="font-size: 15px;">{{ __('messages.aissaoui_country') }}</p>
                 </div>
                 <div class="column card">
-                    <img src="{{ asset('assets/slimani.png')}}" alt="{{ __('messages.slimani_name') }}">
-                    <p>{{ __('messages.slimani_name') }}</p>
-                    <p style="font-size: 15px;">{{ __('messages.slimani_title') }}</p>
-                    <p style="font-size: 15px;">{{ __('messages.slimani_country') }}</p>
-                </div>
-                <div class="column card">
                     <img src="{{ asset('assets/mazouz.png')}}" alt="{{ __('messages.mazouz_name') }}">
                     <p>{{ __('messages.mazouz_name') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.mazouz_title') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.mazouz_country') }}</p>
+                </div>
+                <div class="column card">
+                    <img src="{{ asset('assets/slimani.png')}}" alt="{{ __('messages.slimani_name') }}">
+                    <p>{{ __('messages.slimani_name') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.slimani_title') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.slimani_country') }}</p>
                 </div>
                 <!--<div class="column card">
                     <img src="{{ asset('assets/kasmi.png')}}" alt="{{ __('messages.kasmi_name') }}">

@@ -487,7 +487,7 @@ return [
     "grossman_country" => "Argentine",
 
     "benabdellah_name" => "Yahya Benabdellah",
-    "benabdellah_title" => "Journaliste et doctorant",
+    "benabdellah_title" => "Journaliste économiste",
     "benabdellah_country" => "Maroc",
 
     "meftah_name" => "Rajae Meftah",

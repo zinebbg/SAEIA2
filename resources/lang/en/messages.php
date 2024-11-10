@@ -473,7 +473,7 @@ return [
     "bensaoud_country" => "Morocco",
 
     "benabdellah_name" => "Yahya Benabdellah",
-    "benabdellah_title" => "Journalist & PhD Candidate",
+    "benabdellah_title" => "Journalist & economist",
     "benabdellah_country" => "Morocco",
 
     "meftah_name" => "Rajae Meftah",
