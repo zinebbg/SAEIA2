@@ -125,7 +125,7 @@ return [
     "hero_title_sub" => "Prenez part au Symposium",
     "conf_title_sub" => "Devenez Speaker",
     "row1" => "L’ensemble des conférences sur les 2 journées",
-    "row2" => "L’ensemble des panels sur les 2 journées excepté les panels Anna lindh et ceux avec <i class='text-danger'>*</i> ",
+    "row2" => "L’ensemble des panels sur les 2 journées excepté les panels de la Fondation Anna lindh et ceux avec <i class='text-danger'>*</i> ",
     "row3" => "L’ensemble des pitchs startup",
     "row4" => "Full access à l’Espace Exposition",
     "row41" => "Accéder au stand Sara",
@@ -271,7 +271,7 @@ return [
     "cintia_country" => "Portugal",
 
     "seydina_name" => "Seydina Moussa Ndiaye",
-    "seydina_title" => "MC à l'Université Cheikh Hamidou Kane",
+    "seydina_title" => "Maitre de conférence à l'Université Cheikh Hamidou Kane",
     "seydina_country" => "Sénégal",
 
     "toumi_name" => "Toumi Bouchentouf",
@@ -352,7 +352,7 @@ return [
     "laurent_country" => "France",
 
     "emran_name" => "Omran Najjar",
-    "emran_title" => "Senior Technical Product Owner AI - HOT",
+    "emran_title" => "Chef de produit technique senior AI",
     "emran_country" => "Allemagne",
     
     "aissatou_name" => "Aissatou Jeanne Ndiaye",
@@ -368,8 +368,8 @@ return [
     "lakhdissi_country" => "Maroc",
 
     "armin_name"=>"Armin Ibrišimović",
-    "armin_title" => "UNESCO | Maghreb - Chef Sciences Sociales & Humaines | IA",
-    "armin_country" => "Maroc",
+    "armin_title" => "Chef de l’unité des sciences sociales et humaines, UNESCO",
+    "armin_country" => "Maghreb",
 
     "abdi_name"=>"Najia El Abbadi",
     "abdi_title" => "Présidente de la Fédération mondiale des sociétés de neurochirurgie (WFNS)",
@@ -406,6 +406,29 @@ return [
     "caroline_title" => "PDG Life with Artificials",
     "caroline_country" => "Danemark",
     
+    "chavanne_name" => "Valérie Chavanne",
+    "chavanne_title" => "Juriste et responsable de l'éthique numérique",
+    "chavanne_country" => "France",
+
+    "aalya_name" => "Aalya Ghouli",
+    "aalya_title" => "Responsable Fintech, Green Tech et Startup en Afrique",
+    "aalya_country" => "Maroc",
+
+    "tizaoui_name" => "Fethallah Tizaoui ",
+    "tizaoui_title" => "Juge et conseiller à la cour d'appel de oujda",
+    "tizaoui_country" => "Maroc",
+
+    "ktiouet_name" => "Jamal Eddine Ktiouet",
+    "ktiouet_title" => "Président du Comité d'Ethique pour la Recherche Biomédicale",
+    "ktiouet_country" => "Maroc",
+
+    "guessous_name"=>"Nouzha Guessous",
+    "guessous_title" => "Chercheuse et consultante en bioéthique et droits humains",
+    "guessous_country" => "Morocco",
+    
+    "kadmiri_name" => "Nadia El-Kadmiri",
+    "kadmiri_title" => "Présidente de l'Association Marocaine de Recherche et d'Éthique",
+    "kadmiri_country" => "Maroc",
 
     "claude_name" => "Claude Kirchner",
     "claude_title" => "Directeur Comité national pilote d'éthique du numérique",
@@ -444,7 +467,7 @@ return [
     "vino_country" => "Afrique du Sud",
 
     "thouraya_name" => "Thouraya Bouchamia",
-    "thouraya_title" => "Communication et sensibilisation",
+    "thouraya_title" => "Chargée de communication à la Fondation Anna lindh",
     "thouraya_country" => "Tunisie",
 
     "wissal_name" => "Wissal Chafik",
@@ -452,8 +475,8 @@ return [
     "wissal_country" => "Égypte",
 
     "caroli_name" => "Laura Caroli",
-    "caroli_title" => "Conseiller politique principal, Parlement européen",
-    "caroli_country" => "Belgique",
+    "caroli_title" => "Chercheure au Centre Wadhwani AI du CSIS",
+    "caroli_country" => "Etats-Unis",
 
     "adams_name" => "Rachel Adams",
     "adams_title" => "PDG et fondateur du Centre mondial sur la gouvernance de l'IA",
@@ -476,8 +499,8 @@ return [
     "mezeklieva_country" => "France",
 
     "idrissi_name" => "Imane Idrissi",
-    "idrissi_title" => "Compliance officer en droit du numérique et éthique de l’IA",
-    "idrissi_country" => "Maroc",
+    "idrissi_title" => "Office de la conformité, droit du numérique et éthique de l’IA",
+    "idrissi_country" => "France",
 
     "safae_name" => "Safae Guerbaoui",
     "safae_title" => "Chef service de la gestion des risques, préfecture Oujda angad",
@@ -560,7 +583,7 @@ return [
     "aissaoui_country" => "Maroc",
 
     "bensaoud_name" => "Raja Bensaoud",
-    "bensaoud_title" => "Enseignante Master et MBA Grandes Ecoles",
+    "bensaoud_title" => "Enseignante, chercheure",
     "bensaoud_country" => "Maroc",
 
     "rhonda_name" => "Rhonda L. Bowen",
@@ -599,14 +622,14 @@ return [
     "ethics_of_ai" => "<span style='font-weight: bold;'>Éthique de l'IA</span> et impact sociétal des technologies IA ;",
     "governance_of_ai" => "<span style='font-weight: bold;'>Gouvernance de l'IA,</span> avec des approches innovantes, des dispositifs et des expérimentations.",
     "encouraged_case_studies" => "Nous encourageons aussi les études de cas contextualisées, transposables, ainsi que les bonnes pratiques à partager.",
-    "submit_poster" => "Pour soumettre votre poster, veuillez envoyer un titre et un résumé de 400 mots (en anglais, en français ou en arabe) à l'adresse suivante : <span style='font-weight: bold;'>saeintelligenceartificielle@gmail.com</span>, avant le <span style='font-weight: bold;'>25 octobre 2024 à minuit</span>.",
+    "submit_poster" => "Pour soumettre votre poster, veuillez envoyer un titre et un résumé de 400 mots (en anglais, en français ou en arabe) à l'adresse suivante : <span style='font-weight: bold;'>saeintelligenceartificielle@gmail.com</span>, avant le <span style='font-weight: bold;'>10 Novembre 2024 à minuit</span>.",
     "all_proposals_reviewed" => "Toutes les propositions seront examinées par un comité scientifique, et un prix sera décerné au meilleur poster. Les candidats sélectionnés devront imprimer leurs posters au format A0 (orientation portrait).",
     "schedule_heading" => "Calendrier",
     "call_launch" => "<span style='color: #0b5394;'>Lancement de l'appel à contribution</span>",
     "call_launch_date" => "<span style='color: #0b5394;'>09 Octobre 2024</span>",
     "submission_deadline" => "<span style='color: #0b5394;'>Date limite de soumission des résumés</span>",
     "submission_deadline_date" => "<span style='color: #0b5394;'>25 Octobre 2024</span>",
-    "submission_new_deadline_date" => "<span style='color: #0b5394;'>05 Novembre 2024</span>",
+    "submission_new_deadline_date" => "<span style='color: #0b5394;'>10 Novembre 2024</span>",
     "response_authors" => "<span style='color: #0b5394;'>Réponses aux auteurs</span>",
     "response_authors_date" => "<span style='color: #0b5394;'>20 Novembre</span>",
     "sae_ia" => "<span style='color: #0b5394;'>SAE'IA</span>",

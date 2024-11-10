@@ -118,7 +118,7 @@
         </div>
     </section>
     <div class="line-separator"></div>
-    <section class="ai-world-section">
+<!--    <section class="ai-world-section">
     <div class="left-content">
         <h2>{{ __('messages.ai_world_section_title') }}</h2>
         <p>{{ __('messages.ai_world_section_p1') }}</p>
@@ -127,7 +127,7 @@
     <div class="right-content">
         <img src="{{ __('messages.sara_img') }}" alt="Sara">
     </div>
-</section>
+</section>-->
     <!-- Footer -->
     @include('partials.footer')
 

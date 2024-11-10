@@ -76,10 +76,12 @@
                         <td><span style="color: #0b5394;">{{ __('messages.pass_premium') }}</span></td>
                         <td><span style="color: #0b5394;">{{ __('messages.pass_premium_price') }}</span></td>
                     </tr>
+                    <!--
                     <tr>
                         <td><span style="color: #0b5394;">{{ __('messages.pass_vip') }}</span></td>
                         <td><span style="color: #0b5394;">{{ __('messages.pass_vip_price') }}</span></td>
                     </tr>
+-->
                     </tbody>
                 </table>
                 <a href="/inscription" style="color: #4a7ba8;">{{ __('messages.learn_more2') }}</a>

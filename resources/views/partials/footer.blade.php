@@ -52,7 +52,7 @@
 
     <div class="social-container">
         <div class="social-icons">
-            <a href="https://web.facebook.com/profile.php?id=61566540801437" target="_blank" aria-label="Facebook">
+            <a href="https://www.facebook.com/people/Symposium-Africo-Europ%C3%A9en-de-la-gouvernance-responsable-de-lIA/61568239290814/" target="_blank" aria-label="Facebook">
                 <img src="{{ asset('assets/facebook.png') }}" alt="Facebook">
             </a>
             <a href="https://www.youtube.com/@miaumpo" target="_blank" aria-label="YouTube">

@@ -365,8 +365,20 @@ return [
     "alaoui_country" => "Morocco",
 
     "armin_name"=>"Armin Ibrišimović",
-    "armin_title" => "UNESCO | Maghreb - Head of Social & Human Sciences | IA",
-    "armin_country" => "Morocco",
+    "armin_title" => "Head of the Social and Human Sciences Unit, UNESCO",
+    "armin_country" => "Maghreb",
+
+    "guessous_name"=>"Nouzha Guessous",
+    "guessous_title" => "Head of Fintech, Green Tech and Startup in Africa",
+    "guessous_country" => "Morocco",
+
+    "aalya_name" => "Aalya Ghouli",
+    "aalya_title" => "Responsable Fintech, Green Tech et Startup en Afrique",
+    "aalya_country" => "Morocco",
+
+    "tizaoui_name" => "Fethallah Tizaoui ",
+    "tizaoui_title" => "Judge and councillor at the oujda court of appeal",
+    "tizaoui_country" => "Morocco",
 
     "emran_name" => "Omran Najjar",
     "emran_title" => "Senior Technical Product Owner AI - HOT",
@@ -399,6 +411,18 @@ return [
     "caroline_name" => "Caroline Sofie Axelsson",
     "caroline_title" => "CEO Life with Artificials",
     "caroline_country" => "Denmark",
+
+    "kadmiri_name" => "Nadia El-Kadmiri",
+    "kadmiri_title" => "President of the Moroccan Association for Research and Ethics",
+    "kadmiri_country" => "Morocco",
+    
+    "chavanne_name" => "Valérie Chavanne",
+    "chavanne_title" => "Legal Attorney & Digital Ethics Officer",
+    "chavanne_country" => "France",
+
+    "ktiouet_name" => "Jamal Eddine Ktiouet",
+    "ktiouet_title" => "Chairman of the Ethics Committee for Biomedical Research",
+    "ktiouet_country" => "Morocco",
 
     "claude_name" => "Claude Kirchner",
     "claude_title" => "Director of the National Pilot Committee for Digital Ethics",
@@ -441,7 +465,7 @@ return [
     "rhonda_country" => "Germany",
 
     "thouraya_name" => "Thouraya Bouchamia",
-    "thouraya_title" => "Communications and Outreach",
+    "thouraya_title" => "Communications and Outreach at Anna Lindh Foundation",
     "thouraya_country" => "Tunisia",
     
     "bensaoud_name" => "Raja Bensaoud",
@@ -462,7 +486,7 @@ return [
 
     "idrissi_name" => "Imane Idrissi",
     "idrissi_title" => "Compliance officer in digital law and AI ethics",
-    "idrissi_country" => "Morocco",
+    "idrissi_country" => "France",
 
     "benrbia_name" => "Khadija Benrbia",
     "benrbia_title" => "Professor Mohammed I University",
@@ -550,8 +574,8 @@ return [
     "wissal_country" => "Egypt",
     
     "caroli_name" => "Laura Caroli",
-    "caroli_title" => "Senior Policy Advisor, European Parliament",
-    "caroli_country" => "Belgium",
+    "caroli_title" => "Researcher at the CSIS Wadhwani AI Centre",
+    "caroli_country" => "United States ",
 
     "adams_name" => "Rachel Adams",
     "adams_title" => "CEO and Founder of the Global Center on AI Governance",
@@ -597,7 +621,7 @@ return [
     "ethics_of_ai" => "<strong>AI Ethics</strong> and the societal impact of AI technologies;",
     "governance_of_ai" => "<strong>AI Governance</strong> with innovative approaches, policies, and experiments.",
     "encouraged_case_studies" => "We also encourage contextualized, transferable case studies, as well as best practices to share.",
-    "submit_poster" => "To submit your poster, please send a title and a 400-word abstract (in English, French or Arabic) to the following email: <strong>saeintelligenceartificielle@gmail.com</strong> by <strong>midnight, October 25, 2024</strong>.",
+    "submit_poster" => "To submit your poster, please send a title and a 400-word abstract (in English, French or Arabic) to the following email: <strong>saeintelligenceartificielle@gmail.com</strong> by <strong>midnight, November 10, 2024</strong>.",
     "all_proposals_reviewed" => "All proposals will be examined by a scientific committee, and a prize will be awarded to the best poster. Selected candidates will be asked to print their posters in A0 format (portrait orientation).",
     "schedule_heading" => "Schedule",
     
@@ -605,7 +629,7 @@ return [
     "call_launch_date" => "<span style='color: #0b5394;'>October 09, 2024</span>",
     "submission_deadline" => "<span style='color: #0b5394;'>Abstract submission deadline</span>",
     "submission_deadline_date" => "<span style='color: #0b5394;'>October 25, 2024</span>",
-    "submission_new_deadline_date" => "<span style='color: #0b5394;'>November 05, 2024</span>",
+    "submission_new_deadline_date" => "<span style='color: #0b5394;'>November 10, 2024</span>",
     "response_authors" => "<span style='color: #0b5394;'>Feedback to authors</span>",
     "response_authors_date" => "<span style='color: #0b5394;'>November 20</span>",
     "sae_ia" => "<span style='color: #0b5394;'>SAE'IA</span>",

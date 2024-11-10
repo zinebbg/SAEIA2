@@ -65,13 +65,13 @@
                 <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
                 <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
             </tr>
-            <tr>
+            <!--<tr>
                 <th scope="row" style="text-align: left;">{{ __('messages.row41') }}</th>
                 <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
                 <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
                 <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
                 <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>                
-            </tr>
+            </tr>-->
             <tr>
                 <th scope="row" style="text-align: left;">{{ __('messages.row5') }}</th>
                 <td><img src="../assets/check.png" alt="check" style="width: 18px;"></td>
@@ -109,10 +109,10 @@
             </tr>
             <tr>
                 <th scope="row" style="text-align: left;">{{ __('messages.row10') }}</th>
-                <td style="font-weight: bold;">2000 MAD</td>
                 <td style="font-weight: bold;">1200 MAD</td>
                 <td style="font-weight: bold;">800 MAD</td>
-                <td style="font-weight: bold;">500 MAD</td>
+                <td style="font-weight: bold;">400 MAD</td>
+                <td style="font-weight: bold;">200 MAD</td>
             </tr>
             </tbody>
         </table>

@@ -114,6 +114,24 @@
                     <p style="font-size: 15px;">{{ __('messages.barkaoui_country') }}</p>
                 </div>
                 <div class="column card">
+                    <img src="{{ asset('assets/cintia.png')}}" alt="{{ __('messages.cintia_name') }}">
+                    <p>{{ __('messages.cintia_name') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.cintia_title') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.cintia_country') }}</p>
+                </div>
+                <div class="column card">
+                    <img src="{{ asset('assets/alessandro.png')}}" alt="Alessandro Lamonica">
+                    <p>{{ __('messages.Alessandro_name') }}</p>
+                    <p>{{ __('messages.Alessandro_title') }}</p>
+                    <p>{{ __('messages.Alessandro_country') }}</p>
+                </div>
+                <div class="column card">
+                    <img src="{{ asset('assets/armin.png')}}" alt="{{ __('messages.armin_name') }}">
+                    <p>{{ __('messages.armin_name') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.armin_title') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.armin_country') }}</p>
+                </div>
+                <div class="column card">
                     <img src="{{ asset('assets/elie.png')}}" alt="Elie Metri">
                     <p>{{ __('messages.elie_name') }}</p>
                     <p style="font-size: 14px;">{{ __('messages.elie_title') }}</p>
@@ -125,12 +143,13 @@
                     <p>{{ __('messages.caroline_title') }}</p>
                     <p>{{ __('messages.caroline_country') }}</p>
                 </div>
+                <!--
                 <div class="column card">
                     <img src="{{ asset('assets/aissatou.png')}}" alt="{{ __('messages.aissatou_name') }}">
                     <p>{{ __('messages.aissatou_name') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.aissatou_title') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.aissatou_country') }}</p>
-                </div>
+                </div>-->
                 <div class="column card">
                     <img src="{{ asset('assets/semplici.png')}}" alt="{{ __('messages.semplici_name') }}">
                     <p>{{ __('messages.semplici_name') }}</p>
@@ -168,14 +187,7 @@
                     <p>{{ __('messages.diana_name') }}</p>
                     <p>{{ __('messages.diana_title') }}</p>
                     <p>{{ __('messages.diana_country') }}</p>
-                </div>
-
-                <div class="column card">
-                    <img src="{{ asset('assets/rhonda.png')}}" alt="Rhonda L. Bowen">
-                    <p>{{ __('messages.rhonda_name') }}</p>
-                    <p>{{ __('messages.rhonda_title') }}</p>
-                    <p>{{ __('messages.rhonda_country') }}</p>
-                </div>
+                </div>              
                 <div class="column card">
                     <img src="{{ asset('assets/ana_prica.png')}}" alt="Ana Prica">
                     <p>{{ __('messages.ana_name') }}</p>
@@ -188,18 +200,11 @@
                     <p>{{ __('messages.vino_title') }}</p>
                     <p>{{ __('messages.vino_country') }}</p>
                 </div>
-                
                 <div class="column card">
                     <img src="{{ asset('assets/cleopa.png')}}" alt="{{ __('messages.cleopa_name') }}">
                     <p>{{ __('messages.cleopa_name') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.cleopa_title') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.cleopa_country') }}</p>
-                </div>
-                <div class="column card">
-                    <img src="{{ asset('assets/berjamy.png')}}" alt="{{ __('messages.berjamy_name') }}">
-                    <p>{{ __('messages.berjamy_name') }}</p>
-                    <p style="font-size: 15px;">{{ __('messages.berjamy_title') }}</p>
-                    <p style="font-size: 15px;">{{ __('messages.berjamy_country') }}</p>
                 </div>
                 <!--<div class="column card">
                     <img src="{{ asset('assets/abdi.png')}}" alt="{{ __('messages.abdi_name') }}">
@@ -214,7 +219,6 @@
                     <p style="font-size: 15px;">{{ __('messages.sbaa_title') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.sbaa_country') }}</p>
                 </div>
-
                 <div class="column card">
                     <img src="{{ asset('assets/amrani.png')}}" alt="{{ __('messages.amrani_name') }}">
                     <p>{{ __('messages.amrani_name') }}</p>
@@ -228,11 +232,31 @@
                     <p style="font-size: 15px;">{{ __('messages.hakkou_country') }}</p>
                 </div>
                 <div class="column card">
-                    <img src="{{ asset('assets/cintia.png')}}" alt="{{ __('messages.cintia_name') }}">
-                    <p>{{ __('messages.cintia_name') }}</p>
-                    <p style="font-size: 15px;">{{ __('messages.cintia_title') }}</p>
-                    <p style="font-size: 15px;">{{ __('messages.cintia_country') }}</p>
+                    <img src="{{ asset('assets/ktiouet.png')}}" alt="{{ __('messages.ktiouet_name') }}<">
+                    <p>{{ __('messages.ktiouet_name') }}</p>
+                    <p>{{ __('messages.ktiouet_title') }}</p>
+                    <p>{{ __('messages.ktiouet_country') }}</p>
                 </div>
+                <div class="column card">
+                    <img src="{{ asset('assets/kadmiri.png')}}" alt="{{ __('messages.kadmiri_name') }}">
+                    <p>{{ __('messages.kadmiri_name') }}</p>
+                    <p>{{ __('messages.kadmiri_title') }}</p>
+                    <p>{{ __('messages.kadmiri_country') }}</p>
+                </div>
+                <div class="column card">
+                    <img src="{{ asset('assets/abda.png')}}" alt="{{ __('messages.abda_name') }}">
+                    <p>{{ __('messages.abda_name') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.abda_title') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.abda_country') }}</p>
+                </div>
+                <div class="column card">
+                    <img src="{{ asset('assets/guessous.png')}}" alt="{{ __('messages.guessous_name') }}">
+                    <p>{{ __('messages.guessous_name') }}</p>
+                    <p>{{ __('messages.guessous_title') }}</p>
+                    <p>{{ __('messages.guessous_country') }}</p>
+                </div>
+
+
                 <div class="column card">
                     <img src="{{ asset('assets/mezeklieva.png')}}" alt="{{ __('messages.mezeklieva_name') }}">
                     <p>{{ __('messages.mezeklieva_name') }}</p>
@@ -245,6 +269,13 @@
                     <p style="font-size: 15px;">{{ __('messages.jroundi_title') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.jroundi_country') }}</p>
                 </div>
+                <div class="column card">
+                    <img src="{{ asset('assets/chavanne.png')}}" alt="{{ __('messages.chavanne_name') }}<">
+                    <p>{{ __('messages.chavanne_name') }}</p>
+                    <p>{{ __('messages.chavanne_title') }}</p>
+                    <p>{{ __('messages.chavanne_country') }}</p>
+                </div>
+                
                 <div class="column card">
                     <img src="{{ asset('assets/seydina.png')}}" alt="{{ __('messages.seydina_name') }}">
                     <p>{{ __('messages.seydina_name') }}</p>
@@ -273,10 +304,22 @@
                     <p style="font-size: 15px;">{{ __('messages.hajar_country') }}</p>
                 </div>
                 <div class="column card">
-                    <img src="{{ asset('assets/picture.png')}}" alt="{{ __('messages.idrissi_name') }}">
+                    <img src="{{ asset('assets/idrissi.png')}}" alt="{{ __('messages.idrissi_name') }}">
                     <p>{{ __('messages.idrissi_name') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.idrissi_title') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.idrissi_country') }}</p>
+                </div>
+                <div class="column card">
+                    <img src="{{ asset('assets/aalya.png')}}" alt="{{ __('messages.aalya_name') }}">
+                    <p>{{ __('messages.aalya_name') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.aalya_title') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.aalya_country') }}</p>
+                </div>
+                <div class="column card">
+                    <img src="{{ asset('assets/alaoui.png')}}" alt="{{ __('messages.alaoui_name') }}">
+                    <p>{{ __('messages.alaoui_name') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.alaoui_title') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.alaoui_country') }}</p>
                 </div>
                 <div class="column card">
                     <img src="{{ asset('assets/lakhdissi.png')}}" alt="{{ __('messages.lakhdissi_name') }}">
@@ -291,16 +334,22 @@
                     <p style="font-size: 15px;">{{ __('messages.humel_country') }}</p>
                 </div>
                 <div class="column card">
-                    <img src="{{ asset('assets/abda.png')}}" alt="{{ __('messages.abda_name') }}">
-                    <p>{{ __('messages.abda_name') }}</p>
-                    <p style="font-size: 15px;">{{ __('messages.abda_title') }}</p>
-                    <p style="font-size: 15px;">{{ __('messages.abda_country') }}</p>
+                    <img src="{{ asset('assets/rhonda.png')}}" alt="Rhonda L. Bowen">
+                    <p>{{ __('messages.rhonda_name') }}</p>
+                    <p>{{ __('messages.rhonda_title') }}</p>
+                    <p>{{ __('messages.rhonda_country') }}</p>
                 </div>
                 <div class="column card">
-                    <img src="{{ asset('assets/alessandro.png')}}" alt="Alessandro Lamonica">
-                    <p>{{ __('messages.Alessandro_name') }}</p>
-                    <p>{{ __('messages.Alessandro_title') }}</p>
-                    <p>{{ __('messages.Alessandro_country') }}</p>
+                    <img src="{{ asset('assets/berjamy.png')}}" alt="{{ __('messages.berjamy_name') }}">
+                    <p>{{ __('messages.berjamy_name') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.berjamy_title') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.berjamy_country') }}</p>
+                </div>
+                <div class="column card">
+                    <img src="{{ asset('assets/iffach.png')}}" alt="{{ __('messages.iffach_name') }}">
+                    <p>{{ __('messages.iffach_name') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.iffach_title') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.iffach_country') }}</p>
                 </div>
                 <div class="column card">
                     <img src="{{ asset('assets/benabdellah.png')}}" alt="{{ __('messages.benabdellah_name') }}">
@@ -344,12 +393,7 @@
                     <p>{{ __('messages.hmiddou_title') }}</p>
                     <p>{{ __('messages.hmiddou_country') }}</p>
                 </div>
-                <div class="column card">
-                    <img src="{{ asset('assets/iffach.png')}}" alt="{{ __('messages.iffach_name') }}">
-                    <p>{{ __('messages.iffach_name') }}</p>
-                    <p style="font-size: 15px;">{{ __('messages.iffach_title') }}</p>
-                    <p style="font-size: 15px;">{{ __('messages.iffach_country') }}</p>
-                </div>
+
 
 
                 <!--<div class="column card">
@@ -363,14 +407,14 @@
                     <p>{{ __('messages.gmira_name') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.gmira_title') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.gmira_country') }}</p>
-                </div>
-                <div class="column card">
-                    <img src="{{ asset('assets/armin.png')}}" alt="{{ __('messages.armin_name') }}">
-                    <p>{{ __('messages.armin_name') }}</p>
-                    <p style="font-size: 15px;">{{ __('messages.armin_title') }}</p>
-                    <p style="font-size: 15px;">{{ __('messages.armin_country') }}</p>
                 </div>-->
 
+                <div class="column card">
+                    <img src="{{ asset('assets/tizaoui.png')}}" alt="{{ __('messages.tizaoui_name') }}<">
+                    <p>{{ __('messages.tizaoui_name') }}</p>
+                    <p>{{ __('messages.tizaoui_title') }}</p>
+                    <p>{{ __('messages.tizaoui_country') }}</p>
+                </div>
                 <div class="column card">
                     <img src="{{ asset('assets/bougroun.png')}}" alt="{{ __('messages.bougroun_name') }}">
                     <p>{{ __('messages.bougroun_name') }}</p>
@@ -389,18 +433,7 @@
                     <p style="font-size: 15px;">{{ __('messages.berrich_title') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.berrich_country') }}</p>
                 </div>
-                <div class="column card">
-                    <img src="{{ asset('assets/alaoui.png')}}" alt="{{ __('messages.alaoui_name') }}">
-                    <p>{{ __('messages.alaoui_name') }}</p>
-                    <p style="font-size: 15px;">{{ __('messages.alaoui_title') }}</p>
-                    <p style="font-size: 15px;">{{ __('messages.alaoui_country') }}</p>
-                </div>
-                <div class="column card">
-                    <img src="{{ asset('assets/ganbour.png')}}" alt="{{ __('messages.ganbour_name') }}">
-                    <p>{{ __('messages.ganbour_name') }}</p>
-                    <p style="font-size: 15px;">{{ __('messages.ganbour_title') }}</p>
-                    <p style="font-size: 15px;">{{ __('messages.ganbour_country') }}</p>
-                </div>
+
                 <div class="column card">
                     <img src="{{ asset('assets/laurent.png')}}" alt="{{ __('messages.laurent_name') }}">
                     <p>{{ __('messages.laurent_name') }}</p>
@@ -437,6 +470,7 @@
                     <p style="font-size: 15px;">{{ __('messages.rahmoune_title') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.rahmoune_country') }}</p>
                 </div>
+                
                 <div class="column card">
                     <img src="{{ asset('assets/elmahi.png')}}" alt="{{ __('messages.elmahi_name') }}">
                     <p>{{ __('messages.elmahi_name') }}</p>
@@ -455,12 +489,14 @@
                     <p style="font-size: 15px;">{{ __('messages.bensghir_title') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.bensghir_country') }}</p>
                 </div>
+                
                 <div class="column card">
                     <img src="{{ asset('assets/picture.png')}}" alt="{{ __('messages.daoudi_name') }}">
                     <p>{{ __('messages.daoudi_name') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.daoudi_title') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.daoudi_country') }}</p>
                 </div>
+
                 <div class="column card">
                     <img src="{{ asset('assets/belkasmi.png')}}" alt="{{ __('messages.belkasmi_name') }}">
                     <p>{{ __('messages.belkasmi_name') }}</p>
@@ -473,7 +509,12 @@
                     <p style="font-size: 15px;">{{ __('messages.saber_title') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.saber_country') }}</p>
                 </div>
-
+                <div class="column card">
+                    <img src="{{ asset('assets/ganbour.png')}}" alt="{{ __('messages.ganbour_name') }}">
+                    <p>{{ __('messages.ganbour_name') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.ganbour_title') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.ganbour_country') }}</p>
+                </div>
                 <div class="column card">
                     <img src="{{ asset('assets/emharraf.png')}}" alt="{{ __('messages.emharraf_name') }}">
                     <p>{{ __('messages.emharraf_name') }}</p>
@@ -481,7 +522,7 @@
                     <p style="font-size: 15px;">{{ __('messages.emharraf_country') }}</p>
                 </div>
                 <div class="column card">
-                    <img src="{{ asset('assets/picture.png')}}" alt="{{ __('messages.badaoui_name') }}">
+                    <img src="{{ asset('assets/badaoui.png')}}" alt="{{ __('messages.badaoui_name') }}">
                     <p>{{ __('messages.badaoui_name') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.badaoui_title') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.badaoui_country') }}</p>
@@ -491,6 +532,12 @@
                     <p>{{ __('messages.baddou_name') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.baddou_title') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.baddou_country') }}</p>
+                </div>
+                <div class="column card">
+                    <img src="{{ asset('assets/kaddari.png')}}" alt="{{ __('messages.kaddari_name') }}">
+                    <p>{{ __('messages.kaddari_name') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.kaddari_title') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.kaddari_country') }}</p>
                 </div>
                 <div class="column card">
                     <img src="{{ asset('assets/melhaoui.png')}}" alt="{{ __('messages.melhaoui_name') }}">
@@ -516,24 +563,19 @@
                     <p style="font-size: 15px;">{{ __('messages.mazouz_title') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.mazouz_country') }}</p>
                 </div>
-                <div class="column card">
+                <!--<div class="column card">
                     <img src="{{ asset('assets/kasmi.png')}}" alt="{{ __('messages.kasmi_name') }}">
                     <p>{{ __('messages.kasmi_name') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.kasmi_title') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.kasmi_country') }}</p>
-                </div>
-                <div class="column card">
-                    <img src="{{ asset('assets/kaddari.png')}}" alt="{{ __('messages.kaddari_name') }}">
-                    <p>{{ __('messages.kaddari_name') }}</p>
-                    <p style="font-size: 15px;">{{ __('messages.kaddari_title') }}</p>
-                    <p style="font-size: 15px;">{{ __('messages.kaddari_country') }}</p>
-                </div>
-                <div class="column card">
+                </div>-->
+
+                <!--<div class="column card">
                     <img src="{{ asset('assets/jamoula.png')}}" alt="{{ __('messages.jamoula_name') }}">
                     <p>{{ __('messages.jamoula_name') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.jamoula_title') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.jamoula_country') }}</p>
-                </div>
+                </div>-->
 
             </div>
 
