@@ -48,7 +48,17 @@
             {{ __('messages.speakers') }}
         </div>
     </section>
+    <section class="ai-world-section">
+        <div class="left-content">
+            <p>{{ __('messages.patronage_unesco1') }}</p>
+            <p>{{ __('messages.patronage_unesco2') }}</p>
+        </div>
+        <div class="right-content">
+            <img src="{{ asset('assets/unesco.png') }}" alt="UNESCO">
+        </div>
+    </section>
 
+    <div class="line-separator"></div>
     <!-- AI World Section -->
     <section class="ai-world-section">
         <div class="left-content">
@@ -89,13 +99,13 @@
                     </a>
                 </div>
                 <div class="column">
-                    <a href="https://conseilregionoriental.ma/" style="margin: 10px;">
+                    <a href="https://conseilregionoriental.ma/" style="margin: 0px;">
                         <img src="{{ asset('assets/oriental1.png') }}" alt="Région de l'oriental" style="width: 80px;" />
                     </a>
                 </div>
                 <div class="column">
                     <a href="https://www.annalindhfoundation.org/fr" style="margin: 20px;">
-                        <img src="{{ asset('assets/alflogo.png') }}" alt="Anna Lindh Foundation" style="width: 200px; margin-top : 15%" />
+                        <img src="{{ asset('assets/alflogo.png') }}" alt="Anna Lindh Foundation" style="width: 200px; margin-top : 12%" />
                     </a>
                 </div>
                 <div class="column">
@@ -103,7 +113,6 @@
                         <img src="{{ asset('assets/afriqai1.png') }}" alt="Association AFRIQ'AI" style="width: 220px;" />
                     </a>
                 </div>
-
                 <div class="column">
                     <a href="https://institut-europia.eu/" style="margin: 20px;">
                         <img src="{{ asset('assets/europIA1.png') }}" alt="EuropIA" style="width: 280px;" />

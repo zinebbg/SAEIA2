@@ -228,8 +228,12 @@ return [
     "kritikos_title_1" => "Directorate-General for Research and Innovation",
     "kritikos_title_2" => "European Commission",
     "marco_name" => "Marco Landi",
-    "marco_title" => "Chairman EuropIA Former Number 1 at apple monde",
+    "marco_title" => "Chairman EuropIA Former Number 1 at Apple monde",
     "marco_country" => "Italy",
+
+    "mrabet_name" => "Radouane Mrabet ",
+    "mrabet_title" => "Emeritus Professor at Mohamed V University",
+    "mrabet_country" => "Morocco",
 
     "yahya_name" => "Yahya EL MIR",
     "yahya_title" => "Founder and CEO of Ziwig",
@@ -282,7 +286,7 @@ return [
 
     "jaafar_name" => "Khalid Jaafar",
     "jaafar_title" => "Vice-President of Mohammed I University",
-    "jaafar_country" => "Maroc",
+    "jaafar_country" => "Morocco",
 
     "bougroun_name" => "Zineb Bougroun",
     "bougroun_title" => "Professor Mohammed I University",
@@ -377,7 +381,7 @@ return [
     "aalya_country" => "Morocco",
 
     "tizaoui_name" => "Fethallah Tizaoui ",
-    "tizaoui_title" => "Judge and councillor at the oujda court of appeal",
+    "tizaoui_title" => "Judge and councillor at the Oujda court of appeal",
     "tizaoui_country" => "Morocco",
 
     "emran_name" => "Omran Najjar",
@@ -391,6 +395,12 @@ return [
     "tiamiyou_name" => "Tiamiyou Radji",
     "tiamiyou_title" => "CEO - Senegal Flying Labs",
     "tiamiyou_country" => "Senegal",
+
+    "patronage_unesco1" =>"The AFRIQ'AI Institute, in collaboration with Mohammed Premier University, the Oriental Region, the Anna Lindh Foundation, the Europ'IA Institute and the Maison de l'Intelligence Artificielle, has the honour of organising, under the patronage of UNESCO, the first African-European Symposium on the Responsible Governance of Artificial Intelligence.",
+    "patronage_unesco2" =>"This prestigious event will take place on 28 and 29 November 2024, on the Campus of Knowledge at Mohammed Premier University.",
+    "presentation_unesco_p1" => "UNESCO, or the United Nations Educational, Scientific and Cultural Organization, is a specialized agency of the United Nations founded in 1945. Its mandate is to promote peace, social justice, human rights and security through international cooperation in the fields of education, culture, natural and social sciences, and communication. ",
+    "presentation_unesco_p2" => "UNESCO works to strengthen the capacity of countries to develop sustainable policies in these areas, by promoting access to education, the protection of cultural heritage and freedom of expression. It is also responsible for the World Heritage List, which identifies sites of outstanding universal value, ensuring their preservation for future generations.",
+
 
     "semplici_name" => "Stefano Semplici",
     "semplici_title" => "Professor of Social ethics, University of Rome 'Tor Vergata'",
@@ -540,7 +550,16 @@ return [
     "aissaoui_name" => "Karima Aissaoui",
     "aissaoui_title" => "Professor Mohammed I University",
     "aissaoui_country" => "Morocco",
-    
+   
+    "mehdi_name" => "Mounir Mehdi",
+    "mehdi_title" => "Professor at Mohammed V University, Rabat",
+    "mehdi_country" => "Morocco",
+
+    "zouhir_name" => "Sara Zouhir",
+    "zouhir_title" => "Magistrate, Professor, Author , PhD in Law",
+    "zouhir_country" => "Morocco",
+
+
     "slimani_name" => "Ilham Slimani",
     "slimani_title" => "Professor Mohammed I University",
     "slimani_country" => "Morocco",
@@ -597,19 +616,25 @@ return [
     "ai_house" => "MIA",
     "ai_house_description" => "During AI Week in 2022, the MIA was inaugurated at Mohammed Premier University. It is the first franchise of the Alpes Maritimes AI House in Africa, and supports the region's digital transformation by acting as a space for AI awareness and understanding.",
     "europia_description" => "EuropIA Institute, through its conferences, articles, and seminars, highlights the need to question AI, its benefits, and its utility while also raising awareness of potentially dangerous drifts. EuropIA is convinced that developing multidisciplinary AI study programs, investing in youth education, and promoting technology culture is more than just a technical asset for a nation—it's industrial humanism!",
-    "panel_universities" => "Universities Panel",
-    "debate_anna_lindh" => "Debate Anna Lindh Foundation",
+    "panel_universities" => "AI and universities round table<i class='text-danger'>*</i>",
+    "debate_anna_lindh" => "Debate Anna Lindh Foundation<i class='text-danger'>*</i>",
     "panel_ia_attractiveness" => "AI and Territorial Attractiveness Panel",
-    "panel_afriq_ai" => "Panel Afriq'AI et World Speech Day",
+    "panel_afriq_ai" => "Afriq'AI and World Speech Day round table<i class='text-danger'>*</i>",
     "conferences_prestige" => "Prestige Conferences",
     "workshops_companies" => "Panel Entrepreneurship in the age of AI",
     "panel_flying_lab" => "Flying Lab Panel",
     "session_posters" => "Poster Session",
-    "panel_ai_for_all" => "Round Table:  AI and future prospects",
+    "panel_ai_for_all" => "Round Table:  AI and future prospects<i class='text-danger'>*</i>",
     "panel_women_in_ai" => "Women in AI Panel",
     "panel_gouvernance" => "Responsible AI Governance",
-    "AI_Corner" => "AI Corner Training",
-    "dialogue_med_eb" => "MED-EB Informal Dialogue ",
+    "AI_Corner" => "AI Corner Training<i class='text-danger'>*</i>",
+    "dialogue_med_eb" => "MED-EB Informal Dialogue<i class='text-danger'>*</i>",
+
+    "debate_AFD_ethique" => "Euro-Med intercultural cooperation on ethics Panel",
+    "debate_AFD_prejuge" => "Prejudice in the development of Euro-Med AI Panel",
+    "debate_AFD_base" => "Inclusive Euro-Med base for access to AI Panel ",
+    "debate_AFD_pratique" => "Implementation of inclusive AI practices for Euro-Med Panel",
+
     "available_soon" => "Available Soon",
     "poster_session" => "A special poster presentation session will be organized to offer researchers the opportunity to present, share, and showcase their work in the field of Artificial Intelligence (AI).",
     "posters_may_show" => "The posters may present a wide range of topics, including:",
@@ -621,7 +646,7 @@ return [
     "ethics_of_ai" => "<strong>AI Ethics</strong> and the societal impact of AI technologies;",
     "governance_of_ai" => "<strong>AI Governance</strong> with innovative approaches, policies, and experiments.",
     "encouraged_case_studies" => "We also encourage contextualized, transferable case studies, as well as best practices to share.",
-    "submit_poster" => "To submit your poster, please send a title and a 400-word abstract (in English, French or Arabic) to the following email: <strong>saeintelligenceartificielle@gmail.com</strong> by <strong>midnight, November 10, 2024</strong>.",
+    "submit_poster" => "To submit your poster, please send a title and a 400-word abstract (in English, French or Arabic) to the following email: <strong>saeintelligenceartificielle@gmail.com</strong> by <strong>midnight, November 15, 2024</strong>.",
     "all_proposals_reviewed" => "All proposals will be examined by a scientific committee, and a prize will be awarded to the best poster. Selected candidates will be asked to print their posters in A0 format (portrait orientation).",
     "schedule_heading" => "Schedule",
     
@@ -629,7 +654,7 @@ return [
     "call_launch_date" => "<span style='color: #0b5394;'>October 09, 2024</span>",
     "submission_deadline" => "<span style='color: #0b5394;'>Abstract submission deadline</span>",
     "submission_deadline_date" => "<span style='color: #0b5394;'>October 25, 2024</span>",
-    "submission_new_deadline_date" => "<span style='color: #0b5394;'>November 10, 2024</span>",
+    "submission_new_deadline_date" => "<span style='color: #0b5394;'>November 15, 2024</span>",
     "response_authors" => "<span style='color: #0b5394;'>Feedback to authors</span>",
     "response_authors_date" => "<span style='color: #0b5394;'>November 20</span>",
     "sae_ia" => "<span style='color: #0b5394;'>SAE'IA</span>",

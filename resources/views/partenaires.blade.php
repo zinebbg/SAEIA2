@@ -44,8 +44,8 @@
                     </a>
                 </div>
                 <div class="column card">
-                    <a href="https://ziwig.com/">
-                    <img src="{{ asset('assets/ziwig.png') }}" alt="ziwig">
+                    <a href="https://iamai-club.com/">
+                    <img src="{{ asset('assets/iamai1.jpeg') }}" alt="iamai club">
                     </a>
                 </div>
               </div>
@@ -66,10 +66,11 @@
                     </a>
                 </div>
                 <div class="column card">
-                    <a href="https://iamai-club.com/">
-                    <img src="{{ asset('assets/iamai1.jpeg') }}" alt="iamai club">
+                    <a href="https://ziwig.com/">
+                    <img src="{{ asset('assets/ziwig.png') }}" alt="ziwig">
                     </a>
                 </div>
+                
               </div>
               <div class="row">
                 <div class="column card">

@@ -26,14 +26,15 @@
             <li class="nav-item dropdown">
               <a class="nav-link" href="/">{{ __('messages.home') }}</a>
             </li>
-            <li class="nav-item dropdown">
-              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <li class="navbar-nav">
+              <!--<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                   {{ __('messages.register') }}
               </a>
               <ul class="dropdown-menu">
                 <li><a class="dropdown-item" href="/inscription">{{ __('messages.participant_head') }}</a></li>
                 <li><a class="dropdown-item" href="/conferencier">{{ __('messages.speaker_head') }}</a></li>
-              </ul>
+              </ul>-->
+              <a class="nav-link" href="/inscription"> {{ __('messages.register') }}</a>
             </li>
             <li class="nav-item dropdown">
               <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">

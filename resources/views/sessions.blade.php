@@ -30,19 +30,15 @@
         <div class="row">
             <div class="column card">
                 <p>{!! __('messages.panel_universities') !!}</p>
-                <a href="#!"><button class="cta-button grise">{{ __('messages.available_soon') }}</button></a>
-            </div>
-            <div class="column card">
-                <p>{!! __('messages.debate_anna_lindh') !!}</p>
-                <a href="#!"><button class="cta-button grise">{{ __('messages.available_soon') }}</button></a>
+                <a href="#!"><button class="cta-button grise" style="font-size: 14px;">{{ __('messages.available_soon') }}</button></a>
             </div>
             <div class="column card">
                 <p>{{ __('messages.panel_ia_attractiveness') }}</p>
-                <a href="#!"><button class="cta-button grise">{{ __('messages.available_soon') }}</button></a>
+                <a href="#!"><button class="cta-button grise" style="font-size: 14px;">{{ __('messages.available_soon') }}</button></a>
             </div>
             <div class="column card">
-                <p>{{ __('messages.panel_afriq_ai') }}</p>
-                <a href="#!"><button class="cta-button grise">{{ __('messages.available_soon') }}</button></a>
+                <p>{!! __('messages.panel_afriq_ai') !!}</p>
+                <a href="#!"><button class="cta-button grise" style="font-size: 14px;">{{ __('messages.available_soon') }}</button></a>
 
                 <!-- <div>
                     <button type="button" class="btn btn-danger btn-override" style="font-size: 14px;" data-bs-toggle="modal" data-bs-target="#pdfModal_afriq_ai">{{ __('messages.learn_more') }}</button>
@@ -67,11 +63,10 @@
                 </div>
                 -->
             </div>
-        </div>
-        <div class="row">
             <div class="column card">
                 <p>{{ __('messages.conferences_prestige') }}</p>
-                <a href="#!"><button class="cta-button grise">{{ __('messages.available_soon') }}</button></a>
+                <br/>
+                <a href="#!"><button class="cta-button grise" style="font-size: 14px;">{{ __('messages.available_soon') }}</button></a>
 
                 <!--<div>
                     <button type="button" class="btn btn-danger btn-override" style="font-size: 14px;" data-bs-toggle="modal" data-bs-target="#pdfModal_prestige">{{ __('messages.learn_more') }}</button>
@@ -96,13 +91,58 @@
                 </div>
                 -->
             </div>
+        </div>
+        <div class="row">
+            <div class="column card">
+                <p>{!! __('messages.debate_AFD_ethique') !!}</p>
+                <a href="#!"><button class="cta-button grise" style="font-size: 14px;">{{ __('messages.available_soon') }}</button></a>
+                <p>{!! __('messages.debate_anna_lindh') !!}</p>
+            </div>
+            <div class="column card">
+                <p>{!! __('messages.debate_AFD_prejuge') !!}</p>
+                <a href="#!"><button class="cta-button grise" style="font-size: 14px;">{{ __('messages.available_soon') }}</button></a>
+                <p>{!! __('messages.debate_anna_lindh') !!}</p>
+            </div>
+            <div class="column card">
+                <p>{!! __('messages.debate_AFD_base') !!}</p>
+                <a href="#!"><button class="cta-button grise" style="font-size: 14px;">{{ __('messages.available_soon') }}</button></a>
+                <p>{!! __('messages.debate_anna_lindh') !!}</p>
+            </div>
+            <div class="column card">
+                <p>{!! __('messages.debate_AFD_pratique') !!}</p>
+                <a href="#!"><button class="cta-button grise" style="font-size: 14px;">{{ __('messages.available_soon') }}</button></a>
+                <p>{!! __('messages.debate_anna_lindh') !!}</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="column card">
+                <p>{{ __('messages.panel_gouvernance') }}</p>
+                <a href="#!"><button class="cta-button grise" style="font-size: 14px;">{{ __('messages.available_soon') }}</button></a>
+            </div>
+            <div class="column card">
+                <p>{!! __('messages.dialogue_med_eb') !!}</p>
+                <a href="#!"><button class="cta-button grise" style="font-size: 14px;">{{ __('messages.available_soon') }}</button></a>
+            </div>
+
             <div class="column card">
                 <p>{{ __('messages.workshops_companies') }}</p>
-                <a href="#!"><button class="cta-button grise">{{ __('messages.available_soon') }}</button></a>
+                <a href="#!"><button class="cta-button grise" style="font-size: 14px;">{{ __('messages.available_soon') }}</button></a>
+            </div>
+            
+            <div class="column card">
+                <p>{!! __('messages.panel_ai_for_all') !!}</p>
+                <a href="#!"><button class="cta-button grise" style="font-size: 14px;">{{ __('messages.available_soon') }}</button></a>
+            </div>
+        </div>
+        <div class="row">
+
+            <div class="column card">
+                <p>{!! __('messages.AI_Corner') !!}</p>
+                <a href="#!"><button class="cta-button grise" style="font-size: 14px;">{{ __('messages.available_soon') }}</button></a>
             </div>
             <div class="column card">
                 <p>{{ __('messages.panel_flying_lab') }}</p>
-                <a href="#!"><button class="cta-button grise">{{ __('messages.available_soon') }}</button></a>
+                <a href="#!"><button class="cta-button grise" style="font-size: 14px;">{{ __('messages.available_soon') }}</button></a>
 
                 <!--<div>
                     <button type="button" class="btn btn-danger btn-override" style="font-size: 14px;" data-bs-toggle="modal" data-bs-target="#pdfModal_flying_lab">{{ __('messages.learn_more') }}</button>
@@ -130,24 +170,6 @@
             <div class="column card">
                 <p>{{ __('messages.session_posters') }}</p>
                 <a href="/poster"><button class="btn btn-danger btn-override" style="font-size: 14px;">{{ __('messages.learn_more') }}</button></a>
-            </div>
-        </div>
-        <div class="row">
-            <div class="column card">
-                <p>{!! __('messages.panel_ai_for_all') !!}</p>
-                <a href="#!"><button class="cta-button grise">{{ __('messages.available_soon') }}</button></a>
-            </div>
-            <div class="column card">
-                <p>{{ __('messages.panel_gouvernance') }}</p>
-                <a href="#!"><button class="cta-button grise">{{ __('messages.available_soon') }}</button></a>
-            </div>
-            <div class="column card">
-                <p>{!! __('messages.dialogue_med_eb') !!}</p>
-                <a href="#!"><button class="cta-button grise">{{ __('messages.available_soon') }}</button></a>
-            </div>
-            <div class="column card">
-                <p>{!! __('messages.AI_Corner') !!}</p>
-                <a href="#!"><button class="cta-button grise">{{ __('messages.available_soon') }}</button></a>
             </div>
         </div>
         </div>

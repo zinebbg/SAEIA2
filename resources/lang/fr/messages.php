@@ -230,7 +230,7 @@ return [
     "kritikos_title_1" => "Directorat général pour la recherche et l'innovation",
     "kritikos_title_2" => "Commission européenne",
     "marco_name" => "Marco Landi",
-    "marco_title" => "Président EuropIA Ancien Numéro 1 d'apple monde",
+    "marco_title" => "Président EuropIA, Ancien Numéro 1 d'Apple monde",
     "marco_country" => "Italie",
 
     "yahya_name" => "Yahya EL MIR",
@@ -289,6 +289,10 @@ return [
     "bougroun_name" => "Zineb Bougroun",
     "bougroun_title" => "Professeur Université Mohammed Ier",
     "bougroun_country" => "Maroc",
+
+    "mrabet_name" => "Radouane Mrabet ",
+    "mrabet_title" => "Professeur émérite à l'Université Mohamed V",
+    "mrabet_country" => "Maroc",
 
     
     "elfarissi_name" => "Ilhame El Farissi",
@@ -415,7 +419,7 @@ return [
     "aalya_country" => "Maroc",
 
     "tizaoui_name" => "Fethallah Tizaoui ",
-    "tizaoui_title" => "Juge et conseiller à la cour d'appel de oujda",
+    "tizaoui_title" => "Juge et conseiller à la cour d'appel d'Oujda",
     "tizaoui_country" => "Maroc",
 
     "ktiouet_name" => "Jamal Eddine Ktiouet",
@@ -424,7 +428,7 @@ return [
 
     "guessous_name"=>"Nouzha Guessous",
     "guessous_title" => "Chercheuse et consultante en bioéthique et droits humains",
-    "guessous_country" => "Morocco",
+    "guessous_country" => "Maroc",
     
     "kadmiri_name" => "Nadia El-Kadmiri",
     "kadmiri_title" => "Présidente de l'Association Marocaine de Recherche et d'Éthique",
@@ -542,6 +546,14 @@ return [
     "emharraf_title" => "Professeur Université Mohammed Ier",
     "emharraf_country" => "Maroc",
 
+    "mehdi_name" => "Mounir Mehdi",
+    "mehdi_title" => "Professeur à l'Université Mohammed V de Rabat",
+    "mehdi_country" => "Maroc",
+
+    "zouhir_name" => "Sara Zouhir",
+    "zouhir_title" => "Magistrat, Professeur, Auteur, Docteur en droit",
+    "zouhir_country" => "Maroc",
+
     "badaoui_name" => "Mohammed Badaoui",
     "badaoui_title" => "Professeur Université Mohammed Ier",
     "badaoui_country" => "Maroc",
@@ -601,7 +613,7 @@ return [
     "panel_universities" => "Table ronde IA et Universités<i class='text-danger'>*</i>",
     "debate_anna_lindh" => "Débat Fondation Anna Lindh<i class='text-danger'>*</i>",
     "panel_ia_attractiveness" => "Panel IA et attractivité territoriale",
-    "panel_afriq_ai" => "Table ronde Afriq'AI et World Speech Day",
+    "panel_afriq_ai" => "Table ronde Afriq'AI et World Speech Day<i class='text-danger'>*</i>",
     "conferences_prestige" => "Conférences Prestiges",
     "workshops_companies" => "Panel l'entreprenariat à l'ère de l'IA",
     "panel_flying_lab" => "Panel Flying Lab",
@@ -622,14 +634,14 @@ return [
     "ethics_of_ai" => "<span style='font-weight: bold;'>Éthique de l'IA</span> et impact sociétal des technologies IA ;",
     "governance_of_ai" => "<span style='font-weight: bold;'>Gouvernance de l'IA,</span> avec des approches innovantes, des dispositifs et des expérimentations.",
     "encouraged_case_studies" => "Nous encourageons aussi les études de cas contextualisées, transposables, ainsi que les bonnes pratiques à partager.",
-    "submit_poster" => "Pour soumettre votre poster, veuillez envoyer un titre et un résumé de 400 mots (en anglais, en français ou en arabe) à l'adresse suivante : <span style='font-weight: bold;'>saeintelligenceartificielle@gmail.com</span>, avant le <span style='font-weight: bold;'>10 Novembre 2024 à minuit</span>.",
+    "submit_poster" => "Pour soumettre votre poster, veuillez envoyer un titre et un résumé de 400 mots (en anglais, en français ou en arabe) à l'adresse suivante : <span style='font-weight: bold;'>saeintelligenceartificielle@gmail.com</span>, avant le <span style='font-weight: bold;'>15 Novembre 2024 à minuit</span>.",
     "all_proposals_reviewed" => "Toutes les propositions seront examinées par un comité scientifique, et un prix sera décerné au meilleur poster. Les candidats sélectionnés devront imprimer leurs posters au format A0 (orientation portrait).",
     "schedule_heading" => "Calendrier",
     "call_launch" => "<span style='color: #0b5394;'>Lancement de l'appel à contribution</span>",
     "call_launch_date" => "<span style='color: #0b5394;'>09 Octobre 2024</span>",
     "submission_deadline" => "<span style='color: #0b5394;'>Date limite de soumission des résumés</span>",
     "submission_deadline_date" => "<span style='color: #0b5394;'>25 Octobre 2024</span>",
-    "submission_new_deadline_date" => "<span style='color: #0b5394;'>10 Novembre 2024</span>",
+    "submission_new_deadline_date" => "<span style='color: #0b5394;'>15 Novembre 2024</span>",
     "response_authors" => "<span style='color: #0b5394;'>Réponses aux auteurs</span>",
     "response_authors_date" => "<span style='color: #0b5394;'>20 Novembre</span>",
     "sae_ia" => "<span style='color: #0b5394;'>SAE'IA</span>",
@@ -641,7 +653,18 @@ return [
     "pass_vip2" => "<span style='color: #0b5394;'>Pass Elite</span>",
     "learn_more2" => "savoir plus sur les différents accès des Pass",
 
-"hero_title2" => "Soutenez l'innovation pour demain",
+    "debate_AFD_ethique" => "Panel coopération interculturelle  Euro-Med sur l’éthique",
+    "debate_AFD_prejuge" => "Panel les préjugés dans le développement de l’IA Euro-Med",
+    "debate_AFD_base" => "Panel base Euro-Med inclusive pour l’accès à l’IA ",
+    "debate_AFD_pratique" => "Panel mise en œuvre de pratiques inclusives d’IA pour Euro-Med ",
+
+    "patronage_unesco1" =>"L'Institut AFRIQ'AI, en collaboration avec l'Université Mohammed Premier, la Région de l'Oriental, la Fondation Anna Lindh, l'Institut Europ'IA et la Maison de l'Intelligence Artificielle, a l'honneur d'organiser, sous le patronage de l'UNESCO, le premier Symposium Africo-Européen sur la gouvernance responsable de l'Intelligence Artificielle. ",
+    "patronage_unesco2" =>"Cet événement prestigieux se déroulera les 28 et 29 novembre 2024, au sein du Campus du Savoir de l'Université Mohammed Premier.",
+    "presentation_unesco_p1" => "L'UNESCO, ou Organisation des Nations Unies pour l'éducation, la science et la culture, est une agence spécialisée des Nations Unies fondée en 1945. Son mandat est de promouvoir la paix, la justice sociale, les droits de l’homme et la sécurité à travers la coopération internationale dans les domaines de l'éducation, de la culture, des sciences naturelles et sociales, et de la communication. ",
+    "presentation_unesco_p2" => "L’UNESCO œuvre pour renforcer les capacités des pays à développer des politiques durables dans ces domaines, en favorisant l’accès à l’éducation, la protection du patrimoine culturel, et la liberté d’expression. Elle est également responsable de la liste du patrimoine mondial, qui répertorie les sites ayant une valeur universelle exceptionnelle, garantissant ainsi leur préservation pour les générations futures.",
+
+
+   "hero_title2" => "Soutenez l'innovation pour demain",
     "price_ht" => "Prix HT",
     "gold" => "Gold",
     "silver" => "Silver",
