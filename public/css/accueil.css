@@ -8,7 +8,7 @@
     --primary-color: #137dc7; /* Define the primary color */
 }
 body {
-    background-color: #f4f4f4;
+    background-image: url("../assets/111.jpg");
     overflow-x: hidden;
 }
 
@@ -32,6 +32,14 @@ body {
     border: red 1px solid;
 } */
 
+@media screen and (max-width: 768px) { /* Adjust max-width as needed */
+    .myVideo {
+        display: none;
+    }
+    .hero-overlay {
+        display: none;
+    }
+}
 
 @media screen and (min-width: 992px) {
     .mobile_nav{
@@ -250,7 +258,7 @@ nav ul li a {
 
     /* Keep the language switcher and other nav items centered */
     .navbar-nav {
-        text-align: center;
+        text-align: left;
     }
 
     .navbar-nav .nav-item {
