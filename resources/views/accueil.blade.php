@@ -20,7 +20,7 @@
     <!-- Video Background with Hero Content -->
     <div class="video-background">
         <!-- Video -->
-        <video id="myVideo" width="100%" autoplay loop muted>
+        <video class="myVideo" width="100%" autoplay loop muted>
             <source src="{{ asset('videos/SeaIA2.mp4') }}" type="video/mp4" />
         </video>
 

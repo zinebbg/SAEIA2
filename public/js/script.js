@@ -16,7 +16,11 @@ $(document).ready(function () {
     }
     
   });
-  
+  $('.navbar-toggler-icon').click(function () {
+      $('#header_one').css('background-color','white');
+      $('.nav-link').addClass('nav-link-dark');
+      $('span.i_place_time').addClass('i_black');
+    });
 
 
 });
