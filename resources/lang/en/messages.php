@@ -396,8 +396,8 @@ return [
     "tiamiyou_title" => "CEO - Senegal Flying Labs",
     "tiamiyou_country" => "Senegal",
 
-    "patronage_unesco1" =>"The AFRIQ'AI Institute, in collaboration with Mohammed Premier University, the Oriental Region, the Anna Lindh Foundation, the Europ'IA Institute and the Maison de l'Intelligence Artificielle, has the honour of organising, under the patronage of UNESCO, the first African-European Symposium on the Responsible Governance of Artificial Intelligence.",
-    "patronage_unesco2" =>"This prestigious event will take place on 28 and 29 November 2024, on the Campus of Knowledge at Mohammed Premier University.",
+    "patronage_unesco1" =>"Organised by Mohammed Premier University, Afriq'AI, the Anna Lindh Foundation, EuropIA and the Maison de l'AI, with the support of the European Commission and under the patronage of UNESCO, the first African-European Symposium on the Responsible Governance of Artificial Intelligence will be held on 28 and 29 November 2024, at Mohammed Premier University's Campus du Savoir.",
+    "patronage_unesco2" =>"The symposium will bring together artificial intelligence experts, policy-makers, researchers and civil society players from Africa and Europe. Together, they will reflect on how to ensure ethical and inclusive governance of AI, so that this technological revolution does not become a divide but a lever of opportunities for all.",
     "presentation_unesco_p1" => "UNESCO, or the United Nations Educational, Scientific and Cultural Organization, is a specialized agency of the United Nations founded in 1945. Its mandate is to promote peace, social justice, human rights and security through international cooperation in the fields of education, culture, natural and social sciences, and communication. ",
     "presentation_unesco_p2" => "UNESCO works to strengthen the capacity of countries to develop sustainable policies in these areas, by promoting access to education, the protection of cultural heritage and freedom of expression. It is also responsible for the World Heritage List, which identifies sites of outstanding universal value, ensuring their preservation for future generations.",
 
@@ -526,6 +526,10 @@ return [
     "belkasmi_title" => "Professor Mohammed I University",
     "belkasmi_country" => "Morocco",
 
+    "hdadi_name" => "Jamal Hadadi",
+    "hdadi_title" => "Professor Mohammed I University",
+    "hdadi_country" => "Morocco",
+
     "saber_name" => "Mohammed Saber",
     "saber_title" => "Professor Mohammed I University",
     "saber_country" => "Morocco",
@@ -627,6 +631,7 @@ return [
     "panel_ai_for_all" => "Round Table:  AI and future prospects<i class='text-danger'>*</i>",
     "panel_women_in_ai" => "Women in AI Panel",
     "panel_gouvernance" => "Responsible AI Governance",
+    "institution_ia"=>"Non-governmental institutions and AI governance",
     "AI_Corner" => "AI Corner Training<i class='text-danger'>*</i>",
     "dialogue_med_eb" => "MED-EB Informal Dialogue<i class='text-danger'>*</i>",
 

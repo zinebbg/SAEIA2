@@ -54,7 +54,7 @@
             <p>{{ __('messages.patronage_unesco2') }}</p>
         </div>
         <div class="right-content">
-            <img src="{{ asset('assets/unesco.png') }}" alt="UNESCO">
+            <img src="{{ asset('assets/unesco.png') }}" style="width: min-content;" alt="UNESCO">
         </div>
     </section>
 

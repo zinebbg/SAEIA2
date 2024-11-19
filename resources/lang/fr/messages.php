@@ -538,6 +538,10 @@ return [
     "belkasmi_title" => "Professeur Université Mohammed Ier",
     "belkasmi_country" => "Maroc",
 
+    "hdadi_name" => "Jamal Hadadi",
+    "hdadi_title" => "Professeur Université Mohammed Ier",
+    "hdadi_country" => "Maroc",
+
     "saber_name" => "Mohammed Saber",
     "saber_title" => "Professeur Université Mohammed Ier",
     "saber_country" => "Maroc",
@@ -621,6 +625,7 @@ return [
     "panel_ai_for_all" => "Table Ronde : IA et perspectives futures<i class='text-danger'>*</i>",
     "panel_women_in_ai" => "Panel IA au féminin",
     "panel_gouvernance" => "Gouvernance Responsable de l’IA",
+    "institution_ia"=>"Institutions non gouvernementales et la gouvernance de l’IA",
     "dialogue_med_eb" => "Dialogue Informel MED-EB<i class='text-danger'>*</i>",
     "AI_Corner" => "AI Corner Training<i class='text-danger'>*</i>",
     "available_soon" => "Bientôt disponible",
@@ -658,8 +663,8 @@ return [
     "debate_AFD_base" => "Panel base Euro-Med inclusive pour l’accès à l’IA ",
     "debate_AFD_pratique" => "Panel mise en œuvre de pratiques inclusives d’IA pour Euro-Med ",
 
-    "patronage_unesco1" =>"L'Institut AFRIQ'AI, en collaboration avec l'Université Mohammed Premier, la Région de l'Oriental, la Fondation Anna Lindh, l'Institut Europ'IA et la Maison de l'Intelligence Artificielle, a l'honneur d'organiser, sous le patronage de l'UNESCO, le premier Symposium Africo-Européen sur la gouvernance responsable de l'Intelligence Artificielle. ",
-    "patronage_unesco2" =>"Cet événement prestigieux se déroulera les 28 et 29 novembre 2024, au sein du Campus du Savoir de l'Université Mohammed Premier.",
+    "patronage_unesco1" =>"Organisé par l’Université Mohammed Premier, Afriq’AI, la Fondation Anna Lindh, EuropIA, et la Maison de l’IA, avec le soutien de la Commission européenne et sous le patronage de l’UNESCO, le premier Symposium Africo-Européen sur la gouvernance responsable de l’intelligence artificielle se tiendra les 28 et 29 novembre 2024, au Campus du Savoir de l’Université Mohammed Premier.",
+    "patronage_unesco2" =>"Ce symposium rassemblera des experts en intelligence artificielle, des décideurs politiques, des chercheurs, et des acteurs de la société civile venus d'Afrique et d'Europe. Ensemble, ils réfléchiront aux moyens de garantir une gouvernance éthique et inclusive de l'IA, pour que cette révolution technologique ne devienne pas une fracture mais un levier d'opportunités pour tous.",
     "presentation_unesco_p1" => "L'UNESCO, ou Organisation des Nations Unies pour l'éducation, la science et la culture, est une agence spécialisée des Nations Unies fondée en 1945. Son mandat est de promouvoir la paix, la justice sociale, les droits de l’homme et la sécurité à travers la coopération internationale dans les domaines de l'éducation, de la culture, des sciences naturelles et sociales, et de la communication. ",
     "presentation_unesco_p2" => "L’UNESCO œuvre pour renforcer les capacités des pays à développer des politiques durables dans ces domaines, en favorisant l’accès à l’éducation, la protection du patrimoine culturel, et la liberté d’expression. Elle est également responsable de la liste du patrimoine mondial, qui répertorie les sites ayant une valeur universelle exceptionnelle, garantissant ainsi leur préservation pour les générations futures.",
 

@@ -28,30 +28,9 @@
     <section class="intervenants-section">
     <div class="container">
         <div class="row">
-            <div class="column card">
-                <p>{!! __('messages.panel_universities') !!}</p>
-                <div>
-                    <button type="button" class="btn btn-danger btn-override" style="font-size: 14px;" data-bs-toggle="modal" data-bs-target="#pdfModal_universities">{{ __('messages.learn_more') }}</button>
-                </div>
-                <div class="modal fade" id="pdfModal_universities" tabindex="-1" aria-labelledby="pdfModalLabel_universities" aria-hidden="true">
-                    <div class="modal-dialog modal-dialog-centered modal-lg">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <h5 class="modal-title" id="pdfModalLabel_universities">{!! __('messages.panel_universities') !!}</h5>
-                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                            </div>
-                            <div class="modal-body">
-                                <iframe src="{{ asset('assets/sessions_pdf/Table_Ronde_2_IA_Universites.pdf') }}" width="100%" height="500px"></iframe>
-                            </div>
-                            <div class="modal-footer">
-                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="column card">
+        <div class="column card">
                 <p>{{ __('messages.panel_ia_attractiveness') }}</p>
+                <br/>
                 <div>
                     <button type="button" class="btn btn-danger btn-override" style="font-size: 14px;" data-bs-toggle="modal" data-bs-target="#pdfModal_Territorial_Attractiveness">{{ __('messages.learn_more') }}</button>
                 </div>
@@ -72,7 +51,143 @@
                     </div>
                 </div>
             </div>
+            
             <div class="column card">
+                <p>{{ __('messages.panel_gouvernance') }}</p>
+                <br/>
+                <div>
+                    <button type="button" class="btn btn-danger btn-override" style="font-size: 14px;" data-bs-toggle="modal" data-bs-target="#pdfModal_gouvernance">{{ __('messages.learn_more') }}</button>
+                </div>
+                <div class="modal fade" id="pdfModal_gouvernance" tabindex="-1" aria-labelledby="pdfModalLabel_gouvernance" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered modal-lg">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="pdfModalLabel_gouvernance">{!! __('messages.panel_gouvernance') !!}</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <iframe src="{{ asset('assets/sessions_pdf/Panel_B_Gouvernance_Resonsable_de_IA.pdf') }}" width="100%" height="500px"></iframe>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="column card">
+                <p>{{ __('messages.workshops_companies') }}</p>
+                <br/>
+                <div>
+                    <button type="button" class="btn btn-danger btn-override" style="font-size: 14px;" data-bs-toggle="modal" data-bs-target="#pdfModal_workshops_companies">{{ __('messages.learn_more') }}</button>
+                </div>
+                <div class="modal fade" id="pdfModal_workshops_companies" tabindex="-1" aria-labelledby="pdfModalLabel_workshops_companies" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered modal-lg">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="pdfModalLabel_workshops_companies">{!! __('messages.workshops_companies') !!}</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <iframe src="{{ asset('assets/sessions_pdf/Panel_D_entrepreunariat_IA.pdf') }}" width="100%" height="500px"></iframe>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="column card">
+                <p>{{ __('messages.institution_ia') }}</p>
+                <a href="#!"><button class="cta-button grise" style="font-size: 14px;">{{ __('messages.available_soon') }}</button></a>
+                <!--
+                <div>
+                    <button type="button" class="btn btn-danger btn-override" style="font-size: 14px;" data-bs-toggle="modal" data-bs-target="#pdfModal_institution_ia">{{ __('messages.learn_more') }}</button>
+                </div>
+                <div class="modal fade" id="pdfModal_institution_ia" tabindex="-1" aria-labelledby="pdfModalLabel_institution_ia" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered modal-lg">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="pdfModalLabel_institution_ia">{!! __('messages.institution_ia') !!}</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <iframe src="{{ asset('assets/sessions_pdf/institution_ia.pdf') }}" width="100%" height="500px"></iframe>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>-->
+            </div>            
+        </div>
+        <div class="row">
+
+<div class="column card">
+        <p>{{ __('messages.conferences_prestige') }}</p>
+        <div>
+        <button type="button" class="btn btn-danger btn-override" style="font-size: 14px;" data-bs-toggle="modal" data-bs-target="#pdfModal_prestige">{{ __('messages.learn_more') }}</button>
+        </div>      
+        <div class="modal fade" id="pdfModal_prestige" tabindex="-1" aria-labelledby="pdfModalLabel_prestige" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="pdfModalLabel_prestige">{{ __('messages.conferences_prestige') }}</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <iframe src="{{ asset('assets/sessions_pdf/Prestige_Conf.pdf') }}" width="100%" height="500px"></iframe>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+    <div class="column card">
+        <p>{!! __('messages.AI_Corner') !!}</p>
+        <a href="#!"><button class="cta-button grise" style="font-size: 14px;">{{ __('messages.available_soon') }}</button></a>
+    </div>
+    <div class="column card">
+        <p>{{ __('messages.panel_flying_lab') }}</p>
+        <a href="#!"><button class="cta-button grise" style="font-size: 14px;">{{ __('messages.available_soon') }}</button></a>
+
+        <!--<div>
+            <button type="button" class="btn btn-danger btn-override" style="font-size: 14px;" data-bs-toggle="modal" data-bs-target="#pdfModal_flying_lab">{{ __('messages.learn_more') }}</button>
+        </div>-->
+
+        <!-- Modal for PDF 
+        <div class="modal fade" id="pdfModal_flying_lab" tabindex="-1" aria-labelledby="pdfModalLabel_flying_lab" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="pdfModalLabel_flying_lab">{{ __('messages.panel_flying_lab') }}</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <iframe src="{{ asset('assets/sessions_pdf/flying_lab.pdf') }}" width="100%" height="500px"></iframe>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        -->
+    </div>
+    <div class="column card">
+        <p>{{ __('messages.session_posters') }}</p>
+        <a href="/poster"><button class="btn btn-danger btn-override" style="font-size: 14px;">{{ __('messages.learn_more') }}</button></a>
+    </div>
+</div>
+        <div class="row">
+       
+        <div class="column card">
                 <p>{!! __('messages.panel_afriq_ai') !!}</p>
 
                 <div>
@@ -99,49 +214,19 @@
                 
             </div>
             <div class="column card">
-                <p>{{ __('messages.conferences_prestige') }}</p>
-                <br/>
-                <a href="#!"><button class="cta-button grise" style="font-size: 14px;">{{ __('messages.available_soon') }}</button></a>
-
-                <!--<div>
-                    <button type="button" class="btn btn-danger btn-override" style="font-size: 14px;" data-bs-toggle="modal" data-bs-target="#pdfModal_prestige">{{ __('messages.learn_more') }}</button>
-                </div>
-
-                
-                <div class="modal fade" id="pdfModal_prestige" tabindex="-1" aria-labelledby="pdfModalLabel_prestige" aria-hidden="true">
-                    <div class="modal-dialog modal-dialog-centered modal-lg">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <h5 class="modal-title" id="pdfModalLabel_prestige">{{ __('messages.conferences_prestige') }}</h5>
-                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                            </div>
-                            <div class="modal-body">
-                                <iframe src="{{ asset('assets/sessions_pdf/prestige.pdf') }}" width="100%" height="500px"></iframe>
-                            </div>
-                            <div class="modal-footer">
-                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                -->
-            </div>
-        </div>
-        <div class="row">
-            <div class="column card">
-                <p>{{ __('messages.panel_gouvernance') }}</p>
+                <p>{!! __('messages.panel_universities') !!}</p>
                 <div>
-                    <button type="button" class="btn btn-danger btn-override" style="font-size: 14px;" data-bs-toggle="modal" data-bs-target="#pdfModal_gouvernance">{{ __('messages.learn_more') }}</button>
+                    <button type="button" class="btn btn-danger btn-override" style="font-size: 14px;" data-bs-toggle="modal" data-bs-target="#pdfModal_universities">{{ __('messages.learn_more') }}</button>
                 </div>
-                <div class="modal fade" id="pdfModal_gouvernance" tabindex="-1" aria-labelledby="pdfModalLabel_gouvernance" aria-hidden="true">
+                <div class="modal fade" id="pdfModal_universities" tabindex="-1" aria-labelledby="pdfModalLabel_universities" aria-hidden="true">
                     <div class="modal-dialog modal-dialog-centered modal-lg">
                         <div class="modal-content">
                             <div class="modal-header">
-                                <h5 class="modal-title" id="pdfModalLabel_gouvernance">{!! __('messages.panel_gouvernance') !!}</h5>
+                                <h5 class="modal-title" id="pdfModalLabel_universities">{!! __('messages.panel_universities') !!}</h5>
                                 <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                             </div>
                             <div class="modal-body">
-                                <iframe src="{{ asset('assets/sessions_pdf/Panel_B_Gouvernance_Resonsable_de_IA.pdf') }}" width="100%" height="500px"></iframe>
+                                <iframe src="{{ asset('assets/sessions_pdf/Table_Ronde_2_IA_Universites.pdf') }}" width="100%" height="500px"></iframe>
                             </div>
                             <div class="modal-footer">
                                 <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
@@ -150,6 +235,7 @@
                     </div>
                 </div>
             </div>
+      
             <div class="column card">
                 <p>{!! __('messages.dialogue_med_eb') !!}</p>
                 <div>
@@ -174,29 +260,6 @@
             </div>
 
             <div class="column card">
-                <p>{{ __('messages.workshops_companies') }}</p>
-                <div>
-                    <button type="button" class="btn btn-danger btn-override" style="font-size: 14px;" data-bs-toggle="modal" data-bs-target="#pdfModal_workshops_companies">{{ __('messages.learn_more') }}</button>
-                </div>
-                <div class="modal fade" id="pdfModal_workshops_companies" tabindex="-1" aria-labelledby="pdfModalLabel_workshops_companies" aria-hidden="true">
-                    <div class="modal-dialog modal-dialog-centered modal-lg">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <h5 class="modal-title" id="pdfModalLabel_workshops_companies">{!! __('messages.workshops_companies') !!}</h5>
-                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                            </div>
-                            <div class="modal-body">
-                                <iframe src="{{ asset('assets/sessions_pdf/Panel_D_entrepreunariat_IA.pdf') }}" width="100%" height="500px"></iframe>
-                            </div>
-                            <div class="modal-footer">
-                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="column card">
                 <p>{!! __('messages.panel_ai_for_all') !!}</p>
                 <div>
                     <button type="button" class="btn btn-danger btn-override" style="font-size: 14px;" data-bs-toggle="modal" data-bs-target="#pdfModal_ai_for_all">{{ __('messages.learn_more') }}</button>
@@ -217,54 +280,24 @@
                         </div>
                     </div>
                 </div>
-            </div>
+            </div> 
         </div>
+       
         <div class="row">
             <div class="column card">
                 <p>{!! __('messages.debate_AFD_ethique') !!}</p>
-                <a href="#!"><button class="cta-button grise" style="font-size: 14px;">{{ __('messages.available_soon') }}</button></a>
-                <p>{!! __('messages.debate_anna_lindh') !!}</p>
-            </div>
-            <div class="column card">
-                <p>{!! __('messages.debate_AFD_prejuge') !!}</p>
-                <a href="#!"><button class="cta-button grise" style="font-size: 14px;">{{ __('messages.available_soon') }}</button></a>
-                <p>{!! __('messages.debate_anna_lindh') !!}</p>
-            </div>
-            <div class="column card">
-                <p>{!! __('messages.debate_AFD_base') !!}</p>
-                <a href="#!"><button class="cta-button grise" style="font-size: 14px;">{{ __('messages.available_soon') }}</button></a>
-                <p>{!! __('messages.debate_anna_lindh') !!}</p>
-            </div>
-            <div class="column card">
-                <p>{!! __('messages.debate_AFD_pratique') !!}</p>
-                <a href="#!"><button class="cta-button grise" style="font-size: 14px;">{{ __('messages.available_soon') }}</button></a>
-                <p>{!! __('messages.debate_anna_lindh') !!}</p>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="column card">
-                <p>{!! __('messages.AI_Corner') !!}</p>
-                <a href="#!"><button class="cta-button grise" style="font-size: 14px;">{{ __('messages.available_soon') }}</button></a>
-            </div>
-            <div class="column card">
-                <p>{{ __('messages.panel_flying_lab') }}</p>
-                <a href="#!"><button class="cta-button grise" style="font-size: 14px;">{{ __('messages.available_soon') }}</button></a>
-
-                <!--<div>
-                    <button type="button" class="btn btn-danger btn-override" style="font-size: 14px;" data-bs-toggle="modal" data-bs-target="#pdfModal_flying_lab">{{ __('messages.learn_more') }}</button>
-                </div>-->
-
-                <!-- Modal for PDF 
-                <div class="modal fade" id="pdfModal_flying_lab" tabindex="-1" aria-labelledby="pdfModalLabel_flying_lab" aria-hidden="true">
+                <div>
+                <button type="button" class="btn btn-danger btn-override" style="font-size: 14px;" data-bs-toggle="modal" data-bs-target="#pdfModal_debate_AFD_ethique">{{ __('messages.learn_more') }}</button>
+                </div>      
+                <div class="modal fade" id="pdfModal_debate_AFD_ethique" tabindex="-1" aria-labelledby="pdfModalLabel_debate_AFD_ethique" aria-hidden="true">
                     <div class="modal-dialog modal-dialog-centered modal-lg">
                         <div class="modal-content">
                             <div class="modal-header">
-                                <h5 class="modal-title" id="pdfModalLabel_flying_lab">{{ __('messages.panel_flying_lab') }}</h5>
+                                <h5 class="modal-title" id="pdfModalLabel_debate_AFD_ethique">{{ __('messages.debate_AFD_ethique') }}</h5>
                                 <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                             </div>
                             <div class="modal-body">
-                                <iframe src="{{ asset('assets/sessions_pdf/flying_lab.pdf') }}" width="100%" height="500px"></iframe>
+                                <iframe src="{{ asset('assets/sessions_pdf/PANEL_E_Advancing_Euro-Med_intercultural_cooperation_on_AI_ethics.pdf') }}" width="100%" height="500px"></iframe>
                             </div>
                             <div class="modal-footer">
                                 <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
@@ -272,13 +305,80 @@
                         </div>
                     </div>
                 </div>
-                -->
+                <p>{!! __('messages.debate_anna_lindh') !!}</p>
             </div>
             <div class="column card">
-                <p>{{ __('messages.session_posters') }}</p>
-                <a href="/poster"><button class="btn btn-danger btn-override" style="font-size: 14px;">{{ __('messages.learn_more') }}</button></a>
+                <p>{!! __('messages.debate_AFD_prejuge') !!}</p>
+                <div>
+                <button type="button" class="btn btn-danger btn-override" style="font-size: 14px;" data-bs-toggle="modal" data-bs-target="#pdfModal_debate_AFD_prejuge">{{ __('messages.learn_more') }}</button>
+                </div>      
+                <div class="modal fade" id="pdfModal_debate_AFD_prejuge" tabindex="-1" aria-labelledby="pdfModalLabel_debate_AFD_prejuge" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered modal-lg">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="pdfModalLabel_debate_AFD_prejuge">{{ __('messages.debate_AFD_prejuge') }}</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <iframe src="{{ asset('assets/sessions_pdf/PANEL_F_Addressing_bias_in_Euro-Med_AI_development.pdf') }}" width="100%" height="500px"></iframe>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p>{!! __('messages.debate_anna_lindh') !!}</p>
+            </div>
+            <div class="column card">
+                <p>{!! __('messages.debate_AFD_base') !!}</p>
+                <div>
+                <button type="button" class="btn btn-danger btn-override" style="font-size: 14px;" data-bs-toggle="modal" data-bs-target="#pdfModal_debate_AFD_base">{{ __('messages.learn_more') }}</button>
+                </div>      
+                <div class="modal fade" id="pdfModal_debate_AFD_base" tabindex="-1" aria-labelledby="pdfModalLabel_debate_AFD_base" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered modal-lg">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="pdfModalLabel_debate_AFD_base">{{ __('messages.debate_AFD_base') }}</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <iframe src="{{ asset('assets/sessions_pdf/PANEL_H_Establishing_an_inclusive_Euro-Med_foundation_for_AI_access.pdf') }}" width="100%" height="500px"></iframe>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p>{!! __('messages.debate_anna_lindh') !!}</p>
+            </div>
+            <div class="column card">
+                <p>{!! __('messages.debate_AFD_pratique') !!}</p>
+                <div>
+                <button type="button" class="btn btn-danger btn-override" style="font-size: 14px;" data-bs-toggle="modal" data-bs-target="#pdfModal_debate_AFD_pratique">{{ __('messages.learn_more') }}</button>
+                </div>      
+                <div class="modal fade" id="pdfModal_debate_AFD_pratique" tabindex="-1" aria-labelledby="pdfModalLabel_debate_AFD_pratique" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered modal-lg">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="pdfModalLabel_debate_AFD_pratique">{{ __('messages.debate_AFD_pratique') }}</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <iframe src="{{ asset('assets/sessions_pdf/PANEL_I_Implementing_inclusive_AI_practices_for_Euro-Med_Social_Good.pdf') }}" width="100%" height="500px"></iframe>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p>{!! __('messages.debate_anna_lindh') !!}</p>
             </div>
         </div>
+
+
         </div>
     </div>
 </section>
