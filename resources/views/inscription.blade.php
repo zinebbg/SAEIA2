@@ -217,7 +217,7 @@
                     <div>
                         <label data-testid="dynamic-input-controllabel">{{ __('messages.pass_type') }}<i class="text-danger">*</i></label>
                     </div>
-                    <select class="form-control @error('pass_type') is-invalid @enderror" name="pass_type" >
+                    <select class="form-control @error('pass_type') is-invalid @enderror" name="pass_type" id="pass_type">
                         <option value="Pass Guest" selected>Pass Guest</option>
                         <option value="Pass Attendee">Pass Attendee</option>
                         <option value="Pass Premium">Pass Premium</option>
@@ -230,7 +230,7 @@
             </div>
 
             <!-- Transfer Photo -->
-            <div data-testid="dynamic-input-wrapper" class="element-form">
+            <div data-testid="dynamic-input-wrapper" class="element-form" id="virement-wrapper" style="display: none;">
                 <div data-testid="dynamic-input-formgroup" id="virement">
                     <div>
                         <label data-testid="dynamic-input-controllabel">{{ __('messages.transfer_photo') }}<i class="text-danger">*</i></label>
@@ -257,6 +257,27 @@
     </div>
 </section>
 
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const passTypeElement = document.getElementById('pass_type');
+        const virementWrapper = document.getElementById('virement-wrapper');
+
+        // Function to toggle visibility
+        const toggleVirement = () => {
+            if (passTypeElement.value === 'Pass Guest') {
+                virementWrapper.style.display = 'none';
+            } else {
+                virementWrapper.style.display = 'block';
+            }
+        };
+
+        // Initialize on page load
+        toggleVirement();
+
+        // Add event listener for change
+        passTypeElement.addEventListener('change', toggleVirement);
+    });
+</script>
 
  <!-- footer -->
     @include('partials.footer')
