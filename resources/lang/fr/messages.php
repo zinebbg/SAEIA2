@@ -22,6 +22,7 @@ return [
     "home" => "Accueil",
     "register" => "S'inscrire",
     "program" => "Programme",
+    "programPDF"=> "Programme PDF",
     "sessions_head" => "Sessions",
     "speakers_head" => "Intervenants",
     "speaker_head" => "Intervenant",
@@ -119,7 +120,7 @@ return [
     "pass_premium" => "Pass Premium",
     "pass_premium_price" => "400dh",
     "pass_vip" => "Pass Elite",
-    "pass_vip_price" => "1200dh",
+    "pass_vip_price" => "800dh",
 
     "participate_button" => "Participer",
     "hero_title_sub" => "Prenez part au Symposium",
@@ -246,7 +247,7 @@ return [
     "nagla_country" => "Égypte",
 
     
-    "karatzas_name" => "Isidoros Karatzas",
+    "karatzas_name" => "Dorian Karatzas",
     "karatzas_title" => "Conseiller principal, DG RTD",
     "karatzas_country" => "Commission Européenne",
 
@@ -467,7 +468,7 @@ return [
     "jerome_country" => "France",
 
     "vino_name" => "Vino Pillay",
-    "vino_title" => "Présidente, IWFCI SA",
+    "vino_title" => "Présidente: World Speech Day Women",
     "vino_country" => "Afrique du Sud",
 
     "thouraya_name" => "Thouraya Bouchamia",
@@ -505,6 +506,10 @@ return [
     "idrissi_name" => "Imane Idrissi",
     "idrissi_title" => "Office de la conformité, droit du numérique et éthique de l’IA",
     "idrissi_country" => "France",
+
+    "laayouni_name" => "Aziza Laayouni",
+    "laayouni_title" => "Journaliste présentatrice télé et animatrice radio sur 2m",
+    "laayouni_country" => "Maroc",
 
     "safae_name" => "Safae Guerbaoui",
     "safae_title" => "Chef service de la gestion des risques, préfecture Oujda angad",
@@ -621,6 +626,7 @@ return [
     "conferences_prestige" => "Conférences Prestiges",
     "workshops_companies" => "Panel l'entreprenariat à l'ère de l'IA",
     "panel_flying_lab" => "Panel Flying Lab",
+    "AI_prompt" => "AI prompt",
     "session_posters" => "Session Posters",
     "panel_ai_for_all" => "Table Ronde : IA et perspectives futures<i class='text-danger'>*</i>",
     "panel_women_in_ai" => "Panel IA au féminin",
@@ -648,7 +654,7 @@ return [
     "submission_deadline_date" => "<span style='color: #0b5394;'>25 Octobre 2024</span>",
     "submission_new_deadline_date" => "<span style='color: #0b5394;'>15 Novembre 2024</span>",
     "response_authors" => "<span style='color: #0b5394;'>Réponses aux auteurs</span>",
-    "response_authors_date" => "<span style='color: #0b5394;'>20 Novembre</span>",
+    "response_authors_date" => "<span style='color: #0b5394;'>25 Novembre</span>",
     "sae_ia" => "<span style='color: #0b5394;'>SAE'IA</span>",
     "sae_ia_date" => "<span style='color: #0b5394;'>28, 29 Novembre 2024</span>",
     "fees_heading" => "Frais d'enregistrement pour les doctorants",
@@ -663,7 +669,7 @@ return [
     "debate_AFD_base" => "Panel base Euro-Med inclusive pour l’accès à l’IA ",
     "debate_AFD_pratique" => "Panel mise en œuvre de pratiques inclusives d’IA pour Euro-Med ",
 
-    "patronage_unesco1" =>"Organisé par l’Université Mohammed Premier, Afriq’AI, la Fondation Anna Lindh, EuropIA, et la Maison de l’IA, avec le soutien de la Commission européenne et sous le patronage de l’UNESCO, le premier Symposium Africo-Européen sur la gouvernance responsable de l’intelligence artificielle se tiendra les 28 et 29 novembre 2024, au Campus du Savoir de l’Université Mohammed Premier.",
+    "patronage_unesco1" =>"Organisé par l’Université Mohammed Premier, la région de l'oriantal, Afriq’AI, la Fondation Anna Lindh, EuropIA, et la Maison de l’IA, avec le soutien de la Commission européenne et sous le patronage de l’UNESCO, le premier Symposium Africo-Européen sur la gouvernance responsable de l’intelligence artificielle se tiendra les 28 et 29 novembre 2024, au Campus du Savoir de l’Université Mohammed Premier.",
     "patronage_unesco2" =>"Ce symposium rassemblera des experts en intelligence artificielle, des décideurs politiques, des chercheurs, et des acteurs de la société civile venus d'Afrique et d'Europe. Ensemble, ils réfléchiront aux moyens de garantir une gouvernance éthique et inclusive de l'IA, pour que cette révolution technologique ne devienne pas une fracture mais un levier d'opportunités pour tous.",
     "presentation_unesco_p1" => "L'UNESCO, ou Organisation des Nations Unies pour l'éducation, la science et la culture, est une agence spécialisée des Nations Unies fondée en 1945. Son mandat est de promouvoir la paix, la justice sociale, les droits de l’homme et la sécurité à travers la coopération internationale dans les domaines de l'éducation, de la culture, des sciences naturelles et sociales, et de la communication. ",
     "presentation_unesco_p2" => "L’UNESCO œuvre pour renforcer les capacités des pays à développer des politiques durables dans ces domaines, en favorisant l’accès à l’éducation, la protection du patrimoine culturel, et la liberté d’expression. Elle est également responsable de la liste du patrimoine mondial, qui répertorie les sites ayant une valeur universelle exceptionnelle, garantissant ainsi leur préservation pour les générations futures.",

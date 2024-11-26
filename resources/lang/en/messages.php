@@ -23,6 +23,7 @@ return [
     "home" => "Home",
     "register" => "Register",
     "program" => "Program",
+    "programPDF"=> "Program PDF",
     "sessions_head" => "Sessions",
     "speakers_head" => "Speakers",
     "speaker_head" => "Speaker",
@@ -115,7 +116,7 @@ return [
     "pass_premium" => "Pass Premium",
     "pass_premium_price" => "400dh",
     "pass_vip" => "Pass Elite",
-    "pass_vip_price" => "1200dh",
+    "pass_vip_price" => "800dh",
 
     "participate_button" => "Participate",
 
@@ -247,7 +248,7 @@ return [
     "nagla_title" => "Founding Director, Center for Access to Knowledge for Development",
     "nagla_country" => "Egypt",
 
-    "karatzas_name" => "Isidoros Karatzas",
+    "karatzas_name" => "Dorian Karatzas",
     "karatzas_title" => "Senior advisor, DG RTD",
     "karatzas_country" => "European Commission",
 
@@ -396,7 +397,7 @@ return [
     "tiamiyou_title" => "CEO - Senegal Flying Labs",
     "tiamiyou_country" => "Senegal",
 
-    "patronage_unesco1" =>"Organised by Mohammed Premier University, Afriq'AI, the Anna Lindh Foundation, EuropIA and the Maison de l'AI, with the support of the European Commission and under the patronage of UNESCO, the first African-European Symposium on the Responsible Governance of Artificial Intelligence will be held on 28 and 29 November 2024, at Mohammed Premier University's Campus du Savoir.",
+    "patronage_unesco1" =>"Organised by Mohammed Premier University, the Oriental Region, Afriq'AI, the Anna Lindh Foundation, EuropIA, and the Maison de l'AI, with the support of the European Commission and under the patronage of UNESCO, the first African-European Symposium on the Responsible Governance of Artificial Intelligence will be held on 28 and 29 November 2024, at Mohammed Premier University's Campus du Savoir.",
     "patronage_unesco2" =>"The symposium will bring together artificial intelligence experts, policy-makers, researchers and civil society players from Africa and Europe. Together, they will reflect on how to ensure ethical and inclusive governance of AI, so that this technological revolution does not become a divide but a lever of opportunities for all.",
     "presentation_unesco_p1" => "UNESCO, or the United Nations Educational, Scientific and Cultural Organization, is a specialized agency of the United Nations founded in 1945. Its mandate is to promote peace, social justice, human rights and security through international cooperation in the fields of education, culture, natural and social sciences, and communication. ",
     "presentation_unesco_p2" => "UNESCO works to strengthen the capacity of countries to develop sustainable policies in these areas, by promoting access to education, the protection of cultural heritage and freedom of expression. It is also responsible for the World Heritage List, which identifies sites of outstanding universal value, ensuring their preservation for future generations.",
@@ -467,7 +468,7 @@ return [
     "jerome_country" => "France",
 
     "vino_name" => "Vino Pillay",
-    "vino_title" => "President, IWFCI SA",
+    "vino_title" => "Global Lead: World Speech Day Women",
     "vino_country" => "South Africa",
 
     "rhonda_name" => "Rhonda L. Bowen",
@@ -493,6 +494,10 @@ return [
     "mezeklieva_name" => "Violeta Mezeklieva",
     "mezeklieva_title" => "IA risk management consultant and trainer",
     "mezeklieva_country" => "France",
+
+    "laayouni_name" => "Aziza Laayouni",
+    "laayouni_title" => " Journalist, TV presenter and radio host on 2m",
+    "laayouni_country" => "Morocco",
 
     "idrissi_name" => "Imane Idrissi",
     "idrissi_title" => "Compliance officer in digital law and AI ethics",
@@ -627,6 +632,7 @@ return [
     "conferences_prestige" => "Prestige Conferences",
     "workshops_companies" => "Panel Entrepreneurship in the age of AI",
     "panel_flying_lab" => "Flying Lab Panel",
+    "AI_prompt" => "AI prompt",
     "session_posters" => "Poster Session",
     "panel_ai_for_all" => "Round Table:  AI and future prospects<i class='text-danger'>*</i>",
     "panel_women_in_ai" => "Women in AI Panel",
@@ -661,7 +667,7 @@ return [
     "submission_deadline_date" => "<span style='color: #0b5394;'>October 25, 2024</span>",
     "submission_new_deadline_date" => "<span style='color: #0b5394;'>November 15, 2024</span>",
     "response_authors" => "<span style='color: #0b5394;'>Feedback to authors</span>",
-    "response_authors_date" => "<span style='color: #0b5394;'>November 20</span>",
+    "response_authors_date" => "<span style='color: #0b5394;'>November 25</span>",
     "sae_ia" => "<span style='color: #0b5394;'>SAE'IA</span>",
     "sae_ia_date" => "<span style='color: #0b5394;'>November 28-29, 2024</span>",
     "fees_heading" => "Registration fees for PhD students",

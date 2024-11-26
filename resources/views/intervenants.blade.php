@@ -304,6 +304,12 @@
                     <p style="font-size: 15px;">{{ __('messages.hajar_country') }}</p>
                 </div>
                 <div class="column card">
+                    <img src="{{ asset('assets/laayouni.png')}}" alt="{{ __('messages.laayouni_name') }}">
+                    <p>{{ __('messages.laayouni_name') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.laayouni_title') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.laayouni_country') }}</p>
+                </div>
+                <div class="column card">
                     <img src="{{ asset('assets/idrissi.png')}}" alt="{{ __('messages.idrissi_name') }}">
                     <p>{{ __('messages.idrissi_name') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.idrissi_title') }}</p>

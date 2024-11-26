@@ -75,10 +75,19 @@
               <div class="row">
                 <div class="column card">
                     <a href="https://lifewithartificials.com/">
-                    <img src="{{ asset('assets/startup.jpg') }}" alt="">
+                    <img src="{{ asset('assets/startup.jpg') }}" alt="lifewithartificials">
                     </a>
                 </div>
-
+                <div class="column card">
+                    <a href="https://smiafrica.ma/home-fr">
+                    <img src="{{ asset('assets/miafrica.jpg') }}" alt="smiafrica">
+                    </a>
+                </div>
+                <div class="column card">
+                    <a href="https://smiafrica.ma/home-fr">
+                    <img src="{{ asset('assets/crafters.png') }}" alt="AI Crafters">
+                    </a>
+                </div>
               </div>
         </div>
     </section>

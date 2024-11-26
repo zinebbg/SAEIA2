@@ -109,10 +109,10 @@
             </tr>
             <tr>
                 <th scope="row" style="text-align: left;">{{ __('messages.row10') }}</th>
-                <td style="font-weight: bold;">1200 MAD</td>
-                <td style="font-weight: bold;">800 MAD</td>
-                <td style="font-weight: bold;">400 MAD</td>
+                <td style="font-weight: bold;">1000 MAD</td>
+                <td style="font-weight: bold;">600 MAD</td>
                 <td style="font-weight: bold;">200 MAD</td>
+                <td style="font-weight: bold;">Free</td>
             </tr>
             </tbody>
         </table>
