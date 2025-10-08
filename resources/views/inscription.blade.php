@@ -247,7 +247,9 @@
 
             <!-- Submit Button -->
             <div class="div-btn">
-                <button type="submit" class="cta-button">{{ __('messages.submit') }}</button>
+                <div type="submit" class="btn cta-button grise">{{ __('messages.submit') }}</div>
+  
+                <!--<button type="submit" class="cta-button">{{ __('messages.submit') }}</button>-->
             </div>
 
             <div>

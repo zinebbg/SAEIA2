@@ -564,6 +564,12 @@
                     <p style="font-size: 15px;">{{ __('messages.baddou_country') }}</p>
                 </div>
                 <div class="column card">
+                    <img src="{{ asset('assets/hanae.png')}}" alt="{{ __('messages.hanae_name') }}">
+                    <p>{{ __('messages.hanae_name') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.hanae_title') }}</p>
+                    <p style="font-size: 15px;">{{ __('messages.hanae_country') }}</p>
+                </div>
+                <div class="column card">
                     <img src="{{ asset('assets/kaddari.png')}}" alt="{{ __('messages.kaddari_name') }}">
                     <p>{{ __('messages.kaddari_name') }}</p>
                     <p style="font-size: 15px;">{{ __('messages.kaddari_title') }}</p>

@@ -24,6 +24,7 @@ return [
     "register" => "Register",
     "program" => "Program",
     "programPDF"=> "Program PDF",
+    "program_path" => "assets/programme.pdf",
     "sessions_head" => "Sessions",
     "speakers_head" => "Speakers",
     "speaker_head" => "Speaker",
@@ -530,6 +531,10 @@ return [
     "belkasmi_name" => "Mohammed Ghaouth Belkasmi",
     "belkasmi_title" => "Professor Mohammed I University",
     "belkasmi_country" => "Morocco",
+
+    "hanae_name" => "Hanae Belhassani",
+    "hanae_title" => "Professor Mohammed I University",
+    "hanae_country" => "Morocco",
 
     "hdadi_name" => "Jamal Hadadi",
     "hdadi_title" => "Professor Mohammed I University",

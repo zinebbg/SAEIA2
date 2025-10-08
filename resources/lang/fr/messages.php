@@ -26,6 +26,7 @@ return [
     "sessions_head" => "Sessions",
     "speakers_head" => "Intervenants",
     "speaker_head" => "Intervenant",
+    "program_path" => "assets/programme.pdf",
     "participant_head" => "Participant",
     "saeia" => "SAE'IA",
     "organizers_head" => "Organisateurs",
@@ -542,6 +543,10 @@ return [
     "belkasmi_name" => "Mohammed Ghaouth Belkasmi",
     "belkasmi_title" => "Professeur Université Mohammed Ier",
     "belkasmi_country" => "Maroc",
+
+    "hanae_name" => "Hanae Belhassani",
+    "hanae_title" => "Professeur Université Mohammed Ier",
+    "hanae_country" => "Maroc",
 
     "hdadi_name" => "Jamal Hadadi",
     "hdadi_title" => "Professeur Université Mohammed Ier",

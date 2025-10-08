@@ -34,7 +34,7 @@
         <div class="footer-section">
             <h5>{{ __('messages.footer_downloads_title') }}</h5>
             <ul>
-                <li><a href="{{ asset('assets/programme.pdf')}}">{{ __('messages.program') }}</a></li>
+                <li><a href="{{ __('messages.program_path') }}">{{ __('messages.program') }}</a></li>
                 <li><a href="#">{{ __('messages.brochure') }}</a></li>
                 <li><a href="#">{{ __('messages.participants_guide') }}</a></li>
             </ul>

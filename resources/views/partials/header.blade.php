@@ -43,7 +43,7 @@
               <ul class="dropdown-menu">
                 <li><a class="dropdown-item" href="/sessions">{{ __('messages.sessions_head') }}</a></li>
                 <li><a class="dropdown-item" href="/intervenants">{{ __('messages.speakers_head') }}</a></li>
-                <li><a class="dropdown-item" href="{{ asset('assets/programme.pdf')}}">{{ __('messages.programPDF') }}</a></li>
+                <li><a class="dropdown-item" href="{{ __('messages.program_path') }}">{{ __('messages.programPDF') }}</a></li>
              
               </ul>
             </li>
